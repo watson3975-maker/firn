@@ -251,7 +251,7 @@ button.glass{transition:transform .5s var(--spring),opacity .2s}button.glass:act
 .go{font-weight:620;font-stretch:106%;letter-spacing:-.005em}.rul .rv{font-weight:640;font-stretch:104%;letter-spacing:-.035em}
 
 /* the word reaches from edge to edge, whatever it says */
-.word{top:calc(var(--st) + 80px);font-weight:720;line-height:.86;padding:0 0 .06em}.word span{display:block;letter-spacing:-.042em;padding:.04em 0 .1em}.word.low{top:calc(var(--st) + 96px)}
+.word{top:calc(var(--st) + 80px);font-weight:720;line-height:.86;padding:0 0 .06em}.word span{display:block;letter-spacing:-.042em;padding:.04em .042em .1em 0}.word.low{top:calc(var(--st) + 96px)}
 .word.nx{transition:none}.swp .word{transition:none}
 /* the light: wider than the screen, so it can travel while you swipe */
 .rm{inset:0 -34px}.rm.hand{transition:none}.swp .rm.on{opacity:1}
