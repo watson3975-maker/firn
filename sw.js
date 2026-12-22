@@ -1,0 +1,19 @@
+// Keeps Firn on the phone: it opens straight from here and works without internet.
+// Every file except the page itself has its content in its name, so a saved one never gets old. The page belongs to one version.
+const V='663409a08f66',PAGE='firn-page-'+V,FILES='firn-files',CORE=["a/app.48fe96fe23.js", "a/app.ad6ea45c31.css", "a/figure.423cb1b665.bin", "a/mu-d.30171e72b7.webp", "a/mu-l.8dda436ebd.webp", "a/skin_c.7d8e01e51f.webp", "a/skin_id.3b8d75e961.png", "a/skin_m.be9f6320e0.webp", "a/skin_n.b2badc4794.webp", "a/th-d.ef19f9f0e9.webp", "a/th-l.ebe958b58a.webp", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png"],ALL=new Set(["a/app.48fe96fe23.js", "a/app.ad6ea45c31.css", "a/assisted-pullup.d6733dfe5d.bin", "a/bb-bench.0e162773f9.bin", "a/bb-curl.905bf3b27b.bin", "a/bb-press.934e8c0ce2.bin", "a/bb-row.4c343f5960.bin", "a/cable-crunch.d02aa66317.bin", "a/cable-curl.ccfd0dcc68.bin", "a/cable-fly.fd1f60bb0f.bin", "a/cable-lateral.d61e940568.bin", "a/cable-row.7f6fa50965.bin", "a/calf-machine.d42913adb9.bin", "a/calf-raise.5ab1ddded9.bin", "a/db-bench.95ff300b54.bin", "a/db-lateral.f4138e0799.bin", "a/db-overhead-ext.daef5e68ea.bin", "a/db-press.2f9b004a9f.bin", "a/db-rdl.e414f4e655.bin", "a/db-row.030f38c2ff.bin", "a/dip.6f1d4f1ec2.bin", "a/face-pull.37f5cde780.bin", "a/figure.423cb1b665.bin", "a/hammer-curl.0abcb4e030.bin", "a/hip-thrust.a3117dc24b.bin", "a/incline-bb.433d64250d.bin", "a/incline-curl.488bb4705e.bin", "a/incline-db.ac4dc593ec.bin", "a/lat-pulldown.da0b62febb.bin", "a/leg-curl.c8e253a533.bin", "a/leg-extension.c36dd9cff5.bin", "a/leg-press.63d59076eb.bin", "a/leg-raise.02f7a088ca.bin", "a/machine-press.0748bf6a15.bin", "a/machine-row.ca6a1c3b9f.bin", "a/machine-shoulder.73785a62b9.bin", "a/mu-d.30171e72b7.webp", "a/mu-l.8dda436ebd.webp", "a/overhead-ext.1cb9e2e6a1.bin", "a/pec-deck.9a3dc6e64c.bin", "a/plank.7484d15ef7.bin", "a/pull-up.164fff35f4.bin", "a/push-up.c09f8dab9b.bin", "a/pushdown.86ee1ba11f.bin", "a/rdl.488edc94d6.bin", "a/rear-fly.297e4700e2.bin", "a/rest.a120394316.bin", "a/shrug.068008a45b.bin", "a/skin_c.7d8e01e51f.webp", "a/skin_id.3b8d75e961.png", "a/skin_m.be9f6320e0.webp", "a/skin_n.b2badc4794.webp", "a/split-squat.a040c5b3fd.bin", "a/squat.dfb5ee9f82.bin", "a/th-d.ef19f9f0e9.webp", "a/th-l.ebe958b58a.webp", "icon-180.png", "icon-192.png", "icon-512.png", "manifest.webmanifest"]);
+const here=u=>new URL(u,self.registration.scope).pathname.slice(new URL(self.registration.scope).pathname.length);
+async function put(c,u){if(await c.match(u))return;const r=await fetch(u);if(!r.ok)throw new Error(u+' '+r.status);await c.put(u,r)}
+self.addEventListener('install',e=>e.waitUntil((async()=>{
+  const f=await caches.open(FILES);await Promise.all(CORE.map(u=>put(f,u)));
+  // right after an update the server can still hand out the old page: then this version waits for the next try
+  const r=await fetch('./',{cache:'no-cache'}),t=await r.clone().text();if(!r.ok||!t.includes('content="'+V+'"'))throw new Error('page and files do not match yet');
+  await(await caches.open(PAGE)).put('./',r)})()));
+self.addEventListener('activate',e=>e.waitUntil((async()=>{
+  for(const k of await caches.keys())if(k.startsWith('firn-page-')&&k!==PAGE)await caches.delete(k);
+  const f=await caches.open(FILES);for(const q of await f.keys())if(!ALL.has(here(q.url)))await f.delete(q);
+  await self.clients.claim()})()));
+self.addEventListener('message',e=>{if(e.data==='go')self.skipWaiting()});
+self.addEventListener('fetch',e=>{const q=e.request;if(q.method!=='GET'||!q.url.startsWith(self.registration.scope))return;
+  if(q.mode==='navigate'){e.respondWith((async()=>(await(await caches.open(PAGE)).match('./'))||fetch(q))());return}
+  const u=here(q.url);if(!ALL.has(u))return;
+  e.respondWith((async()=>{const f=await caches.open(FILES),m=await f.match(u);if(m)return m;const r=await fetch(q);if(r.ok&&r.status===200)e.waitUntil(f.put(u,r.clone()));return r})())});
