@@ -358,7 +358,7 @@ button.glass{transition:transform .5s var(--spring),opacity .2s}button.glass:act
 .chat.bloom.out{transform:none;animation:bloomo .34s var(--e) both}@keyframes bloomo{from{clip-path:circle(120% at var(--bx) var(--by))}to{clip-path:circle(0 at var(--bx) var(--by));opacity:.4}}.chat.bloom.out>*,.chat.bloom.out::after{animation:none}
 .shd.chd{gap:6px;padding:0 12px 8px}.shd.chd .w{flex:1;font-size:18px;line-height:24px;padding:0 8px}.shd.chd .ib:disabled{opacity:.35}.shd.chd .ib svg{width:20px;height:20px}
 .chat .talk{padding:6px var(--g) 18px;overflow-anchor:none}.full.chat .talk{padding-bottom:18px}
-.tn{padding-bottom:14px}.run .tn.last{min-height:var(--h)}
+.tn{padding-bottom:14px}.tn.last{min-height:var(--h)}
 .me{width:fit-content;max-width:84%;margin:10px 0 0 auto;padding:11px 16px;border-radius:22px;border-bottom-right-radius:8px;background:linear-gradient(light-dark(#e7efef,#27373e),light-dark(#dbe7e8,#1f2d33));white-space:pre-wrap;overflow-wrap:anywhere;-webkit-user-select:text;user-select:text}
 .mk{display:flex;justify-content:flex-end;height:34px;margin:0 -8px 0 0}.mk .ib,.cr .ib{width:38px;height:34px;color:var(--ink3)}.mk svg.i,.cr svg.i{width:17px;height:17px}.tn:not(:last-of-type) .mk .ib{opacity:0;pointer-events:none}.busy .mk .ib,.busy .cr{opacity:0;pointer-events:none}
 .ca{font-size:17px;line-height:26px;letter-spacing:-.008em;-webkit-user-select:text;user-select:text;overflow-wrap:anywhere}.ca b,.ca th{font-weight:640}.bk+.bk{margin-top:13px}.ca.bad{color:var(--ink2)}
