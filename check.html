@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>Check</title></head><body><pre id="o"></pre><script>
+const o=document.getElementById('o'),say=t=>{o.textContent+=t+'\n'};
+const T={
+ quick:'https://search.openfoodfacts.org/search?q=skyr&langs=en,de&page_size=3&boost_phrase=true&fields=code,product_name,brands',
+ slow:'https://world.openfoodfacts.org/cgi/search.pl?search_terms=skyr&search_simple=1&action=process&json=1&page_size=3&fields=code,product_name,brands',
+ code3:'https://world.openfoodfacts.org/api/v3/product/9310653105382?fields=code,product_name,brands',
+ code2:'https://world.openfoodfacts.org/api/v2/product/9310653105382?fields=code,product_name,brands',
+ none:'https://world.openfoodfacts.org/api/v3/product/7613269420986?fields=code,product_name,brands'};
+(async()=>{for(const k in T){const t=performance.now();try{const r=await fetch(T[k]);const x=await r.text();say(k+' '+r.status+' '+Math.round(performance.now()-t)+' ms '+x.slice(0,260))}catch(e){say(k+' FAILED '+e+' '+Math.round(performance.now()-t)+' ms')}}
+say('BarcodeDetector '+('BarcodeDetector' in window)+', camera '+!!(navigator.mediaDevices&&navigator.mediaDevices.getUserMedia));say('done')})();
+</script></body></html>
