@@ -1,0 +1,5 @@
+<!doctype html><meta charset="utf-8"><title>Recorder</title><meta name="viewport" content="width=device-width"><style>body{margin:0;font:11px/14px monospace}iframe{border:0;width:100vw;height:100vh;display:block}ol{margin:0;padding:6px;white-space:pre-wrap}</style><ol id="o"></ol><script>
+const q=new URLSearchParams(location.search),L=(q.get('p')||'').split(',').filter(x=>/^t[0-9]+$/.test(x)),o=document.getElementById('o');q.delete('p');let f;
+const say=t=>t.split('\n').forEach(x=>{const l=document.createElement('li');l.textContent=x;o.append(l)});
+const next=()=>{const p=L.shift();if(!p){say('DONE');return}f=document.createElement('iframe');f.src=p+'.html?'+q;o.hidden=true;document.body.append(f)};
+addEventListener('message',e=>{if(e.origin!==location.origin||!f)return;f.remove();f=null;o.hidden=false;say(e.data.t);setTimeout(next,300)});setTimeout(next,1500)</script>
