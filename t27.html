@@ -47,7 +47,7 @@
 </div>
 <noscript>Firn needs JavaScript.</noscript>
 <script src="a/app.002a96d7fc.js"></script>
-<script>(async()=>{const q=T.q,wait=ms=>new Promise(r=>setTimeout(r,ms)),raf=()=>new Promise(requestAnimationFrame),A=App,S=A.S,out=[];
+<script>(async()=>{document.querySelector('#app').setAttribute('aria-hidden','true');const q=T.q,wait=ms=>new Promise(r=>setTimeout(r,ms)),raf=()=>new Promise(requestAnimationFrame),A=App,S=A.S,out=[];
  const ids=S.plan.days.flatMap(d=>d.items.map(i=>i.id));
  const talk=n=>Array.from({length:n},(_,i)=>i%2?{r:'assistant',t:['You start with it because it trains the **most muscle** while you are fresh.\n\n{{exercise:'+ids[i%ids.length]+'}}\n\n1. Pull your shoulder blades back and down.\n2. Lower the weight slowly, about two seconds.\n3. Stop with **two good repetitions** left.','Yes. Most of your lifts are up since you started.\n\n{{graph:'+ids[(i*3)%ids.length]+'}}','You have **1,875 kcal** and **108 g protein** left today. These come close:\n\n| Food | Protein | kcal |\n|---|---|---|\n| Chicken breast, cooked, 150 g | 47 g | 248 |\n| Lean beef, cooked, 150 g | 39 g | 326 |\n| Salmon, cooked, 150 g | 31 g | 312 |','Here are your sets for that one.\n\n{{sets:'+ids[(i*5)%ids.length]+'}}'][(i>>1)%4]}:{r:'user',t:['Why do I start with this exercise?','Am I getting stronger?','What should I eat tonight?','How many sets do I do?'][(i>>1)%4],q:'00000000-0000-4000-8000-'+String(i).padStart(12,'0')});
  const tap=s=>{const b=typeof s==='string'?document.querySelector(s):s;b.click()},open=()=>tap('#tabs .coach'),close=()=>tap('.chd [data-c=close]');
@@ -59,6 +59,10 @@
  const film=async(name,f,ms)=>{await wait(350);LO=[];const d0=T.draws,s0=T.starts,F=[];let on=true,l=performance.now();const lp=t=>{const n=performance.now();F.push(n-l);l=n;if(on)requestAnimationFrame(lp)};requestAnimationFrame(lp);await raf();await raf();F.length=0;l=performance.now();const t0=l;f();const js=performance.now()-t0;await wait(ms);on=false;const G=F.slice();const el=performance.now()-t0;
    say(name,{call:js,longest:Math.max(...G),'late>20':G.filter(x=>x>20).length,'late>33':G.filter(x=>x>33).length,pictures:G.length,of:Math.round(el/16.7),drawn3D:T.draws-d0,start3D:T.starts-s0,busy:LO.reduce((a,e)=>a+e.d,0)});return F};
  await wait(2500);if(T.load)T.load();await wait(300);
+ const rep=+(q.get('rep')||0);if(rep){const mean=x=>x.reduce((a,b)=>a+b,0)/x.length;S.talk={id:'t1',t:'Test',at:Date.now()};S.chats=[];
+  for(const n of [0,4,40]){S.chat=n?talk(n):[];const R=[];for(let i=0;i<rep;i++){await wait(500);const F=[],P=new Set(),d0=T.draws;let on=true,l=performance.now(),d1=0;const lp=()=>{const x=performance.now();F.push([x-t0,x-l]);l=x;if(on)requestAnimationFrame(lp)};let t0=l;requestAnimationFrame(lp);await raf();await raf();F.length=0;t0=l=performance.now();open();const js=performance.now()-t0;const look=()=>document.getAnimations().forEach(a=>{const e=a.effect;if(!e||!e.getKeyframes||a.playState!=='running')return;e.getKeyframes().forEach(k=>Object.keys(k).forEach(p=>{if(!/^(offset|easing|composite|computedOffset|transform|opacity|translate|scale|rotate)$/.test(p))P.add(p)}))});await wait(60);look();await wait(140);look();await wait(200);d1=T.draws-d0;await wait(900);on=false;const A=F.filter(x=>x[0]<=400).map(x=>x[1]),B=F.filter(x=>x[0]>400).map(x=>x[1]);R.push({js,late:A.filter(x=>x>20).length,bad:A.filter(x=>x>33).length,long:Math.max(...A),late2:B.filter(x=>x>20).length,long2:Math.max(...B),d:d1,P:[...P].join('+')});close();await wait(600)}
+   say('chat with '+n+', '+rep+' times',{'tap answered after':mean(R.map(r=>r.js)),'first 0.4 s: late':mean(R.map(r=>r.late)),'over 33 ms':mean(R.map(r=>r.bad)),'longest mean':mean(R.map(r=>r.long)),'worst':Math.max(...R.map(r=>r.long)),'after: late':mean(R.map(r=>r.late2)),'longest mean ':mean(R.map(r=>r.long2)),'3D pictures':mean(R.map(r=>r.d)),'moved by the processor':R[0].P||'nothing'})}
+ }else{
  S.chat=[];S.chats=[];
  await film('nothing, Today',()=>{},1000);
  await film('open, empty, first',open,1000);await film('close',close,700);await film('open, empty, second',open,1000);await film('close',close,700);
@@ -71,7 +75,8 @@
  const sh=document.querySelector('.sheet.chat');await film('keyboard up, 40',()=>{if(window.Coach.kb)Coach.kb(300);else{sh.style.setProperty('--kb','300px');sh.classList.add('chkb')}},600);await film('keyboard down, 40',()=>{if(window.Coach.kb)Coach.kb(0);else{sh.style.setProperty('--kb','0px');sh.classList.remove('chkb')}},600);
  await film('close, 40',close,700);await film('open, 40, second',open,1400);await film('close, 40',close,700);
  if(window.Sheets){await film('exercise sheet',()=>Sheets.exercise(ids[0]),1000);await film('close',()=>UI.closeSheet(),700);await film('exercise sheet, second',()=>Sheets.exercise(ids[1]),1000);await film('close',()=>UI.closeSheet(),700);await film('settings sheet',()=>Sheets.profile(),1000);await film('close',()=>UI.closeSheet(),700)}
- if(T.rest)T.rest();
+ }
+ if(T.rest)T.rest();document.querySelector('#app').setAttribute('aria-hidden','true');
  box.innerHTML='<li>'+('version '+BUILD.n+' slow '+(q.get('slow')||0)+' cores '+navigator.hardwareConcurrency+' '+innerWidth+'x'+innerHeight+' dpr '+devicePixelRatio+'\n'+out.join('\n')+'\nDONE').split('\n').join('<\/li><li>')+'<\/li>';box.style.display='block'})().catch(e=>{const p=document.createElement('pre');p.style.cssText='position:fixed;left:0;top:0;z-index:99;background:#fff;color:#000';p.textContent='BROKE '+e.stack+'\nDONE';document.body.append(p)});
 </script>
 </body>
