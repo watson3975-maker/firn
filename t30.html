@@ -14,7 +14,7 @@
 </script>
 <meta charset="utf-8">
 <title>Firn</title>
-<meta name="version" content="c70a9249e150">
+<meta name="version" content="6a14fa911a3f">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
 <meta name="description" content="A gym app that writes your plan from your numbers and from research.">
 <meta name="robots" content="noindex,nofollow">
@@ -30,7 +30,7 @@
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" href="icon-192.png">
 <style>html{background:#d4d9d6}@media(prefers-color-scheme:dark){html{background:#1f5463}}</style>
-<link rel="stylesheet" href="a/app.9fb2aacb1d.css">
+<link rel="stylesheet" href="a/app.35f1919188.css">
 </head>
 <body>
 <div id="app">
@@ -46,7 +46,7 @@
   <div id="toast" role="status" aria-live="polite"></div>
 </div>
 <noscript>Firn needs JavaScript.</noscript>
-<script src="a/app.f765cc167a.js"></script>
+<script src="a/app.bec4464969.js"></script>
 <script>(async()=>{document.querySelector('#app').setAttribute('aria-hidden','true');const q=T.q,wait=ms=>new Promise(r=>setTimeout(r,ms)),raf=()=>new Promise(requestAnimationFrame),A=App,S=A.S,out=[];
  const ids=S.plan.days.flatMap(d=>d.items.map(i=>i.id));
  const talk=n=>Array.from({length:n},(_,i)=>i%2?{r:'assistant',t:['You start with it because it trains the **most muscle** while you are fresh.\n\n{{exercise:'+ids[i%ids.length]+'}}\n\n1. Pull your shoulder blades back and down.\n2. Lower the weight slowly, about two seconds.\n3. Stop with **two good repetitions** left.','Yes. Most of your lifts are up since you started.\n\n{{graph:'+ids[(i*3)%ids.length]+'}}','You have **1,875 kcal** and **108 g protein** left today. These come close:\n\n| Food | Protein | kcal |\n|---|---|---|\n| Chicken breast, cooked, 150 g | 47 g | 248 |\n| Lean beef, cooked, 150 g | 39 g | 326 |\n| Salmon, cooked, 150 g | 31 g | 312 |','Here are your sets for that one.\n\n{{sets:'+ids[(i*5)%ids.length]+'}}'][(i>>1)%4]}:{r:'user',t:['Why do I start with this exercise?','Am I getting stronger?','What should I eat tonight?','How many sets do I do?'][(i>>1)%4],q:'00000000-0000-4000-8000-'+String(i).padStart(12,'0')});
@@ -66,12 +66,13 @@
  const hand=async(at,el,dx,dy,ms,o={})=>{const R=at.getBoundingClientRect(),x=o.x||innerWidth/2,y=o.y||Math.max(20,Math.min(innerHeight-60,R.top+Math.min(R.height/2,120))),F=[],n0=T.draws;let l=performance.now(),t0=l;fire(at,'touchstart',x,y);let k=0,err=0,jump=0;
   while(k<1){await raf();const n=performance.now();F.push(n-l);l=n;k=Math.min(1,(n-t0)/ms);fire(at,'touchmove',x+dx*k,y+dy*k);const p=oy(el),w=Math.abs(dx)>Math.abs(dy)?[dx*k,p[0]]:[dy*k,p[1]];if(w[0]>30)err=Math.max(err,Math.abs(w[0]-w[1]-4))}
   if(o.stay)return;if(o.rest){const t1=performance.now();while(performance.now()-t1<o.rest){await raf();fire(at,'touchmove',x+dx,y+dy)}}
-  const i=Math.abs(dx)>Math.abs(dy)?0:1,D=T.draws-n0;let p=oy(el)[i],q0=p;fire(at,'touchend',x+dx,y+dy);const P=[];l=performance.now();const t2=l;while(performance.now()-t2<520){await raf();const n=performance.now();F.push(n-l);l=n;if(!el.isConnected||el.hidden){P.push(null);continue}const c=oy(el)[i];P.push(Math.round(c));jump=Math.max(jump,P.length===1?Math.abs(c-p):0);p=c}
+  const cut=F.length,i=Math.abs(dx)>Math.abs(dy)?0:1,D=T.draws-n0;let p=oy(el)[i],q0=p;fire(at,'touchend',x+dx,y+dy);const P=[];l=performance.now();const t2=l;while(performance.now()-t2<520){await raf();const n=performance.now();F.push(n-l);l=n;if(!el.isConnected||el.hidden){P.push(null);continue}const c=oy(el)[i];P.push(Math.round(c));jump=Math.max(jump,P.length===1?Math.abs(c-p):0);p=c}
   const G=F.slice(1),last=P.filter(v=>v!==null),up=last.some((v,j)=>j&&(o.goes?v<last[j-1]-1:v>last[j-1]+1));
-  return{'finger to window':err,'first step after':jump,back:up?'YES':'no',longest:Math.max(...G),'late>20':G.filter(x=>x>20).length,pictures:G.length,'3D pictures':D,end:P[P.length-1]===null?'gone':P[P.length-1],way:last.filter((_,j)=>j%5===0).join(' ')}};
+  return{'finger to window':err,'first step after':jump,back:up?'YES':'no',longest:Math.max(...G),late:F.map((x,j)=>j&&x>20?(j<cut?'pull':'after')+(j<cut?j:j-cut)+':'+Math.round(x):'').filter(Boolean).join(',')||'none',pictures:G.length,'3D pictures':D,end:P[P.length-1]===null?'gone':P[P.length-1],way:up?last.join(' '):last.filter((_,j)=>j%5===0).join(' ')}};
  const SH=()=>[...document.querySelectorAll('#sheets>.sheet:not(.out)')].pop(),sc=e=>e.querySelector('.talk,.sc')||e;
  const W={exercise:()=>Sheets.exercise(ids[0]),coach:()=>{S.chat=talk(40);S.talk={id:'t1',t:'Test',at:Date.now()};open()},profile:()=>Sheets.profile(),menu:()=>Sheets.dayopt(0),weight:()=>Sheets.weigh(),finish:()=>{}};
  const h=q.get('hold');if(h){const at=+(q.get('at')||180),ax=q.get('ax')==='x';await wait(600);if(h==='wo'){tap('#view [data-a=start]');await wait(1500);const b=document.querySelector('#wo .body h2');await hand(b,document.querySelector('#wo'),ax?at:3,ax?3:at,300,{stay:1})}else if(h==='onb'){Onb.open(true);await wait(1200);await hand(document.querySelector('#onb .q h1'),document.querySelector('#onb'),3,at,300,{stay:1})}else{W[h]();await wait(1500);const s=SH();await hand(h==='coach'?s.querySelector('.chd'):sc(s),s,ax?at:3,ax?3:at,300,{stay:1})}return}
+ {const F=[];let l=performance.now();for(let i=0;i<60;i++){await raf();const n=performance.now();F.push(n-l);l=n}say('nothing moves',{late:F.map((x,j)=>j&&x>20?j+':'+Math.round(x):'').filter(Boolean).join(',')||'none'})}
  for(const n of ['exercise','coach','profile','menu','weight']){W[n]();await wait(1200);let s=SH(),t=n==='coach'?s.querySelector('.chd'):sc(s);say(n+', let go early',await hand(t,s,3,110,260,{rest:130}));await wait(300);say(n+', slow down',await hand(t,s,3,n==='menu'||n==='weight'?200:330,420,{rest:120,goes:1}));await wait(500);say('  is it gone',{windows:UI.sheets.length,left:document.querySelectorAll('#sheets>*').length,man:UI.Main.run?'moves':'STANDS'});
   if(n!=='menu'&&n!=='weight'){W[n]();await wait(1200);s=SH();t=n==='coach'?s.querySelector('.chd'):sc(s);say(n+', flick',await hand(t,s,2,120,90,{goes:1}));await wait(500);W[n]();await wait(1200);s=SH();const d=n==='coach'?s.querySelector('.talk .me')||s.querySelector('.talk'):s.querySelector('.sc p,.sc h2');sc(s).scrollTop=300;await wait(60);say(n+', to the right',await hand(d,s,230,4,300,{goes:1}));await wait(500);UI.closeAll();await wait(400)}}
  tap('#view [data-a=start]');await wait(1500);const wo=document.querySelector('#wo'),b=()=>document.querySelector('#wo .body h2');say('workout, let go early',await hand(b(),wo,3,120,260,{rest:130}));await wait(400);say('  as before',{card:document.querySelector('#card')?'LEFT':'gone',man:UI.Main.run?'moves':'STANDS',page:document.querySelector('#view').className});
