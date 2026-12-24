@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>/* measuring page: a stand-in for the graphics chip where there is none, and counters */
+(()=>{try{Object.defineProperty(navigator,'serviceWorker',{value:undefined,configurable:true})}catch(e){}const q=new URLSearchParams(location.search);window.T={draws:0,q,starts:0,boxes:[]};
+ const orig=HTMLCanvasElement.prototype.getContext;
+ HTMLCanvasElement.prototype.getContext=function(k,o){if(!/webgl/.test(k))return orig.call(this,k,o);if(this._fake)return this._fake;T.starts++;const cv=this;let n=1;const fns={getShaderParameter:()=>true,getProgramParameter:(p,x)=>x===35718?60:true,getActiveUniform:(p,i)=>({name:['VP','SV','eye','Lk','side','day','fade','sm','sd','B[0]','kw','dsc','act[0]','glow','tint','pulse','nk','mc[0]','mp[0]','ghost','worn','rs','Mo','Hb[0]','hairc','ctr','rad','fs','fr','shc','tn','tc','tm','ti'][i]||'x'+i}),getUniformLocation:()=>({}),getExtension:()=>null,getError:()=>0,clear:b=>{if(b===256)T.draws++},isContextLost:()=>false,getShaderInfoLog:()=>'',getProgramInfoLog:()=>''};
+  const C={DEPTH_BUFFER_BIT:256,COLOR_BUFFER_BIT:16384,ACTIVE_UNIFORMS:35718};
+  return this._fake=new Proxy({},{get:(t,p)=>{if(p==='canvas')return cv;if(p==='drawingBufferWidth')return cv.width;if(p==='drawingBufferHeight')return cv.height;if(p in C)return C[p];if(typeof p==='string'&&/^[A-Z0-9_]+$/.test(p))return n++;if(fns[p])return fns[p];return t[p]||(t[p]=/^create/.test(p)?()=>({}):()=>undefined)},set:()=>true})};
+ try{sessionStorage.setItem('firn.here','1')}catch(e){}
+ // other work on the same processor, so everything takes longer, like on a phone
+ const slow=+(q.get('slow')||0);if(slow){const u=URL.createObjectURL(new Blob(['for(;;){}'],{type:'text/javascript'}));window.T.load=()=>{T.w=Array.from({length:slow},()=>new Worker(u))};window.T.rest=()=>T.w&&T.w.forEach(w=>w.terminate())}
+})();
+</script>
+<meta charset="utf-8">
+<title>Firn</title>
+<meta name="version" content="a5c696e6baa1">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="description" content="A gym app that writes your plan from your numbers and from research.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Firn">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#d4d9d6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1f5463" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<style>html{background:#d4d9d6}@media(prefers-color-scheme:dark){html{background:#1f5463}}</style>
+<link rel="stylesheet" href="a/app.970378ee1d.css">
+</head>
+<body>
+<div id="app">
+  <div id="ground" aria-hidden="true"><i id="bar-tint"></i><div class="rm"></div><div class="rm"></div></div>
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <main id="view" class="view" tabindex="-1"></main>
+  <div id="et" class="edge"></div><div id="eb" class="edge"></div>
+  <div id="mini"></div>
+  <nav id="tabs" aria-label="Main"></nav>
+  <section id="wo" class="layer" hidden></section>
+  <section id="onb" class="layer" hidden></section>
+  <div id="sheets"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+</div>
+<noscript>Firn needs JavaScript.</noscript>
+<script src="a/app.54ed3c5006.js"></script>
+<script>(async()=>{const q=T.q,wait=ms=>new Promise(r=>setTimeout(r,ms)),raf=()=>new Promise(requestAnimationFrame),A=App,S=A.S,out=[];
+ const ids=S.plan.days.flatMap(d=>d.items.map(i=>i.id));
+ const talk=n=>Array.from({length:n},(_,i)=>i%2?{r:'assistant',t:['You start with it because it trains the **most muscle** while you are fresh.\n\n{{exercise:'+ids[i%ids.length]+'}}\n\n1. Pull your shoulder blades back and down.\n2. Lower the weight slowly, about two seconds.\n3. Stop with **two good repetitions** left.','Yes. Most of your lifts are up since you started.\n\n{{graph:'+ids[(i*3)%ids.length]+'}}','You have **1,875 kcal** and **108 g protein** left today. These come close:\n\n| Food | Protein | kcal |\n|---|---|---|\n| Chicken breast, cooked, 150 g | 47 g | 248 |\n| Lean beef, cooked, 150 g | 39 g | 326 |\n| Salmon, cooked, 150 g | 31 g | 312 |','Here are your sets for that one.\n\n{{sets:'+ids[(i*5)%ids.length]+'}}'][(i>>1)%4]}:{r:'user',t:['Why do I start with this exercise?','Am I getting stronger?','What should I eat tonight?','How many sets do I do?'][(i>>1)%4],q:'00000000-0000-4000-8000-'+String(i).padStart(12,'0')});
+ const tap=s=>{const b=typeof s==='string'?document.querySelector(s):s;b.click()},open=()=>tap('#tabs .coach'),close=()=>tap('.chd [data-c=close]');
+ const fz=+(q.get('freeze')||0);if(fz){await wait(2500);const w=q.get('w')||'open';S.chat=[];if(+(q.get('n')||0))S.chat=talk(+q.get('n'));tap('#tabs .coach');if(w==='close'){await wait(1500);tap('.chd [data-c=close]')}const hold=()=>document.getAnimations().forEach(a=>{if(a.animationName!=='cdr'){a.pause();a.currentTime=fz}});for(let i=0;i<400;i++){await raf();hold()}return}
+ const box=document.createElement('ol');box.id='out';box.style.cssText='position:fixed;left:0;top:0;z-index:99;background:#fff;color:#000;font:11px/14px monospace;margin:0;padding:6px;max-width:100%;white-space:pre-wrap;display:none';document.body.append(box);
+ const say=(n,o)=>{out.push(n.padEnd(26)+Object.entries(o).map(([k,v])=>k+' '+(typeof v==='number'?Math.round(v*10)/10:v)).join(' | '))};
+ let LO=[];try{new PerformanceObserver(l=>l.getEntries().forEach(e=>LO.push({s:e.startTime,d:e.duration,r:e.renderStart?e.startTime+e.duration-e.renderStart:0,st:e.styleAndLayoutStart?e.startTime+e.duration-e.styleAndLayoutStart:0}))).observe({type:'long-animation-frame',buffered:false})}catch(e){}
+ // how evenly pictures come while f runs its course
+ const film=async(name,f,ms)=>{await wait(350);LO=[];const d0=T.draws,s0=T.starts,F=[];let on=true,l=performance.now();const lp=t=>{const n=performance.now();F.push(n-l);l=n;if(on)requestAnimationFrame(lp)};requestAnimationFrame(lp);await raf();await raf();F.length=0;l=performance.now();const t0=l;f();const js=performance.now()-t0;await wait(ms);on=false;const G=F.slice();const el=performance.now()-t0;
+   say(name,{call:js,longest:Math.max(...G),'late>20':G.filter(x=>x>20).length,'late>33':G.filter(x=>x>33).length,pictures:G.length,of:Math.round(el/16.7),drawn3D:T.draws-d0,start3D:T.starts-s0,busy:LO.reduce((a,e)=>a+e.d,0)});return F};
+ await wait(2500);if(T.load)T.load();await wait(300);
+ S.chat=[];S.chats=[];
+ await film('nothing, Today',()=>{},1000);
+ await film('open, empty, first',open,1000);await film('close',close,700);await film('open, empty, second',open,1000);await film('close',close,700);
+ S.chat=talk(4);S.talk={id:'t1',t:'Test',at:Date.now()};
+ await film('open, 4 messages, first',open,1200);await film('close',close,700);await film('open, 4, second',open,1200);await film('close',close,700);
+ S.chat=talk(40);
+ await film('open, 40, first',open,1400);
+ const b=document.querySelector('.talk');await film('scroll 40',()=>{const t0=performance.now(),h=b.scrollHeight;const go=()=>{const k=(performance.now()-t0)/1200;if(k>=1)return;b.scrollTop=h*(1-k);requestAnimationFrame(go)};go()},1300);b.scrollTop=b.scrollHeight;
+ const t=document.querySelector('#cq');let ks=[];await film('type 24 letters, 40',()=>{let i=0;const go=()=>{if(i>=24)return;const k=performance.now();t.value+='how much rest do i need '[i++];t.dispatchEvent(new Event('input',{bubbles:true}));void t.offsetHeight;ks.push(performance.now()-k);setTimeout(go,40)};go()},1300);say('  one letter',{mean:ks.reduce((a,x)=>a+x,0)/ks.length,longest:Math.max(...ks)});t.value='';t.dispatchEvent(new Event('input',{bubbles:true}));
+ const sh=document.querySelector('.sheet.chat');await film('keyboard up, 40',()=>{if(window.Coach.kb)Coach.kb(300);else{sh.style.setProperty('--kb','300px');sh.classList.add('chkb')}},600);await film('keyboard down, 40',()=>{if(window.Coach.kb)Coach.kb(0);else{sh.style.setProperty('--kb','0px');sh.classList.remove('chkb')}},600);
+ await film('close, 40',close,700);await film('open, 40, second',open,1400);await film('close, 40',close,700);
+ if(window.Sheets){await film('exercise sheet',()=>Sheets.exercise(ids[0]),1000);await film('close',()=>UI.closeSheet(),700);await film('exercise sheet, second',()=>Sheets.exercise(ids[1]),1000);await film('close',()=>UI.closeSheet(),700);await film('settings sheet',()=>Sheets.profile(),1000);await film('close',()=>UI.closeSheet(),700)}
+ if(T.rest)T.rest();
+ box.innerHTML='<li>'+('version '+BUILD.n+' slow '+(q.get('slow')||0)+' cores '+navigator.hardwareConcurrency+' '+innerWidth+'x'+innerHeight+' dpr '+devicePixelRatio+'\n'+out.join('\n')+'\nDONE').split('\n').join('<\/li><li>')+'<\/li>';box.style.display='block'})().catch(e=>{const p=document.createElement('pre');p.style.cssText='position:fixed;left:0;top:0;z-index:99;background:#fff;color:#000';p.textContent='BROKE '+e.stack+'\nDONE';document.body.append(p)});
+</script>
+</body>
+</html>
