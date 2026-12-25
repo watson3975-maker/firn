@@ -1,4 +1,4 @@
-window.BUILD={"n": "3.9", "t": 1798184017183};window.VERSION=(b=>{const d=new Date(b.t),z=x=>String(x).padStart(2,'0');return b.n+', '+d.getDate()+' '+'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')[d.getMonth()]+' '+z(d.getHours())+':'+z(d.getMinutes())})(window.BUILD);
+window.BUILD={"n": "4.0", "t": 1798184929279};window.VERSION=(b=>{const d=new Date(b.t),z=x=>String(x).padStart(2,'0');return b.n+', '+d.getDate()+' '+'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')[d.getMonth()]+' '+z(d.getHours())+':'+z(d.getMinutes())})(window.BUILD);
 window.FILES={"fig/figure.bin":"a/figure.46f0325c6b.bin","fig/mu-d.webp":"a/mu-d.2f40ba3ca7.webp","fig/mu-l.webp":"a/mu-l.4b493764bc.webp","fig/skin_c.webp":"a/skin_c.2bc60bd1c2.webp","fig/skin_id.png":"a/skin_id.2401645cb8.png","fig/skin_m.webp":"a/skin_m.ba2e00c3a5.webp","fig/skin_n.webp":"a/skin_n.e43adda31f.webp","fig/th-d.webp":"a/th-d.5155e9133f.webp","fig/th-l.webp":"a/th-l.cb350a1709.webp","fig/ex/air-squat.bin":"a/air-squat.036dcb4bda.bin","fig/ex/assisted-pullup.bin":"a/assisted-pullup.292ba94fbd.bin","fig/ex/back-lunge.bin":"a/back-lunge.3249647795.bin","fig/ex/bb-bench.bin":"a/bb-bench.5f66cfde7e.bin","fig/ex/bb-curl.bin":"a/bb-curl.ad76d1a701.bin","fig/ex/bb-press.bin":"a/bb-press.34cd1f16e8.bin","fig/ex/bb-row.bin":"a/bb-row.5927dfa4e8.bin","fig/ex/cable-crunch.bin":"a/cable-crunch.a9337e1fd4.bin","fig/ex/cable-curl.bin":"a/cable-curl.8555389497.bin","fig/ex/cable-fly.bin":"a/cable-fly.eaf8bffcde.bin","fig/ex/cable-lateral.bin":"a/cable-lateral.53686efb54.bin","fig/ex/cable-row.bin":"a/cable-row.d6e7bcfb37.bin","fig/ex/calf-machine.bin":"a/calf-machine.b20cb27cdc.bin","fig/ex/calf-raise.bin":"a/calf-raise.14a2d7906f.bin","fig/ex/case-row.bin":"a/case-row.a4a3e626de.bin","fig/ex/close-push-up.bin":"a/close-push-up.76b1ff99cb.bin","fig/ex/db-bench.bin":"a/db-bench.e94723189e.bin","fig/ex/db-lateral.bin":"a/db-lateral.940e7533fe.bin","fig/ex/db-overhead-ext.bin":"a/db-overhead-ext.7e774749d0.bin","fig/ex/db-press.bin":"a/db-press.16b0862175.bin","fig/ex/db-rdl.bin":"a/db-rdl.b8b39e5b8f.bin","fig/ex/db-row.bin":"a/db-row.2324bed7d9.bin","fig/ex/dip.bin":"a/dip.e48881894e.bin","fig/ex/f-barbell-deadlift.bin":"a/f-barbell-deadlift.686ff82bc9.bin","fig/ex/f-chin-up.bin":"a/f-chin-up.9d708cca85.bin","fig/ex/f-close-grip-barbell-bench-press.bin":"a/f-close-grip-barbell-bench-press.0ecd208faa.bin","fig/ex/f-crunches.bin":"a/f-crunches.8dabd8ae67.bin","fig/ex/f-dumbbell-rear-lunge.bin":"a/f-dumbbell-rear-lunge.fde855848f.bin","fig/ex/f-front-barbell-squat.bin":"a/f-front-barbell-squat.b2092cf2f3.bin","fig/ex/f-front-two-dumbbell-raise.bin":"a/f-front-two-dumbbell-raise.3ce5246561.bin","fig/ex/f-goblet-squat.bin":"a/f-goblet-squat.f7dde1ac67.bin","fig/ex/f-good-morning.bin":"a/f-good-morning.70f87620e6.bin","fig/ex/f-lying-triceps-press.bin":"a/f-lying-triceps-press.0a953fadf4.bin","fig/ex/f-reverse-barbell-curl.bin":"a/f-reverse-barbell-curl.1bedce85bd.bin","fig/ex/f-sumo-deadlift.bin":"a/f-sumo-deadlift.88d2bc2d7a.bin","fig/ex/f-tricep-dumbbell-kickback.bin":"a/f-tricep-dumbbell-kickback.a62e5fe023.bin","fig/ex/f-upright-barbell-row.bin":"a/f-upright-barbell-row.03bfe37572.bin","fig/ex/face-pull.bin":"a/face-pull.e65489f068.bin","fig/ex/glute-bridge.bin":"a/glute-bridge.9d57f1e50e.bin","fig/ex/hammer-curl.bin":"a/hammer-curl.e9f4a65a63.bin","fig/ex/hip-thrust.bin":"a/hip-thrust.9048279439.bin","fig/ex/incline-bb.bin":"a/incline-bb.7aae9c21f3.bin","fig/ex/incline-curl.bin":"a/incline-curl.ee48fb09dc.bin","fig/ex/incline-db.bin":"a/incline-db.d4746b43c8.bin","fig/ex/lat-pulldown.bin":"a/lat-pulldown.7328e75dbe.bin","fig/ex/leg-curl.bin":"a/leg-curl.3f5012f316.bin","fig/ex/leg-extension.bin":"a/leg-extension.664f7a4aef.bin","fig/ex/leg-press.bin":"a/leg-press.d4445fafa9.bin","fig/ex/leg-raise.bin":"a/leg-raise.e996ac08f8.bin","fig/ex/machine-press.bin":"a/machine-press.2b0b6446d8.bin","fig/ex/machine-row.bin":"a/machine-row.1a992957a6.bin","fig/ex/machine-shoulder.bin":"a/machine-shoulder.f793f7ea35.bin","fig/ex/overhead-ext.bin":"a/overhead-ext.99d3cc6201.bin","fig/ex/pec-deck.bin":"a/pec-deck.c1d7e13ae8.bin","fig/ex/pike-push-up.bin":"a/pike-push-up.b9482a59fb.bin","fig/ex/plank.bin":"a/plank.ba81b00f9a.bin","fig/ex/pull-up.bin":"a/pull-up.47b64ebdde.bin","fig/ex/push-up.bin":"a/push-up.2f581e9f53.bin","fig/ex/pushdown.bin":"a/pushdown.6481f662a6.bin","fig/ex/rdl.bin":"a/rdl.e9b154d402.bin","fig/ex/rear-fly.bin":"a/rear-fly.f2eb6efc28.bin","fig/ex/rest.bin":"a/rest.37ddb945af.bin","fig/ex/shrug.bin":"a/shrug.b07b7c1b8f.bin","fig/ex/split-squat.bin":"a/split-squat.aebde0e028.bin","fig/ex/squat.bin":"a/squat.67a7f26ba5.bin","fig/ex/step-calf-raise.bin":"a/step-calf-raise.65b757e1e8.bin","fig/ex/superman.bin":"a/superman.b7f92dc50b.bin","lib/zx.js":"a/zx.1af3e82a6b.js","lib/zx.wasm":"a/zx.98354cd653.wasm"};
 /* Exercise library. Own names, cues and ratings; no third-party text or media.
    m: muscle share per set (1 = direct, 0.5 = helps, as counted in the volume research)
@@ -450,7 +450,7 @@ float h13(vec3 p){p=fract(p*.1031);p+=dot(p,p.zyx+31.32);return fract((p.x+p.y)*
 float reach(vec3 p,float h){return clamp(p.y/1.90,0.,1.)*.78+min(abs(p.x)*.14,.09)+h*.12;}
 `;
 // in the pieces: what isn't there yet is left out, its edge glows for a moment
-const GROW=`float grow(vec3 p){if(form>=1.)return 0.;float q=(form*1.30-reach(p,vn(p*46.)*.7+vn(p*150.)*.3))/.085;if(q<0.)discard;return 1.-smoothstep(0.,1.,q);}
+const GROW=`float grow(vec3 p){float far=form*1.30-reach(p,.5);if(far>.16)return 0.;if(far<-.07)discard;float q=(form*1.30-reach(p,vn(p*46.)*.7+vn(p*150.)*.3))/.085;if(q<0.)discard;return 1.-smoothstep(0.,1.,q);}
 `;
 const LIGHT=`uniform vec3 eye,Lk,side;uniform mat4 SV;uniform sampler2DShadow sm;uniform sampler2D sd;uniform float day,fade;
 const vec2 D[16]=vec2[16](vec2(.0,.0),vec2(-.39,.19),vec2(.15,-.47),vec2(.42,.31),vec2(-.29,-.53),vec2(-.13,.62),vec2(.67,-.12),vec2(-.70,-.14),vec2(.42,-.64),vec2(.35,.74),vec2(-.62,.58),vec2(-.62,-.66),vec2(.93,.27),vec2(.06,-.96),vec2(-.97,.24),vec2(.86,-.52));
@@ -567,9 +567,9 @@ const DB_VS=HEAD+SKIN+KEYS+`layout(location=0) in vec3 p;layout(location=4) in u
 const DT_VS=HEAD+`layout(location=0) in vec3 p;uniform mat4 VP,Mo;void main(){gl_Position=VP*Mo*vec4(p,1.);}`;
 const D_FS=HEAD+`void main(){}`;
 // snow: grains that come from the air and land where the skin is, or a set that lands in the muscle it trains (who, go)
-const GRAIN_VS=HEAD+SKIN+KEYS+FORM+`layout(location=0) in vec3 p;layout(location=3) in vec2 uv;layout(location=4) in uvec4 wi;layout(location=5) in vec4 ww;uniform mat4 VP;uniform float pt,who,go;uniform vec3 src;uniform sampler2D tm,ti;out float al,wm;
+const GRAIN_VS=HEAD+SKIN+KEYS+FORM+`layout(location=0) in vec3 p;layout(location=3) in vec2 uv;layout(location=4) in uvec4 wi;layout(location=5) in vec4 ww;uniform mat4 VP;uniform float pt,who,go,keep;uniform vec3 src;uniform sampler2D tm,ti;out float al,wm;
 float h1(float n){return fract(sin(n*12.9898)*43758.5453);}
-void main(){float n=float(gl_VertexID),a=h1(n),b=h1(n+7.3),c=h1(n+3.1);vec4 k=key();vec3 P=bone(wi,ww)*vec4(p+k.xyz*dsc,1.);al=0.;wm=0.;float r=.0032+.0058*b*b;vec3 Q=P;
+void main(){float n=float(gl_VertexID),a=h1(n),b=h1(n+7.3),c=h1(n+3.1);if(who<0.&&h1(n+11.7)>keep){gl_Position=vec4(2.,2.,2.,1.);gl_PointSize=0.;al=wm=0.;return;}vec4 k=key();vec3 P=bone(wi,ww)*vec4(p+k.xyz*dsc,1.);al=0.;wm=0.;float r=(.0032+.0058*b*b)*(who<0.?1.32:1.);vec3 Q=P;
  if(who>=0.){vec3 m=textureLod(tm,uv,0.).rgb;int id=int(textureLod(ti,uv,0.).r*255.+.5);if(m.r<.45||float(m.g>.5?id>>4:id&15)!=who||a>.62){gl_Position=vec4(2.,2.,2.,1.);gl_PointSize=0.;return;}
   float e=clamp((go*1.55-c*.55),0.,1.),u=1.-e;u=u*u*(1.+.35*u);vec3 off=vec3(cos(a*6.28),(b-.5)*1.6,sin(a*6.28))*.34*sin(3.1416*e);Q=mix(P,src+vec3(a-.5,(b-.5)*.3,c-.5)*.5,clamp(u,0.,1.))+off;al=smoothstep(0.,.12,e)*(1.-smoothstep(.93,1.,e));wm=1.;r*=1.15;}
  else{float q=form*1.30-reach(p,c),e=clamp(q/.46+1.,0.,1.),u=pow(1.-e,1.45),w=a*6.2832+u*2.6;vec3 S=vec3(sin(w)*(.35+1.25*b),.55+1.5*c,cos(w)*(.35+1.05*b));Q=P*vec3(1.-u*.55,1.,1.-u*.55)+S*u;
@@ -592,6 +592,9 @@ const persp=(f,a,n,z)=>{const t=1/Math.tan(f/2);return[t/a,0,0,0,0,t,0,0,0,0,(z+
 const ortho=(s,n,f)=>[1/s,0,0,0,0,1/s,0,0,0,0,-2/(f-n),0,0,0,-(f+n)/(f-n),1];
 const look=(e,c,u)=>{const z=nrm(sub(e,c)),x=nrm(cross(u,z)),y=cross(z,x);return[x[0],y[0],z[0],0,x[1],y[1],z[1],0,x[2],y[2],z[2],0,-dot(x,e),-dot(y,e),-dot(z,e),1]};
 const hex=h=>[1,3,5].map(i=>{const c=parseInt(h.slice(i,i+2),16)/255;return c<=.04045?c/12.92:Math.pow((c+.055)/1.055,2.4)});
+// He is only ever in pieces in the opening. All the rest of the time the drawing leaves nothing out, which is much less work for a phone.
+const whole=s=>s.replace(GROW,'float grow(vec3 p){return 0.;}\n');
+const MORE={bodyF:()=>[BODY_VS,BODY_FS],hairF:()=>[HAIR_VS,HAIR_FS],thingF:()=>[THING_VS,THING_FS()],grain:()=>[GRAIN_VS,GRAIN_FS],snow:()=>[SNOW_VS,SNOW_FS]},PIECES=['bodyF','hairF','thingF','grain'];
 // the camera: which part of the picture it fills (fr), from where it looks
 function lens(c,fr,yaw0,pit0,zoom,wh){const fw=Math.max(.02,fr[2]),fh=Math.max(.02,fr[3]),asp=wh*fw/fh,yaw=(c[0]+yaw0)*RAD,pit=clamp(c[1]+pit0,-80,80)*RAD,ctr=[c[2],c[3],c[4]],fov=c[6]*RAD,hf=Math.min(fov,2*Math.atan(Math.tan(fov/2)*asp)),dist=c[5]*zoom/Math.sin(hf/2),eye=add(ctr,mul([Math.sin(yaw)*Math.cos(pit),Math.sin(pit),Math.cos(yaw)*Math.cos(pit)],dist));
   const Pm=persp(fov,asp,.1,40),ox=fr[0]*2+fw-1,oy=1-fr[1]*2-fh;for(let i=0;i<4;i++){Pm[i*4]=Pm[i*4]*fw+Pm[i*4+3]*ox;Pm[i*4+1]=Pm[i*4+1]*fh+Pm[i*4+3]*oy}return{VP:m4m(Pm,look(eye,ctr,[0,1,0])),eye,ctr,fov,yaw,fh}}
@@ -605,11 +608,13 @@ class Stage{
     this.theme='light';this.yaw=0;this.pit=0;this.zoom=1;this.fade=1;this.frame=null;this.act=new Float32Array(16);this.form=1;this.snow=0;this.clock=0;this.sets=null;this.D=data;this.P={};if(!o.soft)for(const _ of this.build(data));}
   // the same start in small steps with a picture of the page between them. The chip gets all programs first and says when they are ready.
   static async soft(cv,data,off=()=>false){const s=new Stage(cv,data,{soft:1}),rest=()=>new Promise(r=>requestAnimationFrame(()=>setTimeout(r,0)));for(const ready of s.build(data)){await rest();for(let i=0;ready&&i<240&&!ready();i++)await rest();if(off())return null}return s}
-  *build(data){const gl=this.gl,L=Object.entries({body:[BODY_VS,BODY_FS],hair:[HAIR_VS,HAIR_FS],thing:[THING_VS,THING_FS()],db:[DB_VS,D_FS],dt:[DT_VS,D_FS],floor:[FLOOR_VS,FLOOR_FS],grain:[GRAIN_VS,GRAIN_FS],snow:[SNOW_VS,SNOW_FS]}),Q={};
+  *build(data){const gl=this.gl,L=Object.entries({body:[BODY_VS,whole(BODY_FS)],hair:[HAIR_VS,whole(HAIR_FS)],thing:[THING_VS,whole(THING_FS())],db:[DB_VS,D_FS],dt:[DT_VS,D_FS],floor:[FLOOR_VS,FLOOR_FS]}),Q={};
     for(const[k,[v,f]]of L){Q[k]=this.ask(v,f);yield}const x=gl.getExtension('KHR_parallel_shader_compile');
-    for(const[k]of L){yield x&&(()=>gl.getProgramParameter(Q[k].p,x.COMPLETION_STATUS_KHR));if(k!=='grain'&&k!=='snow')this.P[k]=this.done(Q[k]);else try{this.P[k]=this.done(Q[k])}catch(e){this.P[k]=null}}
+    for(const[k]of L){yield x&&(()=>gl.getProgramParameter(Q[k].p,x.COMPLETION_STATUS_KHR));this.P[k]=this.done(Q[k])}
     yield;this.shadowMap();yield;for(const _ of this.body(data))yield;const f=[];const F=[[-1,-1],[1,-1],[1,1],[-1,-1],[1,1],[-1,1]];F.forEach(q=>f.push(...q));this.fl=this.vao([[0,new Float32Array(f),2]]);
     this.white=this.tex(new Uint8Array([255,255,255,255]),1,1)}
+  // what only the opening and the setup need: made when they ask for it. true: all of it is there
+  more(L){const gl=this.gl,x=gl.getExtension('KHR_parallel_shader_compile'),Q=this.Q||(this.Q={});let ok=true;for(const k of L)if(this.P[k]===undefined&&!Q[k])Q[k]=this.ask(...MORE[k]());for(const k of L){if(this.P[k]!==undefined)continue;if(x&&!gl.getProgramParameter(Q[k].p,x.COMPLETION_STATUS_KHR)){ok=false;continue}try{this.P[k]=this.done(Q[k])}catch(e){this.P[k]=null}}return ok}
   ask(v,f){const gl=this.gl,mk=(t,s)=>{const h=gl.createShader(t);gl.shaderSource(h,s);gl.compileShader(h);return h},p=gl.createProgram(),s=[mk(gl.VERTEX_SHADER,v),mk(gl.FRAGMENT_SHADER,f)];s.forEach(h=>gl.attachShader(p,h));gl.bindAttribLocation(p,6,'k0');gl.bindAttribLocation(p,7,'k1');gl.bindAttribLocation(p,8,'k2');gl.linkProgram(p);return{p,s}}
   done({p,s}){const gl=this.gl;if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw new Error(s.map(h=>gl.getShaderInfoLog(h)).join('\n')+gl.getProgramInfoLog(p));
     const u={},n=gl.getProgramParameter(p,gl.ACTIVE_UNIFORMS);for(let i=0;i<n;i++){const a=gl.getActiveUniform(p,i);u[a.name.replace('[0]','')]=gl.getUniformLocation(p,a.name)}return{p,u}}
@@ -651,19 +656,20 @@ class Stage{
     let u=this.setup(this.P.db,{VP:X.SV,M:s.M});gl.bindVertexArray(this.b.v);this.keys(u,this.cur);gl.drawElements(gl.TRIANGLES,this.b.c,this.b.it,0);this.worn.forEach((w,i)=>{gl.bindVertexArray(w.v);this.keys(u,this.cur&&i<3,!i);gl.drawElements(gl.TRIANGLES,w.c,w.it,0)});
     u=this.setup(this.P.dt,{VP:X.SV});for(const t of things){if((t.ghost??1)<.6)continue;gl.uniformMatrix4fv(u.Mo,false,t.M);gl.bindVertexArray(t.g.v);gl.drawElements(gl.TRIANGLES,t.g.c,t.g.it,t.g.off||0)}gl.disable(gl.POLYGON_OFFSET_FILL);
     // picture
-    gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,W,H);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);if(this.fade<=.002)return;this.tx(0,this.sm.t);this.tx(7,this.sm.t);gl.bindSampler(7,this.sm.p);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);
+    gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,W,H);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);if(this.fade<=.002)return;const F=this.form<1;if(F&&this.more(PIECES),this.snow>.003)this.more(['snow']);if(F&&this.form<=-.33){this.flakes(X,ctr,H*fh/(2*Math.tan(fov/2))*2);return}this.tx(0,this.sm.t);this.tx(7,this.sm.t);gl.bindSampler(7,this.sm.p);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);
     const floor=()=>{if(this.nofloor)return;gl.enable(gl.BLEND);gl.depthMask(false);u=this.setup(this.P.floor,X);if(this.form<1)gl.uniform1f(u.fade,this.fade*Math.max(0,Math.min(1,(this.form-.12)/.6)));gl.uniform3fv(u.ctr,[ctr[0],0,ctr[2]]);gl.uniform1f(u.rad,2.3);gl.uniform4fv(u.kw,s.floor?this.kw:[1,0,0,0]);gl.uniform3fv(u.shc,day?[.13,.105,.085]:[0,0,0]);this.tx(1,s.floor||this.white);gl.uniform1i(u.fs,1);gl.uniform4fv(u.fr,s.floorAt||[0,0,4,4]);gl.bindVertexArray(this.fl.v);gl.drawArrays(gl.TRIANGLES,0,6);gl.depthMask(true);gl.disable(gl.BLEND)};
     const pal=PAL[this.theme];
-    u=this.setup(this.P.body,X);const T=this.T;[T.n,T.c,T.m,T.i].forEach((t,i)=>this.tx(1+i,t));gl.uniform1i(u.tn,1);gl.uniform1i(u.tc,2);gl.uniform1i(u.tm,3);gl.uniform1i(u.ti,4);gl.uniform1fv(u.act,this.act);gl.uniform3fv(u.glow,pal.glow);gl.uniform3fv(u.tint,pal.tint);gl.uniform1f(u.pulse,s.pulse??.5);gl.uniform1f(u.nk,1);gl.bindVertexArray(this.b.v);this.keys(u,this.cur);gl.drawElements(gl.TRIANGLES,this.b.c,this.b.it,0);
-    u=this.setup(this.P.thing,X);gl.uniform4fv(u.mc,MCOL);gl.uniform4fv(u.mp,MPAR);gl.uniform1fv(u.act,this.act);gl.uniform3fv(u.glow,pal.glow);gl.uniform1f(u.pulse,s.pulse??.5);gl.uniform1f(u.rs,1);gl.uniform1f(u.worn,1);gl.uniform1f(u.ghost,1);this.worn.forEach((w,i)=>{gl.bindVertexArray(w.v);this.keys(u,this.cur&&i<3,!i);gl.drawElements(gl.TRIANGLES,w.c,w.it,0)});
-    const pieces=soft=>{u=this.setup(this.P.thing,X);if(u.form)gl.uniform1f(u.form,1);gl.uniform1f(u.worn,0);gl.vertexAttribI4ui(4,0,0,0,0);gl.vertexAttrib4f(5,1,0,0,0);for(const t of things){const g=t.ghost??1;if(g<.01||(g<1)!==soft)continue;if(g<1)gl.enable(gl.BLEND);gl.uniform1f(u.ghost,g);gl.uniform1f(u.rs,t.baked?3:1);gl.uniformMatrix4fv(u.Mo,false,t.M);gl.bindVertexArray(t.g.v);this.keys(u,t.baked);gl.drawElements(gl.TRIANGLES,t.g.c,t.g.it,t.g.off||0);if(g<1)gl.disable(gl.BLEND)}};pieces(false);
-    if(this.h&&this.form>.3){u=this.setup(this.P.hair,X);gl.uniform4fv(u.Hb,s.M.subarray(HB,HB+12));gl.uniform3fv(u.hairc,pal.hair);gl.bindVertexArray(this.h.v);gl.drawElements(gl.TRIANGLES,this.h.c,this.h.it,0)}
+    u=this.setup(F&&this.P.bodyF||this.P.body,X);const T=this.T;[T.n,T.c,T.m,T.i].forEach((t,i)=>this.tx(1+i,t));gl.uniform1i(u.tn,1);gl.uniform1i(u.tc,2);gl.uniform1i(u.tm,3);gl.uniform1i(u.ti,4);gl.uniform1fv(u.act,this.act);gl.uniform3fv(u.glow,pal.glow);gl.uniform3fv(u.tint,pal.tint);gl.uniform1f(u.pulse,s.pulse??.5);gl.uniform1f(u.nk,1);gl.bindVertexArray(this.b.v);this.keys(u,this.cur);gl.drawElements(gl.TRIANGLES,this.b.c,this.b.it,0);
+    u=this.setup(F&&this.P.thingF||this.P.thing,X);gl.uniform4fv(u.mc,MCOL);gl.uniform4fv(u.mp,MPAR);gl.uniform1fv(u.act,this.act);gl.uniform3fv(u.glow,pal.glow);gl.uniform1f(u.pulse,s.pulse??.5);gl.uniform1f(u.rs,1);gl.uniform1f(u.worn,1);gl.uniform1f(u.ghost,1);this.worn.forEach((w,i)=>{gl.bindVertexArray(w.v);this.keys(u,this.cur&&i<3,!i);gl.drawElements(gl.TRIANGLES,w.c,w.it,0)});
+    const pieces=soft=>{if(!things.length)return;u=this.setup(this.P.thing,X);if(F){gl.uniform4fv(u.mc,MCOL);gl.uniform4fv(u.mp,MPAR);gl.uniform1fv(u.act,this.act);gl.uniform3fv(u.glow,pal.glow);gl.uniform1f(u.pulse,s.pulse??.5)}gl.uniform1f(u.worn,0);gl.vertexAttribI4ui(4,0,0,0,0);gl.vertexAttrib4f(5,1,0,0,0);for(const t of things){const g=t.ghost??1;if(g<.01||(g<1)!==soft)continue;if(g<1)gl.enable(gl.BLEND);gl.uniform1f(u.ghost,g);gl.uniform1f(u.rs,t.baked?3:1);gl.uniformMatrix4fv(u.Mo,false,t.M);gl.bindVertexArray(t.g.v);this.keys(u,t.baked);gl.drawElements(gl.TRIANGLES,t.g.c,t.g.it,t.g.off||0);if(g<1)gl.disable(gl.BLEND)}};pieces(false);
+    if(this.h&&this.form>.3){u=this.setup(F&&this.P.hairF||this.P.hair,X);gl.uniform4fv(u.Hb,s.M.subarray(HB,HB+12));gl.uniform3fv(u.hairc,pal.hair);gl.bindVertexArray(this.h.v);gl.drawElements(gl.TRIANGLES,this.h.c,this.h.it,0)}
     floor();if(things.some(t=>(t.ghost??1)<1))pieces(true);
     const pt=H*fh/(2*Math.tan(fov/2))*2;
-    if(this.P.grain&&(this.form<1||this.sets&&this.sets.length)){gl.enable(gl.BLEND);gl.depthMask(false);u=this.setup(this.P.grain,X);gl.uniform1f(u.pt,pt);gl.uniform1i(u.tm,3);gl.uniform1i(u.ti,4);this.tx(3,T.m);this.tx(4,T.i);
+    if((F||this.sets&&this.sets.length)&&(this.more(['grain']),this.P.grain)){gl.enable(gl.BLEND);gl.depthMask(false);u=this.setup(this.P.grain,X);gl.uniform1f(u.pt,pt);gl.uniform1f(u.keep,this.keep||.38);gl.uniform1i(u.tm,3);gl.uniform1i(u.ti,4);this.tx(3,T.m);this.tx(4,T.i);
       const run=(who,go,src,L)=>{gl.uniform1f(u.who,who);gl.uniform1f(u.go,go);gl.uniform3fv(u.src,src);L.forEach((b,i)=>{gl.bindVertexArray(b.v);this.keys(u,this.cur&&i<4,i===1);gl.drawArrays(gl.POINTS,0,b.nv)})};
       if(this.form<1)run(-1,0,[0,0,0],[this.b,...this.worn.slice(0,3)]);if(this.sets)for(const q of this.sets)run(q.m,q.t,q.from||[0,-.2,1.2],[this.b]);gl.depthMask(true);gl.disable(gl.BLEND)}
-    if(this.P.snow&&this.snow>.003){gl.enable(gl.BLEND);gl.depthMask(false);u=this.setup(this.P.snow,X);gl.uniform1f(u.snow,this.snow);gl.uniform1f(u.pt,pt);gl.uniform1f(u.clock,this.clock);gl.uniform3fv(u.ctr,[ctr[0],0,ctr[2]]);gl.bindVertexArray(null);gl.disableVertexAttribArray(0);gl.drawArrays(gl.POINTS,0,340);gl.depthMask(true);gl.disable(gl.BLEND)}
+    this.flakes(X,ctr,pt);gl.bindVertexArray(null)}
+  flakes(X,ctr,pt){const gl=this.gl;if(this.P.snow&&this.snow>.003){gl.enable(gl.BLEND);gl.depthMask(false);const u=this.setup(this.P.snow,X);gl.uniform1f(u.snow,this.snow);gl.uniform1f(u.pt,pt);gl.uniform1f(u.clock,this.clock);gl.uniform3fv(u.ctr,[ctr[0],0,ctr[2]]);gl.bindVertexArray(null);gl.disableVertexAttribArray(0);gl.drawArrays(gl.POINTS,0,340);gl.depthMask(true);gl.disable(gl.BLEND)}
     gl.bindVertexArray(null)}
 }
 const PAL={light:{glow:hex('#CB3A20'),tint:[.92,.89,.88],hair:hex('#3B2A20')},dark:{glow:hex('#D9411F'),tint:[.94,.91,.90],hair:hex('#38281F')}};
@@ -705,6 +711,13 @@ class Stage{
   async warm(){this.based=true;if(this.next)this.take(this.next)}
   // show an exercise ('rest' = standing). The old one keeps moving until the new one is here.
   show(id,acts,o={}){this.setActs(acts||{});if(id===this.want)return;this.want=id;this.error=null;if(o.cut&&this.id!==id&&!this.up.has(id)){this.cur=null;this.play=null;this.ready=false;this.mv=0}this.next={id,cut:o.cut};if(this.based)this.take(this.next)}
+  // an exercise that comes soon: its file is read and on the graphics chip before anything moves
+  async pre(id){const S=await scene(id);if(this.dead||!this.g||this.up.has(id))return;this.up.set(id,this.g.scene(S))}
+  // Everything the opening will need is drawn once where nobody sees it, so no picture has to wait for it later. false: not all of it is there yet
+  prime(id){const g=this.g,c=this.cur,M=this.M,cam=this.cam;if(!g||!c||!M||!g.more(['bodyF','hairF','thingF','grain','snow']))return false;const u=id&&this.up.get(id),gl=g.gl,was=[g.form,g.snow,g.fade],
+    one=(form,snow,o,things)=>{g.form=form;g.snow=snow;g.use(o);g.draw({M,cam,things,pulse:.4,floor:o.floor,floorAt:o.S.floorAt})};g.fade=.004;one(.5,1,c,[]);one(1,0,c,[]);if(u&&u!==c){one(1,.5,u,g.gear(u,0,.5));one(1,0,u,g.gear(u,0))}
+    [g.form,g.snow,g.fade]=was;g.use(c);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);if(gl.fenceSync){this.sync=gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE,0);gl.flush()}return true}
+  primed(){const g=this.g;if(!this.sync||!g)return true;const s=g.gl.getSyncParameter(this.sync,g.gl.SYNC_STATUS);if(s!==g.gl.SIGNALED&&s!==0)return false;g.gl.deleteSync(this.sync);this.sync=null;return true}
   setActs(a){MUS.forEach((k,i)=>this.actT[i]=a[k]||0)}
   async take(n){let S;try{S=await scene(n.id)}catch(e){if(this.next===n){this.next=null;this.want=null;this.error=e;this.cur=null;this.play=null;this.ready=false}return}if(this.dead||this.next!==n||!this.g)return;this.next=null;let u=this.up.get(n.id);if(!u){u=this.g.scene(S);this.up.set(n.id,u);for(const[k,v]of this.up){if(this.up.size<=5)break;if(k!==n.id&&!this.uses(v)){this.g.drop(v);this.up.delete(k)}}}else{this.up.delete(n.id);this.up.set(n.id,u)}
     const was=this.play;this.play={u,t:0,go:1,mv:0,from:null,gear:0,dur:GLIDE};
@@ -1134,7 +1147,7 @@ const figId=e=>known(e)?e.id:e.fig||(e.still?'rest':(like(e)||{id:'rest'}).id);
 function Viewer(own){this.own=own;this.st=null;this.cv=null;this.slot=null;this.o=null;this.run=false;this.last=0;this.vy=0;this.vis=0;this.d=[0,0,0,0,0];this.dv=[0,0,0,0,0];this.dts=[];this.lv=0;this.busy=-1e9;this.hold=0;this.odd=0}
 // what a phone has to draw: sharpness, and every picture or every second one. It starts at the first and steps down only if the phone falls behind.
 const LEVELS=[[2,1],[1.6,1],[1.3,1],[1.3,2]],TALL=.74;
-const ONE=[1,1];
+const ONE=[1,1],playing=()=>!!(root.Opening&&root.Opening.run);
 Viewer.prototype={
  start(){if(this.st||this.fail)return!!this.st;try{this.cv=this.own?document.createElement('canvas'):$('#gl');this.st=new Fig.Stage(this.cv,{soft:this.own});light(this.st);
     this.cv.addEventListener('webglcontextlost',e=>{e.preventDefault();this.st=null;if(!this.own){const c=this.cv.cloneNode();this.cv.replaceWith(c)}this.slot=null;setTimeout(restage,300)});return true}catch(e){this.fail=true;return false}},
@@ -1163,7 +1176,7 @@ Viewer.prototype={
    // a sheet that comes in, a chat that scrolls or a figure out of sight: he waits, the finger comes first
    if(this.own&&(t<this.hold||(this.slot&&this.slot._off))){this.last=t;this.go();return}
    // while the page scrolls or the glass moves, every second picture of the figure is enough: the finger comes first
-   if((LEVELS[this.lv][1]>1||t-this.busy<140||(root.Liquid&&root.Liquid.busy()&&!root.Pager.busy()))&&(this.odd^=1)&&!this.drag){this.go();return}
+   if((LEVELS[this.lv][1]>1||t-this.busy<140||(root.Liquid&&root.Liquid.busy()&&!root.Pager.busy()))&&(this.odd^=1)&&!this.drag&&!playing()){this.go();return}
    const raw=t-this.last,dt=Math.min(.05,Math.max(.001,(t-this.last)/1000)),go=this.go;this.last=t;
    if(document.hidden){go();return}if(!this.slot||!this.slot.isConnected)this.gone=true;
    this.vis=Math.max(0,Math.min(1,this.vis+(this.gone?-dt*6:dt*3.4)));const st=this.st;st.fade=this.vis*this.vis*(3-2*this.vis);if(this.own&&st.ready&&this.slot&&!this.slot._up){this.slot._up=1;this.slot.classList.add('shown')}
@@ -1177,7 +1190,7 @@ Viewer.prototype={
    else if(!this.drag){st.yaw+=this.vy*dt;this.vy*=Math.pow(.05,dt);if(o.spin&&!this.free&&!still())st.yaw+=o.spin*dt;if(o.home&&this.free&&Math.abs(this.vy)<6&&t-this.up>1400){this.free=false;this.turn(this.home(o))}}
    if(o.cycle&&o.cycle.length>1&&!o.stay&&!sw&&!still()&&!this.drag&&st.mv<=0&&!st.next&&(st.loops||0)>=2){this.ci=o.ci=(this.ci+1)%o.cycle.length;this.put(o.cycle[this.ci],o);st.loops=0;if(o.on)o.on(o.cycle[this.ci],this.ci)}
    st.fixed=still()?.5:undefined;this.size();if(this.fx)this.fx(dt,st);{const b=this.suit||ONE,k=Math.min(1,dt*7);st.tall=Math.abs(b[0]-st.tall)<.0004?b[0]:st.tall+(b[0]-st.tall)*k;st.broad=Math.abs(b[1]-st.broad)<.0004?b[1]:st.broad+(b[1]-st.broad)*k}if(!st.ready||this.waits)this.wait();const ty=sw?sw.yaw:0;st.yaw+=ty;try{st.render(dt)}catch(e){this.run=false;return}st.yaw-=ty;if(this.after)this.after(st);
-   if(raw<120)this.ms=(this.ms||raw)*.96+raw*.04;if(st.ready&&t-this.busy>400)this.watch(raw);go()},
+   if(raw<120)this.ms=(this.ms||raw)*.96+raw*.04;if(playing()){if(root.Opening.mark)root.Opening.mark(raw)}else if(st.ready&&t-this.busy>400)this.watch(raw);go()},
  // looks at 24 pictures at a time: too slow means one step lighter. If lighter does not help, the phone itself holds back (low power), and the sharp picture returns.
  watch(ms){if(this.capped||ms>120)return;const L=this.dts;L.push(ms);if(L.length<24)return;const m=[...L].sort((a,b)=>a-b)[14];L.length=0;const two=LEVELS[this.lv][1];if(m<20.5*two){this.was=0;return}
    if(this.was&&m>this.was*.93&&this.lv>1){this.capped=true;this.lv=0;return}if(this.lv<LEVELS.length-1){this.was=m;this.lv++}},
@@ -1421,35 +1434,56 @@ function init(){const a=$('#app');a.addEventListener('pointerdown',down);a.addEv
 root.Liquid={init,end,lane,busy:()=>!!g,make,place,step};
 })(window);
 
-;/* The opening: snow in the dark comes together to the man, the day breaks, and the app is there. Firn is old snow that has become firm. */
+;/* The opening: snow in the dark comes together to the man, the day breaks, and the app is there. Firn is old snow that has become firm.
+   First everything it needs is loaded and drawn once unseen. Only then does it start, and while it plays nothing else in the app works. */
 (function(root){
 const d=document,H=d.documentElement,UI=root.UI,A=root.App,{$}=UI,V=UI.Main;
 const app=()=>$('#app'),still=()=>UI.still(),ease=x=>{x=Math.max(0,Math.min(1,x));return x*x*x*(x*(x*6-15)+10)},out=x=>1-Math.pow(1-Math.max(0,Math.min(1,x)),3),mix=(a,b,t)=>a+(b-a)*t;
-const DAY=()=>UI.theme()==='dark'?.24:1,NIGHT=.09;let T=0,rate=1,phase='',goal=null,snow=0,fast=null;
+const DAY=()=>UI.theme()==='dark'?.24:1,NIGHT=.09,LONG=3600;let T=0,rate=1,phase='',fast=null,wait=[],run=0;
 const tint=()=>{if(root.Site)root.Site.tint()};
-// night: the dark room with the word in it. It is there with the first picture of the page, before anything else has loaded.
+// ---------- how smooth it was on this phone. Too many late pictures: the next one is lighter ----------
+const KEY='firn.open',LV=[{keep:.38},{keep:.17},{keep:0}];let mem={lv:0};try{mem=Object.assign(mem,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}let F=[];
+const lv=()=>LV[Math.max(0,Math.min(2,mem.lv|0))];
+const mark=ms=>{if(phase==='form'||phase==='dawn')F.push(ms)};
+function note(){const L=F;F=[];if(L.length<20)return;const s=[...L].sort((a,b)=>a-b),mid=s[s.length>>1],late=L.filter(x=>x>Math.max(26,mid*1.7)).length;Object.assign(mem,{mid:+mid.toFixed(1),long:Math.round(s[s.length-1]),late,n:L.length});
+  // the phone itself holds back (low power): lighter would not help
+  if(mid>29&&mid<37&&late<4){mem.low=1}else{mem.low=0;if((late>4||mid>21)&&mem.lv<2)mem.lv++}try{localStorage.setItem(KEY,JSON.stringify(mem))}catch(e){}}
+const last=()=>mem.n?`${Math.min(120,Math.round(1000/mem.mid))} pictures a second, longest wait ${mem.long} ms`:'Not played yet';
+// ---------- night: the dark room with the word in it. It is there with the first picture of the page, before anything else has loaded ----------
 function night(on){H.classList.toggle('dk',on);tint()}
 const isNight=()=>H.classList.contains('dk');
-function stop(){V.fx=null;const s=V.st;if(s){s.form=1;s.snow=0;s.day=DAY()}phase='';if(fast){d.removeEventListener('pointerdown',fast,true);fast=null}}
+function free(){run=0;const L=wait;wait=[];L.forEach(f=>setTimeout(f,350))}
+function stop(){note();V.fx=null;const s=V.st;if(s){s.form=1;s.snow=0;s.day=DAY();if(s.g)s.g.keep=0}phase='';if(fast){d.removeEventListener('pointerdown',fast,true);fast=null}free()}
 // the page comes in from its edges while the light comes up
 function arrive(){const a=app();a.classList.remove('opening');a.classList.add('arrive');setTimeout(()=>a.classList.remove('arrive'),1500)}
+// Everything ready: files read, on the graphics chip, every kind of drawing done once. Then go() with the next picture.
+function ready(ex,go,late){const t0=performance.now();let k=0,pre=null,calm=0;V.fx=(dt,s)=>{s.form=-.34;s.snow=0;s.day=NIGHT};
+  const look=()=>{if(phase!=='wait')return;const s=V.st;if(V.fail||performance.now()-t0>LONG){late();return}requestAnimationFrame(look);if(!s||!s.ready)return;s.form=-.34;s.snow=0;
+    if(!pre){pre=1;const L=(ex||[]).filter(Boolean);if(s.pre&&L.length)Promise.all(L.map(x=>s.pre(x).catch(()=>{}))).then(()=>{pre=2});else pre=2;return}
+    if(pre<2)return;if(!k){if(!s.prime||s.prime((ex||[])[0]))k=1;return}if(s.primed&&!s.primed())return;if(++calm<3)return;phase='go';go(s)};
+  requestAnimationFrame(look)}
 
 // ---------- every start of the app ----------
 function day(){if(!isNight())return;const a=app();if(still()||A.S.active||d.hidden){night(false);return}
-  a.classList.add('opening');const el=$('#open [data-stage]');el._s={acts:{},yaw:-24,at:[0,.115,1,.60],zoom:.95};UI.hold(el);T=0;rate=1;phase='wait';const t0=performance.now();
-  fast=()=>{rate=3.2;if(phase==='wait')leave()};d.addEventListener('pointerdown',fast,true);
+  a.classList.add('opening');const el=$('#open [data-stage]'),v=$('#view [data-stage]'),o=v&&v._s,first=o&&(o.cycle?o.cycle[o.ci||0]:o.ex),e=first&&root.GYM.byId[first];
+  el._s={acts:{},yaw:-24,at:[0,.115,1,.60],zoom:.95};UI.hold(el);T=0;rate=1;phase='wait';run=1;F=[];
   const leave=()=>{if(phase!=='wait')return;phase='late';UI.hold(null);night(false);arrive();stop();UI.restage()};
-  const look=setInterval(()=>{if(phase!=='wait'){clearInterval(look);return}const s=V.st;if(V.fail||performance.now()-t0>2600){clearInterval(look);leave();return}if(!s||!s.ready)return;clearInterval(look);phase='form';s.form=-.34;V.vis=1;s.born=-1e9;V.fx=step},16);
-  setTimeout(()=>{if(phase&&phase!=='late'){UI.hold(null);night(false);a.classList.remove('opening');stop();UI.restage()}},7000)}
-let turned=0;function step(dt,s){T+=dt*rate;const f=T/1.65;s.form=Math.min(1,mix(-.34,1.001,out(f*.9)*.55+ease(f)*.45));snow=T<1.5?out(T/.5)*.9:Math.max(0,.9-(T-1.5)/1.1);s.snow=snow;
-  if(phase==='form'){s.day=NIGHT;V.tw=null;V.vy=0;s.yaw=-24-Fig.yaw('rest')-46*(1-out(T/1.9));if(V.o)V.o.zoom=mix(.74,.95,ease(T/1.7));if(s.form>=1){phase='dawn';turned=T;UI.hold(null);night(false);arrive();UI.restage()}}
-  else{const k=(T-turned)/.95;s.day=mix(NIGHT,DAY(),ease(k));if(k>=1&&snow<=0)stop()}}
+  fast=()=>{rate=3.2;if(phase==='wait')leave()};d.addEventListener('pointerdown',fast,true);
+  ready([e&&UI.figId(e)],s=>{phase='form';V.vis=1;s.born=-1e9;V.last=performance.now();if(s.g)s.g.keep=lv().keep;V.fx=step},leave);
+  setTimeout(()=>{if(phase&&phase!=='late'){UI.hold(null);night(false);a.classList.remove('opening');stop();UI.restage()}},LONG+5000)}
+// the light comes first, the man's way to the exercise of today a moment later: never everything in the same picture
+let turned=0,away=0;function step(dt,s){dt=Math.min(dt,.034);T+=dt*rate;const plain=!lv().keep;
+  s.snow=T<1.5?out(T/.5)*.9:Math.max(0,.9-(T-1.5)/1.1);
+  if(phase==='form'){const f=T/1.65;s.form=plain?1:Math.min(1,mix(-.32,1.001,out(f*.9)*.55+ease(f)*.45));s.day=NIGHT;V.tw=null;V.vy=0;s.yaw=-24-Fig.yaw('rest')-46*(1-out(T/1.9));if(V.o)V.o.zoom=mix(.74,.95,ease(T/1.7));
+    if(s.form>=1&&(!plain||T>1.1)){phase='dawn';turned=T;away=0;night(false);arrive()}}
+  else{const k=(T-turned)/.95;s.day=mix(NIGHT,DAY(),ease(k));if(!away&&T-turned>.10){away=1;UI.hold(null);UI.restage()}if(k>=1&&s.snow<=0){if(!away)UI.hold(null);stop()}}}
 
 // ---------- the very first page: the same, but the night stays until you go on ----------
-function first(){night(true);T=0;phase='first';if(still()){V.fx=(dt,s)=>{s.day=NIGHT;s.snow=0;s.form=1};return}
-  let was=null;V.fx=(dt,s)=>{if(!s.ready){return}if(was!==s){was=s;T=0;s.born=-1e9;V.vis=1}T+=dt;const f=T/2.3;s.form=Math.min(1,mix(-.34,1.001,out(f*.9)*.55+ease(f)*.45));s.day=NIGHT;s.snow=out(T/1.2)*.95}}
-function dawn(){if(!isNight()&&phase!=='first')return;night(false);const from=V.st?V.st.day:NIGHT,sn=V.st?V.st.snow:0;let k=0;phase='dawn';if(still()){stop();return}V.fx=(dt,s)=>{k+=dt/1.1;s.form=Math.min(1,s.form+dt*1.6);s.day=mix(from,DAY(),ease(k));s.snow=Math.max(0,sn*(1-k*.8));if(k>=1.3&&s.form>=1)stop()}}
-root.Opening={day,first,dawn,night,stop,get on(){return!!phase}};
+function first(){night(true);T=0;phase='wait';run=1;if(still()){phase='stay';run=0;V.fx=(dt,s)=>{s.day=NIGHT;s.snow=0;s.form=1};return}
+  const go=s=>{phase='first';T=0;s.born=-1e9;V.vis=1;if(s.g)s.g.keep=lv().keep||.17;V.fx=(dt,s)=>{T+=Math.min(dt,.034);const f=T/2.3;s.form=Math.min(1,mix(-.32,1.001,out(f*.9)*.55+ease(f)*.45));s.day=NIGHT;s.snow=out(T/1.2)*.95;if(s.form>=1&&phase==='first'){phase='stay';free()}}};
+  ready(['incline-db'],go,()=>{phase='stay';free();V.fx=(dt,s)=>{s.day=NIGHT;s.form=1;s.snow=.95}})}
+function dawn(){if(!isNight()&&!phase)return;night(false);const from=V.st?V.st.day:NIGHT,sn=V.st?V.st.snow:0;let k=0;phase='light';if(run)free();if(still()){stop();return}V.fx=(dt,s)=>{k+=dt/1.1;s.form=s.form<0?1:Math.min(1,s.form+dt*1.6);s.day=mix(from,DAY(),ease(k));s.snow=Math.max(0,sn*(1-k*.8));if(k>=1.3&&s.form>=1)stop()}}
+root.Opening={day,first,dawn,night,stop,mark,last,then(f){if(run)wait.push(f);else f()},get phase(){return phase},get run(){return!!run},get on(){return!!phase}};
 })(window);
 
 ;/* One way to move along every line. Press: the line itself grows under the finger, nothing lies on top of it. Move: the swell follows, a bead stretches with its speed,
@@ -2203,6 +2237,7 @@ const SPOT={shoulders:['upperarm01.R',[-.235,1.555,.045],[-.6,.35,.7],0,'Shoulde
 const JOINT={shoulder:['upperarm01.R',[-.205,1.57,.05],[-.6,.35,.7],0,'Shoulder',14],elbow:['lowerarm01.R',[-.39,1.34,.03],0,0,'Elbow',33],wrist:['wrist.R',[-.53,1.20,.23],0,0,'Wrist',52],lowback:['spine05',[.03,1.13,-.10],[.1,0,-1],1,'Lower back',30],hip:['upperleg01.L',[.14,1.02,.07],[.6,0,.8],1,'Hip',48],knee:['lowerleg01.L',[.165,.57,.08],[.1,0,1],1,'Knee',67]};
 const JM={shoulder:['frontDelt','sideDelt'],elbow:['forearms'],wrist:['forearms'],lowback:['lowerBack'],hip:['glutes'],knee:['quads']};
 const fa=()=>{const a={};p.focus.flatMap(f=>E.FOCUS[f]||[]).forEach(m=>a[m]=1);return a},ja=()=>{const a={};p.avoid.flatMap(j=>JM[j]||[]).forEach(m=>a[m]=1);return a},acts=()=>mode==='grow'?fa():ja();
+const ver=()=>root.VERSION?`<p class="ver n" aria-label="Version ${root.VERSION}">${root.VERSION}</p>`:'';
 const cap=t=>`<p class="c m">${t}</p>`,wide=h=>`<div class="wide">${h}</div>`;
 const pick=(a,L,on)=>`<div class="pick">${L.map(([v,n])=>`<button data-${a}="${v}" aria-pressed="${on(v)}">${n}</button>`).join('')}</div>`;
 const hours=()=>{const m=p.days*p.minutes;return`${Math.floor(m/60)?Math.floor(m/60)+' h ':''}${m%60?m%60+' min ':''}a week`};
@@ -2239,16 +2274,19 @@ const HAND='<button class="grab" data-x aria-label="Close"></button>',can=()=>ag
 const calm=()=>{V.suit=null;V.after=null;if(V.st)V.st.sets=null};
 
 // ---------- a page ----------
-function draw(){clearInterval(wt);const id=ORDER[k],o=$('#onb');V.after=null;if(id!=='you'&&id!=='body')V.suit=null;
+function draw(){clearInterval(wt);const id=ORDER[k],o=$('#onb');soon(id);V.after=null;if(id!=='you'&&id!=='body')V.suit=null;
   if(id==='hello')return hello();if(id==='build')return build();if(id==='plan')return reveal();
   o.classList.remove('nite');const[t,sub,...H]=Q[id](),W=WORD[id]();o._room=[RM[id],W];UI.room(RM[id],W);
-  let was=null;if(!$('.ost',o))o.innerHTML=`<div class="ob ob2">${again?HAND:''}<div class="wtop"><button class="gb glass" data-n="-1" aria-label="Back">${ic('left')}</button><div class="prs" role="progressbar" aria-valuemax="${STEPS}" aria-label="Progress">${'<i></i>'.repeat(STEPS)}</div><span style="width:44px"></span></div><div class="ost" data-stage></div><div class="q slab"></div><div class="ft"><button class="go" data-n="1"></button></div></div>`;else was=$('.q',o).getBoundingClientRect().top;
+  let was=null;if(!$('.ost',o))o.innerHTML=`<div class="ob ob2">${again?HAND:''}<div class="wtop"><button class="gb glass" data-n="-1" aria-label="Back">${ic('left')}</button><div class="prs" role="progressbar" aria-valuemax="${STEPS}" aria-label="Progress">${'<i></i>'.repeat(STEPS)}</div><span style="width:44px"></span>${ver()}</div><div class="ost" data-stage></div><div class="q slab"></div><div class="ft"><button class="go" data-n="1"></button></div></div>`;else was=$('.q',o).getBoundingClientRect().top;
   $('.wtop .gb',o).style.visibility=again&&k===1?'hidden':'';$('.prs',o).setAttribute('aria-valuenow',k);$$('.prs i',o).forEach((x,i)=>x.className=i<k-1?'on':i===k-1?'on at':'');
   const s=$('.ost',o),q=$('.q',o);s.style.height=fitS(id).h.toFixed(0)+'px';s.innerHTML=[...s.children].filter(x=>x.matches('.ld,.nogl')).map(x=>x.outerHTML).join('');q.className=`q slab q-${id}`;q.innerHTML=`<div class="qi">${t?`<div><h1 class="h">${t}</h1>${sub?`<p class="m">${sub}</p>`:''}</div>`:''}${(t?H:[sub,...H]).map(h=>`<div>${h}</div>`).join('')}</div>`;q.scrollTop=0;$$('.qi>div',q).forEach((x,i)=>x.style.setProperty('--i',i));q.classList.add('in');
   // the paper glides to its new height, the page itself is there at once
   if(was!==null&&!UI.still()&&q.animate){const d=was-q.getBoundingClientRect().top;if(Math.abs(d)>1){q.style.marginBottom=d<0?d-4+'px':'';const m=q._m=q.animate([{transform:`translateY(${d}px)`},{transform:'none'}],{duration:620,easing:'cubic-bezier(.22,.8,.2,1)'});m.onfinish=()=>{if(q._m===m)q.style.marginBottom=''}}}
   $$('.tabs [aria-checked=true]',q).forEach(u=>{const b=u.parentNode;if(b.scrollWidth>b.clientWidth+4)b.scrollLeft=u.offsetLeft-b.clientWidth/2+u.offsetWidth/2});
   wire(q,id);next();UI.move(s,pose(id));if(id==='you'){V.suit=suit();tape(s)}if(id==='body'){V.suit=null;pins(s)}}
+// what the next page shows is read while nothing moves
+const SOON={hello:['incline-db'],goal:Object.values(GP),you:['cable-row','db-lateral','bb-curl'],body:['cable-row','db-press','push-up'],week:LIFTS.map(x=>x[0])};let st0=0;
+const soon=id=>{clearTimeout(st0);if(SOON[id])st0=setTimeout(()=>{if(root.Opening&&root.Opening.run)return soon(id);if(!$('#onb').hidden&&ORDER[k]===id){Fig.ahead(SOON[id]);const g=V.st&&V.st.g;if(g&&g.more)g.more(['grain'])}},1100)};
 const next=()=>{const b=$('#onb .ft .go');if(b)b.textContent=ORDER[k]==='link'?'Build my plan':ORDER[k]==='lifts'&&!Object.values(p.known).some(x=>x.w)?'Skip':'Continue'};
 function wire(q,id){wireRulers(q,(n,v)=>{if(n==='lw'||n==='lr'){const c=p.known[lift]&&p.known[lift].w?p.known[lift]:(p.known[lift]=Object.assign({},lv(lift)));c[n==='lw'?'w':'r']=v;if(!(c.w>0))delete p.known[lift];UI.reword(WORD.lifts(),'000');const x=$('[data-kn]',q);if(x)x.innerHTML=known();next();return}
     p[n]=v;last=n;if(n!=='age')V.suit=suit();UI.reword(String(v),'0'.repeat(String(v).length))},{lw:v=>E.fmt(v)})}
@@ -2272,13 +2310,13 @@ function pins(s){const S=()=>mode==='grow'?SPOT:JOINT,on=f=>mode==='grow'?p.focu
 
 // ---------- the first page, in the snow ----------
 function hello(){const o=$('#onb');calm();o.classList.add('nite');o._room=['today',''];UI.room('today','');if(O())O().first();
-  o.innerHTML=`<div class="ob hl"><div data-stage style="flex:1;min-height:0"></div><div class="hlt"><h1 class="d">Your plan,<br>worked out for you</h1><p>From your numbers and from research. It changes with every set you do.</p><button class="go" data-n="1">Build my plan</button><button class="go q glass" data-look>Look around first</button>${root.Account&&!root.Cloud.me?'<button class="t" data-have>I have a profile or an invite</button>':''}</div></div>`;$$('.hlt>*',o).forEach((x,i)=>x.style.setProperty('--i',i));
+  o.innerHTML=`<div class="ob hl">${ver()}<div data-stage style="flex:1;min-height:0"></div><div class="hlt"><h1 class="d">Your plan,<br>worked out for you</h1><p>From your numbers and from research. It changes with every set you do.</p><button class="go" data-n="1">Build my plan</button><button class="go q glass" data-look>Look around first</button>${root.Account&&!root.Cloud.me?'<button class="t" data-have>I have a profile or an invite</button>':''}</div></div>`;$$('.hlt>*',o).forEach((x,i)=>x.style.setProperty('--i',i));
   UI.setStage($('[data-stage]',o),{acts:{},yaw:-24,at:[0,.10,1,Math.min(.475,.9-350/($('#app').clientHeight||874))],zoom:.90,keep:0})}
 
 // ---------- the plan is worked out: every set lands in its muscle ----------
 function build(){const o=$('#onb');calm();A.S.profile=p;const keepWeek=A.S.week,had=!!A.S.plan;A.makePlan();if(again&&had)A.S.week=keepWeek;root.Screens.st.day=null;const P=A.S.plan,sets=A.sum(P.days.map(d=>A.sum(d.items.map(i=>i.sets)))),ne=G.exercises.filter(e=>E.usable(e,p)&&(!e.home||!p.equipment.some(q=>['barbell','dumbbell','cable','machine'].includes(q)))).length,ns=Object.keys(G.studies).length;
   const L=[`${ne} exercises fit your equipment and joints`,`${P.options.length} way${P.options.length>1?'s':''} to split your week compared`,`${sets} sets placed where they add the most`,`First weights from ${Object.values(p.known).some(x=>x.w)?'your lifts':'your body weight'}`,`Checked against ${ns} studies`];
-  o._room=['work','0'];UI.room('work','0');o.innerHTML=`<div class="ob"><div data-stage style="flex:1;min-height:0"></div><div class="pad" style="flex:none;padding-bottom:calc(24px + var(--sb))"><ul class="bl glass"><h1 class="h2" style="padding-bottom:10px">Building your week</h1>${L.map(x=>`<li><span class="f">${x}</span>${ic('check')}</li>`).join('')}</ul></div></div>`;UI.setStage($('[data-stage]',o),{acts:{},spin:46,yaw:-30,fit:[-2,-4],zoom:.86});
+  o._room=['work','0'];UI.room('work','0');o.innerHTML=`<div class="ob">${ver()}<div data-stage style="flex:1;min-height:0"></div><div class="pad" style="flex:none;padding-bottom:calc(24px + var(--sb))"><ul class="bl glass"><h1 class="h2" style="padding-bottom:10px">Building your week</h1>${L.map(x=>`<li><span class="f">${x}</span>${ic('check')}</li>`).join('')}</ul></div></div>`;UI.setStage($('[data-stage]',o),{acts:{},spin:46,yaw:-30,fit:[-2,-4],zoom:.86});
   // which muscle gets how many sets, day by day
   const MU=Fig.muscles,rain=[];P.days.forEach(d=>d.items.forEach(i=>{const e=G.byId[i.id],m=Object.keys(e.m).filter(x=>e.m[x]===1);for(let s=0;s<i.sets;s++)rain.push(m[s%m.length]||m[0])}));const n=rain.length,quick=UI.still(),DUR=quick?.4:3.6;let t=0,shot=0,run=[],got={},done=0;
   const lit=m=>{got[m]=(got[m]||0)+1;const mx=Math.max(...MU.map(x=>rain.filter(y=>y===x).length));UI.setActs(Object.fromEntries(Object.entries(got).map(([x,v])=>[x,Math.min(.95,.18+.77*v/mx)])))};
@@ -2288,7 +2326,7 @@ function build(){const o=$('#onb');calm();A.S.profile=p;const keepWeek=A.S.week,
 
 // ---------- the finished week: swipe through the days, he shows each of them ----------
 function reveal(){const o=$('#onb'),P=A.S.plan,W=A.weekly(P.days),T=P.targets,ms=Object.keys(G.muscles).filter(m=>T[m]>=4).sort((a,b)=>W.all[b]-W.all[a]).slice(0,8),mx=Math.max(...ms.map(m=>Math.max(W.all[m],T[m])))*1.05;calm();
-  o._room=['today','Ready'];UI.room('today','Ready');o.innerHTML=`<div class="ob rv2">${again?HAND:''}<div class="q" style="padding:0"><div data-stage style="height:47cqh"></div><div class="slab" style="padding-bottom:24px"><div class="pad"><h1 class="h">${esc(P.split)}</h1><p class="m" style="margin:4px 0 14px">${P.days.length} days, about ${Math.round(A.sum(P.days.map(d=>A.minutes(d.items)))/P.days.length)} minutes each${P.options.length>1?`, the best of ${P.options.length} splits`:''}</p></div>
+  o._room=['today','Ready'];UI.room('today','Ready');o.innerHTML=`<div class="ob rv2">${again?HAND:''}${ver()}<div class="q" style="padding:0"><div data-stage style="height:47cqh"></div><div class="slab" style="padding-bottom:24px"><div class="pad"><h1 class="h">${esc(P.split)}</h1><p class="m" style="margin:4px 0 14px">${P.days.length} days, about ${Math.round(A.sum(P.days.map(d=>A.minutes(d.items)))/P.days.length)} minutes each${P.options.length>1?`, the best of ${P.options.length} splits`:''}</p></div>
    <div class="dcs" data-dc>${P.days.map((d,i)=>`<article class="dcd plate"><p class="c m">Day ${i+1}, ${A.minutes(d.items)} min</p><h2 class="h2">${esc(d.name)}</h2><div class="dth">${d.items.slice(0,4).map(x=>th(x.id)).join('')}</div><p class="c m">${esc(d.items.slice(0,2).map(i=>G.byId[i.id].name).join(', '))}${d.items.length>2?`, ${d.items.length-2} more`:''}</p></article>`).join('')}</div>
    <div class="pad"><h2 class="h2" style="padding:24px 0 6px">Sets a week</h2>${ms.map(m=>UI.mbar(m,W.all[m],T[m],mx,'disabled style="opacity:1"')).join('')}
    <div class="s2"></div><div class="plate stats" style="margin:0 -8px;padding:16px 4px"><div><b>${P.nutrition.kcal.toLocaleString('en-US')}</b><span class="c m">kcal a day</span></div><div><b>${P.nutrition.protein} g</b><span class="c m">protein</span></div><div><b>${P.nutrition.diff<0?'−':'+'}${Math.abs(P.nutrition.diff)}</b><span class="c m">to what you burn</span></div></div>
@@ -2542,14 +2580,14 @@ const I={share:'<svg viewBox="0 0 24 24"><path d="M12 15V3.4M8.2 7 12 3.2 15.8 7
 const STEPS=ios?[[I.share,'Tap <b>Share</b>','In the bar at the bottom. If it is not there, open the menu next to the address first.'],[I.add,'Tap <b>Add to Home Screen</b>','Under View More, or further down in the list.'],[I.ok,'Tap <b>Add</b>','Leave Open as Web App switched on.']]:[[I.more,'Open the <b>browser menu</b>','The three dots at the top.'],[I.add,'Tap <b>Add to Home screen</b>','Or Install app.'],[I.ok,'Tap <b>Install</b>','']];
 function help(){const s=d.createElement('section');s.id='get';s.innerHTML=`<div class="gr"><div class="word" aria-hidden="true">Firn</div><img src="icon-512.png" alt="Firn icon" width="120" height="120"></div><div class="gs"><h1 class="h">${ios?"Add Firn to your iPhone":"Add Firn to your phone"}</h1><p class="m">It opens like an app, without the browser around it, and works without internet.</p><ol>${STEPS.map(x=>`<li><span class="gi">${x[0]}</span><span class="f"><span class="gt">${x[1]}</span>${x[2]?`<span class="c m">${x[2]}</span>`:''}</span></li>`).join('')}</ol><p class="c m gn">Start there, not here. Safari and the Home Screen keep separate data.</p><div class="gb2"><button class="t" id="here">Look at it here first</button></div></div>`;d.body.append(s);tint();
   $('#here').onclick=()=>{try{sessionStorage.setItem('firn.here','1')}catch(e){}s.classList.add('go');go();setTimeout(()=>s.remove(),420)}}
-function go(){if(!boot)return;const b=boot;boot=null;b();after()}
+function go(){if(!boot)return;const b=boot;boot=null;b();const o=root.Opening;if(o&&o.then)o.then(after);else after()}
 function start(f){boot=f;fit();let here=false;try{here=sessionStorage.getItem('firn.here')==='1'}catch(e){}if((ios||android)&&!app&&!here){help();return}go()}
 
 // ---------- offline and new versions ----------
 const FILES=root.FILES||{},sw=nav.serviceWorker;
 async function fill(){if(!root.caches||(nav.connection&&nav.connection.saveData))return;const c=await caches.open('firn-files'),L=Object.values(FILES);let n=0;saved=0;
   for(const u of L){try{if(!await c.match(u)){while(d.hidden||(root.UI&&(performance.now()-root.UI.Main.busy<500||(root.Liquid&&root.Liquid.busy()))))await new Promise(r=>setTimeout(r,400));const r=await fetch(u);if(r.ok)await c.put(u,r)}n++;saved=n/L.length;show()}catch(e){state='wait';show();return}}state='done';show()}
-function offer(w){fresh=w;show();const A=root.App;if(!touched&&performance.now()-born<9000&&!(A&&A.S.active)&&!($('#sheets')&&$('#sheets').children.length))return apply();if(root.UI)root.UI.toast('A new version is ready',{act:'Load it',f:apply,ms:9000})}
+function offer(w){fresh=w;show();const A=root.App;if(!touched&&performance.now()-born<11000&&!(A&&A.S.active)&&!($('#sheets')&&$('#sheets').children.length))return apply();if(root.UI)root.UI.toast('A new version is ready',{act:'Load it',f:apply,ms:9000})}
 function apply(){if(!fresh)return;if(root.App)root.App.flush();let once=false;sw.addEventListener('controllerchange',()=>{if(once)return;once=true;location.reload()});fresh.postMessage('go')}
 async function check(){if(!reg)return false;checked=Date.now();try{await reg.update()}catch(e){return false}return!!(reg.waiting||reg.installing)}
 async function after(){
@@ -2566,7 +2604,7 @@ async function awake(){const w=$('#wo'),on=!!w&&!w.hidden&&!w.classList.contains
 // ---------- what the settings show ----------
 const off=()=>state==='done'?'Everything is on this phone':saved?`${Math.round(saved*100)}% saved`:state==='wait'?'Waits for internet':'Saves in the background';
 const fps=()=>{const m=root.UI&&root.UI.Main,t=m&&m.ms;return t?`${Math.min(120,Math.round(1000/t))} pictures a second${m.lv?`, step ${m.lv+1} of 4`:''}`:'Not drawn yet'};
-const rows=()=>`<div class="r" style="min-height:56px"><span class="f">Version</span><span class="m n">${root.VERSION||''}</span></div><div class="r" style="min-height:56px"><span class="f">Without internet</span><span class="m" data-off>${off()}</span></div><div class="r" style="min-height:56px"><span class="f">3D figure</span><span class="m n">${fps()}</span></div><button class="r" data-p="upd" style="min-height:56px"><span class="f">${fresh?'Load the new version':'Look for a new version'}</span></button>`;
+const rows=()=>`<div class="r" style="min-height:56px"><span class="f">Version</span><span class="m n">${root.VERSION||''}</span></div><div class="r" style="min-height:56px"><span class="f">Without internet</span><span class="m" data-off>${off()}</span></div><div class="r" style="min-height:56px"><span class="f">3D figure</span><span class="m n">${fps()}</span></div>${root.Opening&&root.Opening.last?`<div class="r" style="min-height:56px"><span class="f">Opening</span><span class="m n">${root.Opening.last()}</span></div>`:''}<button class="r" data-p="upd" style="min-height:56px"><span class="f">${fresh?'Load the new version':'Look for a new version'}</span></button>`;
 function show(){const x=$('[data-off]');if(x)x.textContent=off()}
 async function update(){if(fresh)return apply();const t=root.UI.toast;t('Looking');const y=await check();if(!y)setTimeout(()=>{if(!fresh)t('You have the newest version')},900)}
 root.Site={start,tint,rows,update,app,offer,apply,get fresh(){return fresh}};
@@ -2824,7 +2862,7 @@ function write(k){const v=place(k);v.onclick=null;v.onscroll=null;v._room=null;r
 function show(k,force){const v=place(k),old=$('#view');if(force||v._st!==stamp())write(k);if(v!==old){old.id='';old.classList.add('back');old.classList.toggle('in',false);v.id='view';v.classList.toggle('back',false);v.classList.toggle('off',old.classList.contains('off'));old.classList.toggle('off',false)}return v}
 function render(an){const v=show(tab,true);v.classList.toggle('in',false);if(an){void v.offsetWidth;v.classList.add('in')}root.UI.thumbs();root.UI.restage();ahead()}
 // the other pages are made ready while nothing else happens
-let wt=0,hand=0;function ahead(ms=700){clearTimeout(wt);wt=setTimeout(()=>{if(document.hidden||!A.S.onb||!A.S.plan)return;if(hand||root.Pager.busy()||root.Glass.busy()||root.Liquid.busy()||performance.now()-root.UI.Main.busy<400||!$('#wo').hidden||root.UI.sheets.length)return ahead(600);
+let wt=0,hand=0;function ahead(ms=700){clearTimeout(wt);wt=setTimeout(()=>{if(document.hidden||!A.S.onb||!A.S.plan)return;if((root.Opening&&root.Opening.run)||hand||root.Pager.busy()||root.Glass.busy()||root.Liquid.busy()||performance.now()-root.UI.Main.busy<400||!$('#wo').hidden||root.UI.sheets.length)return ahead(600);
   const t=TABS.map(x=>x[0]).find(k=>k!==tab&&(!page[k]||page[k]._st!==stamp()));if(!t){setTimeout(()=>{if(!hand&&!root.UI.sheets.length&&$('#wo').hidden&&!document.hidden)root.UI.Pop.warm()},1500);return}write(t);ahead(140)},ms)}
 // what the swipe needs: where we are, the page beside it, and that we have arrived
 const idx=t=>TABS.findIndex(x=>x[0]===t),mark=t=>{const n=$('#tabs');$$('[data-t]',n).forEach(x=>x.setAttribute('aria-selected',x.dataset.t===t));$('u',n).style.setProperty('--k',idx(t))};
