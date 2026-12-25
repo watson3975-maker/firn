@@ -451,7 +451,8 @@ button.glass{transition:transform .5s var(--spring),opacity .2s}button.glass:act
 /* the first page of the setup: the mountain stands a little higher, so the words have quiet snow behind them */
 .oy{position:absolute;inset:0}.ofd{display:none;position:absolute;left:0;right:0;top:44%;bottom:-20%;background:linear-gradient(rgba(8,33,42,0),rgba(8,33,42,.62) 34%,rgba(7,28,36,.86) 70%)}.first .oy{transform:translate3d(0,-42px,0)}.first .ow{margin-top:-42px}.first .ofd{display:block}
 /* with less movement the scene of the first page simply stands there */.calm .ol,.calm .olw,.calm .oli{transform:none}
-/* the top edge of the last layer */
+/* the top edge of the last layer. .cv: right below it the page keeps the plain colour of the edge until it has arrived, so nothing shows where the two meet */
+.cv{position:absolute;left:0;right:0;top:100%;height:130px;margin-top:-1px;background:linear-gradient(var(--k1) 8%,color-mix(in srgb,var(--k1) 62%,transparent) 42%,color-mix(in srgb,var(--k1) 20%,transparent) 74%,transparent)}
 #crest{position:absolute;left:0;right:0;bottom:100%;height:160px;margin-bottom:-1px;z-index:-2;pointer-events:none;display:none;--k1:light-dark(color-mix(in srgb,var(--tone) 9%,#e6e5e0),color-mix(in srgb,var(--deep) 62%,#0c2027))}#crest svg{display:block;width:100%;height:100%;overflow:visible;clip-path:inset(-90px 0 0);transform-origin:50% 100%}.cf{fill:var(--k1)}#crest stop{stop-color:light-dark(rgba(255,255,255,.62),rgba(190,226,234,.12))}#crest stop+stop{stop-color:light-dark(rgba(255,255,255,0),rgba(190,226,234,0))}.cr{stroke:light-dark(rgba(255,255,255,.95),rgba(190,226,234,.55));stroke-width:1.1}
 .rise #crest{display:block}.dk #ground,.dk #crest{transform:translate3d(0,124cqh,0)}.dk #crest{will-change:transform}.dk #ground{will-change:transform}
 .dk #bar-tint{background-color:#0b2631!important}

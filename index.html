@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Firn</title>
-<meta name="version" content="b920ec098bc5">
+<meta name="version" content="6dd9825bb048">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
 <meta name="description" content="A gym app that writes your plan from your numbers and from research.">
 <meta name="robots" content="noindex,nofollow">
@@ -23,13 +23,13 @@
 (function(){try{var H=document.documentElement,n=navigator,q=function(m){return matchMedia(m).matches},app=n.standalone===true||q('(display-mode: standalone)')||q('(display-mode: fullscreen)'),phone=/iPhone|iPad|iPod|Android/.test(n.userAgent)||(/Macintosh/.test(n.userAgent)&&n.maxTouchPoints>1),s=JSON.parse(localStorage.getItem('firn.v1')||'null'),t=+sessionStorage.getItem('firn.dawn')||0,now=Date.now();
 if(q('(prefers-reduced-motion:reduce)')||now-t<20000||(s&&s.active)||(phone&&!app&&sessionStorage.getItem('firn.here')!=='1'))return;
 sessionStorage.setItem('firn.dawn',now);H.className+=s&&s.onb?' dk':' dk first';document.querySelectorAll('meta[name=theme-color]').forEach(function(m){m.content='#0b2631'})}catch(e){}})()</script>
-<link rel="stylesheet" href="a/app.3ce68fe7bc.css">
+<link rel="stylesheet" href="a/app.8ddf581978.css">
 </head>
 <body>
 <div id="app">
   <div id="ground" aria-hidden="true"><i id="bar-tint"></i><div class="rm"></div><div class="rm"></div></div>
   <div id="open" aria-hidden="true"><i class="osn"></i><i class="osd"></i><div class="os"><p class="ow"><span>F</span><span>i</span><span>r</span><span>n</span></p><div class="oy"><div class="ol ol0"><img class="oin" src="a/op0n.d5b1ea3a79.webp" alt="" decoding="async"><img class="oid" src="a/op0d.2ee9f4db7b.webp" alt="" decoding="async"><div class="olw"><div class="oli"><img class="oin" src="a/opl.d3d4319a82.webp" alt="" decoding="async"></div></div><div class="otp"><i></i></div></div><div class="ol ol1"><img class="oin" src="a/op1n.fc77999ddf.webp" alt="" decoding="async"><img class="oid" src="a/op1d.cb17f2605d.webp" alt="" decoding="async"></div><div class="ol ol2"><img class="oin" src="a/op2n.a8dfd69c8e.webp" alt="" decoding="async"><img class="oid" src="a/op2d.cbe3907fe4.webp" alt="" decoding="async"></div><div class="ol ol3"><img class="oin" src="a/op3n.91d7aaac19.webp" alt="" decoding="async"><img class="oid" src="a/op3d.0482944b81.webp" alt="" decoding="async"></div><div class="ol ol4"><img class="oin" src="a/op4n.5af1ca7d34.webp" alt="" decoding="async"><img class="oid" src="a/op4d.ef391c6f71.webp" alt="" decoding="async"></div><div class="ol ol5"><img class="oin" src="a/op5n.e3c00c66da.webp" alt="" decoding="async"><img class="oid" src="a/op5d.1f0067720b.webp" alt="" decoding="async"></div><i class="ofd"></i></div></div></div>
-  <div id="crest" aria-hidden="true"><svg viewBox="0 0 402 160" preserveAspectRatio="none"><defs><filter id="cb" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="13"/></filter><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset=".12"/><stop offset=".95"/></linearGradient></defs><path d="M0 118C40 104 74 101 112 99C160 95 186 26 231 26C276 26 300 88 340 108C366 121 384 126 402 129V160H0Z" transform="translate(0 -9)" fill="#0a2730" opacity=".42" filter="url(#cb)"/><path class="cf" d="M0 118C40 104 74 101 112 99C160 95 186 26 231 26C276 26 300 88 340 108C366 121 384 126 402 129V160H0Z"/><path class="cl" d="M0 118C40 104 74 101 112 99C160 95 186 26 231 26C276 26 300 88 340 108C366 121 384 126 402 129V160H0Z" fill="url(#cg)"/><path class="cr" d="M0 118C40 104 74 101 112 99C160 95 186 26 231 26C276 26 300 88 340 108C366 121 384 126 402 129" fill="none"/></svg></div>
+  <div id="crest" aria-hidden="true"><i class="cv"></i><svg viewBox="0 0 402 160" preserveAspectRatio="none"><defs><filter id="cb" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="13"/></filter><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset=".12"/><stop offset=".95"/></linearGradient></defs><path d="M0 118C40 104 74 101 112 99C160 95 186 26 231 26C276 26 300 88 340 108C366 121 384 126 402 129V160H0Z" transform="translate(0 -9)" fill="#0a2730" opacity=".42" filter="url(#cb)"/><path class="cf" d="M0 118C40 104 74 101 112 99C160 95 186 26 231 26C276 26 300 88 340 108C366 121 384 126 402 129V160H0Z"/><path class="cl" d="M0 118C40 104 74 101 112 99C160 95 186 26 231 26C276 26 300 88 340 108C366 121 384 126 402 129V160H0Z" fill="url(#cg)"/><path class="cr" d="M0 118C40 104 74 101 112 99C160 95 186 26 231 26C276 26 300 88 340 108C366 121 384 126 402 129" fill="none"/></svg></div>
   <canvas id="gl" aria-hidden="true"></canvas>
   <main id="view" class="view" tabindex="-1"></main>
   <div id="et" class="edge"></div><div id="eb" class="edge"></div>
@@ -42,6 +42,6 @@ sessionStorage.setItem('firn.dawn',now);H.className+=s&&s.onb?' dk':' dk first';
   <div id="toast" role="status" aria-live="polite"></div>
 </div>
 <noscript>Firn needs JavaScript.</noscript>
-<script src="a/app.8bc0a8c9b5.js"></script>
+<script src="a/app.78c0a6dcc9.js"></script>
 </body>
 </html>
