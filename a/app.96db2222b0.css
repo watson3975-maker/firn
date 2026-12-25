@@ -472,8 +472,8 @@ html:not(.dk) .ow{transform:translateY(-26px)}
 /* the row of choices that flows down above the menu bar: at home a part of the page, on the way a drop, below a bar as wide as the menu */
 .slot{height:50px;position:relative;z-index:9}.slot[data-stay]{height:0}.slot>.tw{margin:0;height:50px}.sl .tabs button{padding:0 6px}
 #dock{position:absolute;left:0;top:0;width:0;height:0;padding-top:var(--st);z-index:9;pointer-events:none;transition:transform .5s var(--e),opacity .25s}#tabs.away~#dock{transform:translateY(200px);opacity:0}
-.fly{position:absolute!important;left:0;top:0;margin:0!important;pointer-events:auto;will-change:transform,width,height;transition:opacity .22s;background:color-mix(in srgb,var(--glass2) calc(var(--p,1)*100%),var(--glass))}.fly.go{pointer-events:none}.fly.come{animation:come .6s var(--spring)}@keyframes come{from{opacity:0;translate:0 38px;scale:.86 .72}}.fly.off{opacity:0;pointer-events:none;visibility:hidden;transition:opacity .16s,visibility 0s .16s}
-.fly.go .tabs:not(.fl):not(.fr){-webkit-mask-image:none;mask-image:none}.fly.go .tabs>button:not([aria-selected=true]){opacity:var(--o,1)}
+.fly{position:absolute!important;left:0;top:0;margin:0!important;pointer-events:auto;will-change:transform,width,height;transition:opacity .22s;background:color-mix(in srgb,var(--glass2) calc(var(--p,1)*100%),var(--glass))}.fly.flo{pointer-events:none}.fly.come{animation:come .6s var(--spring)}@keyframes come{from{opacity:0;translate:0 38px;scale:.86 .72}}.fly.off{opacity:0;pointer-events:none;visibility:hidden;transition:opacity .16s,visibility 0s .16s}
+.fly.flo .tabs:not(.fl):not(.fr){-webkit-mask-image:none;mask-image:none}.fly.flo .tabs>button:not([aria-selected=true]){opacity:var(--o,1)}
 .dk1.slab{padding-bottom:calc(182px + var(--sb))}#eb{transform-origin:50% 100%;transition:opacity .25s,transform .5s var(--e)}.dkd #eb{transform:scaleY(1.28)}.dke #eb{transform:scaleY(1.52)}
 #mini{transition:transform .55s var(--spring)}.dkd #mini{transform:translateY(-58px)}
 /* a number you hold and slide */
