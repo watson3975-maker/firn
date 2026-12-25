@@ -95,7 +95,6 @@ textarea.fi{min-height:72px;resize:none;display:block}input[type=search]{-webkit
 .tw{margin:0 var(--g);border-radius:25px;overflow:hidden}.tw .tabs{margin:0;padding:4px;border-radius:25px;background:none;box-shadow:none}.tw .tabs button{border-radius:21px}
 .tw .tabs{--a:#000;--b:#000;-webkit-mask-image:linear-gradient(90deg,var(--a),#000 30px,#000 calc(100% - 30px),var(--b));mask-image:linear-gradient(90deg,var(--a),#000 30px,#000 calc(100% - 30px),var(--b))}.tw .tabs button{padding:0 12px}.tw .tabs.fl{--a:transparent}.tw .tabs.fr{--b:transparent}.tabs.glass{background:var(--glass);box-shadow:0 14px 34px -14px var(--sh);border-radius:25px;padding:4px}.tabs.glass button{border-radius:21px}.tw .tabs [aria-selected=true],.tabs.glass [aria-selected=true],.tabs.glass [aria-checked=true]{background:linear-gradient(light-dark(#fff,rgba(255,255,255,.30)),light-dark(rgba(255,255,255,.72),rgba(255,255,255,.14)))}
 .tabs [aria-selected=true],.tabs [aria-checked=true]{color:var(--ink);background:linear-gradient(var(--plate),color-mix(in srgb,var(--plate) 86%,var(--slab2)));box-shadow:0 5px 14px -6px var(--sh),inset 0 1px 0 var(--edge),inset 0 0 0 .5px var(--line)}
-.stick{position:sticky;top:calc(var(--st) + 4px);z-index:9;padding:0 12px}.stick .tabs{margin:0;border-radius:25px;padding:4px;background:var(--glass2);-webkit-backdrop-filter:blur(20px) saturate(190%);backdrop-filter:blur(20px) saturate(190%);box-shadow:0 12px 28px -12px var(--sh),inset 0 1px 0 var(--hi),inset 0 0 0 .5px var(--lo)}.stick .tabs button{padding:0 6px}
 .pick{display:flex;flex-wrap:wrap;gap:8px}.pick button,.pills button{min-height:42px;padding:0 16px;border-radius:21px;display:inline-flex;align-items:center;font-size:15px;font-weight:500;color:var(--ink);background:var(--fill);box-shadow:inset 0 1px 0 var(--edge),inset 0 0 0 .5px var(--line);transition:background .25s,color .2s,transform .45s var(--spring)}.pick button:active{transform:scale(1.05);opacity:1}
 .pick [aria-pressed=true],.pick [aria-checked=true],.tabs.pills [aria-checked=true]{color:var(--got);font-weight:600;background:linear-gradient(color-mix(in srgb,var(--go) 82%,#8fd3e2),var(--go) 60%);box-shadow:0 8px 18px -10px var(--go),inset 0 1px 0 rgba(255,255,255,.38)}
 .tabs.pills{background:none;box-shadow:none;border-radius:0;margin:0;padding:4px var(--g) 8px;gap:8px}.tabs.pills button{flex:none}
@@ -167,7 +166,6 @@ button.glass{transition:transform .5s var(--spring),opacity .2s}button.glass:act
 .en i{position:absolute;inset:0;border-radius:inherit;background:light-dark(rgba(255,255,255,.45),rgba(255,255,255,.06))}.en i::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(170deg,color-mix(in srgb,var(--ec) 74%,#fff),var(--ec) 60%,color-mix(in srgb,var(--ec) 82%,#000));box-shadow:inset 0 1px 0 rgba(255,255,255,.5);opacity:0;transform:scaleX(.6);transform-origin:left;transition:opacity .3s,transform .5s var(--spring)}.en .on i::after{opacity:1;transform:none}
 .en[data-e="1"]{--ec:var(--q3)}.en[data-e="2"]{--ec:#b8672f}.en[data-e="3"]{--ec:var(--q2)}.en[data-e="4"]{--ec:#2f8495}.en{--ec:var(--tone)}
 .ss{position:relative}.ss.a::before,.ss.b::before{content:"";position:absolute;left:-10px;width:3px;border-radius:2px;background:var(--cog);opacity:.7}.ss.a::before{top:42px;bottom:-1px}.ss.b::before{top:0;bottom:42px}
-.stp{display:flex;align-items:center;border-radius:20px;background:var(--fill);box-shadow:inset 0 1px 2px light-dark(rgba(60,42,14,.12),rgba(0,0,0,.4)),inset 0 0 0 .5px var(--line)}.stp button{width:34px;height:40px;display:grid;place-items:center;color:var(--ink2)}.stp button .i{width:18px;height:18px}.stp b{min-width:16px;text-align:center;font-weight:650;font-variant-numeric:tabular-nums}
 .pl{width:40px;height:40px;border-radius:20px;display:grid;place-items:center;flex:none;color:var(--tone);background:var(--wash);box-shadow:inset 0 1px 0 var(--edge)}.pl .i{width:20px;height:20px;stroke-width:2}
 .stats{display:flex;align-items:stretch;border-radius:28px;margin:0 var(--g);padding:14px 4px}.stats>*{flex:1;display:grid;align-content:center;justify-items:center;text-align:center;gap:1px;padding:0 6px}.stats>*+*{border-left:1px solid var(--line)}.stats b{font-size:24px;line-height:28px;font-weight:650;letter-spacing:-.03em;font-variant-numeric:tabular-nums;white-space:nowrap}
 
@@ -236,7 +234,7 @@ button.glass{transition:transform .5s var(--spring),opacity .2s}button.glass:act
 .sheet.full,.layer{will-change:transform}.sheet.mv{will-change:transform}.sheet.chat.mv{box-shadow:0 -22px 60px -12px var(--sh),inset 0 1px 0 var(--edge)}.csh.mv::after{display:none}
 /* a page that is pulled away: it is a card with its own piece of the room, the page before lies behind it */
 #card{position:absolute;inset:0;z-index:-3;overflow:hidden;border-radius:34px 34px 0 0;background:var(--bg);box-shadow:0 -22px 60px -12px var(--sh);pointer-events:none}#card .rm,#card .word{transition:none}
-.pulls #gl,.pulls #card{will-change:transform}.pulls .layer{transition:none}.pulls #ground{z-index:-6}.pulls #view{z-index:-5;transition:none}.pulls .edge,.pulls #tabs,.pulls #mini{z-index:-4;transition:none}.pulls #ground .rm,.pulls #ground .word{transition:none}
+.pulls #gl,.pulls #card{will-change:transform}.pulls .layer{transition:none}.pulls #ground{z-index:-6}.pulls #view{z-index:-5;transition:none}.pulls .edge,.pulls #tabs,.pulls #mini,.pulls #dock{z-index:-4;transition:none}.pulls #ground .rm,.pulls #ground .word{transition:none}
 .layer .grab{position:absolute;left:0;right:0;top:calc(var(--st) - 9px);height:20px;z-index:3}.layer .grab~.wtop,.layer .grab~.ob .wtop{padding-top:calc(var(--st) + 11px)}#app:has(#sheets>.full:not(.out)) .layer .grab{opacity:0}.wtop.w3{display:grid;grid-template-columns:1fr auto 1fr}.wtop.w3 .gb{justify-self:end}
 .shd{display:flex;align-items:center;gap:12px;padding:0 14px 6px var(--g);flex:none;touch-action:none;min-height:48px}.shd .h{flex:1}
 .sc{overflow:hidden auto;overscroll-behavior:contain;scrollbar-width:none;padding-bottom:20px}.full .sc{padding-bottom:calc(28px + var(--sb));flex:1}
@@ -257,14 +255,14 @@ button.glass{transition:transform .5s var(--spring),opacity .2s}button.glass:act
 @media (prefers-reduced-transparency:reduce){.glass,.dock,.sheet{background:var(--page)}}
 @media (prefers-contrast:more){:root{--line:light-dark(rgba(0,0,0,.4),rgba(255,255,255,.4));--ink2:var(--ink)}}
 /* a page covers everything: the glass of the menu bar under it rests */
-.cov #tabs,.cov #mini{visibility:hidden}.cov .view .tw,.cov .view .tabs{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.cov #tabs,.cov #mini,.cov #dock{visibility:hidden}.cov .view .tw,.cov .view .tabs{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 /* on a computer: a phone sized column */
 @media (min-width:600px) and (min-height:560px){body{display:grid;place-items:center;background:light-dark(#e1ddd5,#060708)}#app{width:402px;height:min(874px,calc(100% - 32px));border-radius:46px;background:var(--bg);box-shadow:0 0 0 1px var(--line)}}
 
 /* ==================== one face for words and numbers, four pages in one room ==================== */
 @font-face{font-family:Archivo;src:url(archivo.e3a28eade2.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
 :root{--d:Archivo,var(--f)}
-.h,.h2,.d,.big,.stats b,.rv,.wtop .c1,.sr .to,.stp b,.nm,.kg b,.go,.dy b,.days i,.lg,.mac b,.wk b,.dt b,.word,.tm{font-family:var(--d)}
+.h,.h2,.d,.big,.stats b,.rv,.wtop .c1,.sr .to,.nh,.nm,.kg b,.go,.dy b,.days i,.lg,.mac b,.wk b,.dt b,.word,.tm{font-family:var(--d)}
 .h{font-size:29px;font-weight:680;font-stretch:112%;letter-spacing:-.022em}.h2,.hd .w{font-size:21px;font-weight:660;font-stretch:108%;letter-spacing:-.016em}
 .d{font-weight:640;font-stretch:108%;letter-spacing:-.035em}.big{font-size:23px;font-weight:640;font-stretch:106%;letter-spacing:-.02em}.stats b{font-weight:640;font-stretch:106%;letter-spacing:-.02em}
 .go{font-weight:620;font-stretch:106%;letter-spacing:-.005em}.rul .rv{font-weight:640;font-stretch:104%;letter-spacing:-.035em}
@@ -450,7 +448,7 @@ button.glass{transition:transform .5s var(--spring),opacity .2s}button.glass:act
 @keyframes ow{from{transform:translateY(104%);opacity:0}to{transform:none;opacity:1}}
 html:not(.dk) .ow{transform:translateY(-26px)}
 .dk #bar-tint{background-color:#0b2631!important}
-/* the page is already painted under the night, only its light is off. Glass stays plain until it is there. */.opening #view,.opening #tabs,.opening #mini,.opening .edge{opacity:.002!important;pointer-events:none}.opening .bar,.opening .coach,.opening .mini,.opening .tw{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}.opening #view .slab,.opening #view .top,.opening #tabs,.arrive #view .slab,.arrive #view .top,.arrive #tabs{will-change:transform,opacity}.opening #ground .word{opacity:0;transform:translateY(46px)}
+/* the page is already painted under the night, only its light is off. Glass stays plain until it is there. */.opening #view,.opening #tabs,.opening #mini,.opening #dock,.opening .edge{opacity:.002!important;pointer-events:none}.opening .bar,.opening .coach,.opening .mini,.opening .tw{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}.opening #view .slab,.opening #view .top,.opening #tabs,.arrive #view .slab,.arrive #view .top,.arrive #tabs{will-change:transform,opacity}.opening #ground .word{opacity:0;transform:translateY(46px)}
 .arrive #tabs{animation:aru .95s var(--e) .22s both}.arrive #view .top{animation:ard .9s var(--e) both}.arrive #view .slab{animation:aru 1.05s var(--e) both}.arrive #view .hero~*{animation:arf .8s ease .22s both}
 @keyframes aru{from{transform:translateY(130px);opacity:0}}@keyframes ard{from{transform:translateY(-22px);opacity:0}}@keyframes arf{from{opacity:0}}
 @media(prefers-reduced-motion:reduce){.dk .ow span,.arrive #tabs,.arrive #view *{animation:none!important}#open{transition:none}}
@@ -471,6 +469,20 @@ html:not(.dk) .ow{transform:translateY(-26px)}
 .dcs{display:flex;gap:10px;overflow:auto hidden;scroll-snap-type:x mandatory;padding:2px var(--g) 14px;scrollbar-width:none;overscroll-behavior-x:contain}.dcs::-webkit-scrollbar{display:none}.dcd{flex:none;width:76%;scroll-snap-align:center;margin:0;padding:16px 18px 15px}.dcd .h2{padding:1px 0 10px}.dth{display:flex;gap:7px;padding-bottom:10px}.dth .th{width:54px;height:54px;border-radius:17px}
 @media(prefers-reduced-motion:reduce){.q.in .qi>div,.hl .hlt>*,.pin{animation:none}}
 #onb .ver{z-index:2;margin:0;padding:0;top:calc(var(--st) + 5px)}#onb .wtop .ver{left:80px;top:calc(var(--st) + 2px)}#onb .grab~.ver,#onb .grab~.wtop .ver{top:calc(var(--st) + 12px)}
+/* the row of choices that flows down above the menu bar: at home a part of the page, on the way a drop, below a bar as wide as the menu */
+.slot{height:50px;position:relative;z-index:9}.slot[data-stay]{height:0}.slot>.tw{margin:0;height:50px}.sl .tabs button{padding:0 6px}
+#dock{position:absolute;left:0;top:0;width:0;height:0;padding-top:var(--st);z-index:9;pointer-events:none;transition:transform .5s var(--e),opacity .25s}#tabs.away~#dock{transform:translateY(200px);opacity:0}
+.fly{position:absolute!important;left:0;top:0;margin:0!important;pointer-events:auto;will-change:transform,width,height;transition:opacity .22s;background:color-mix(in srgb,var(--glass2) calc(var(--p,1)*100%),var(--glass))}.fly.go{pointer-events:none}.fly.come{animation:come .6s var(--spring)}@keyframes come{from{opacity:0;translate:0 38px;scale:.86 .72}}.fly.off{opacity:0;pointer-events:none;visibility:hidden;transition:opacity .16s,visibility 0s .16s}
+.fly.go .tabs:not(.fl):not(.fr){-webkit-mask-image:none;mask-image:none}.fly.go .tabs>button:not([aria-selected=true]){opacity:var(--o,1)}
+.dk1.slab{padding-bottom:calc(182px + var(--sb))}#eb{transform-origin:50% 100%;transition:opacity .25s,transform .5s var(--e)}.dkd #eb{transform:scaleY(1.28)}.dke #eb{transform:scaleY(1.52)}
+#mini{transition:transform .55s var(--spring)}.dkd #mini{transform:translateY(-58px)}
+/* a number you hold and slide */
+.nh{position:relative;flex:none;width:62px;height:64px;margin-right:-10px;display:grid;justify-items:center;align-content:center;outline-offset:-6px;border-radius:20px;touch-action:pan-y;cursor:ns-resize;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.nh>b{position:relative;font-size:24px;line-height:26px;font-weight:640;font-stretch:104%;letter-spacing:-.02em;font-variant-numeric:tabular-nums}.nh>.c{font-family:var(--f,inherit);line-height:16px;transform:translate3d(calc(var(--l,0)*-19px),calc(var(--l,0)*-18px),0);white-space:nowrap}
+.nc{position:absolute;right:7px;top:16px;width:7px;height:17px;opacity:calc((1 - var(--l,0)*2)*.8);color:var(--ink3)}.nc::before,.nc::after{content:"";position:absolute;left:1px;width:4px;height:4px;border:solid currentColor;border-width:1.5px 0 0 1.5px;transform:rotate(45deg);border-radius:1px}.nc::before{top:3px}.nc::after{bottom:3px;transform:rotate(225deg)}
+.nr{position:absolute;inset:0;font-style:normal;pointer-events:none;z-index:4}.nr>span{position:absolute;left:50%;top:50%;font-size:46px;line-height:1;opacity:0;will-change:transform,opacity;text-shadow:0 14px 26px var(--sh)}.nh:has(.nr)>b{color:transparent}.nr>span{color:var(--ink)}
+.nl>*>*{transition:opacity .3s,transform .35s var(--e)}.rol>:not(.hot)>*{opacity:.3}.nl>.hot>.f{opacity:calc(1 - min(var(--l),1)*.5);transition:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - var(--l)*56%),rgba(0,0,0,calc(1 - var(--l))) calc(100% - var(--l)*28%));mask-image:linear-gradient(90deg,#000 calc(100% - var(--l)*56%),rgba(0,0,0,calc(1 - var(--l))) calc(100% - var(--l)*28%))}
+@media(prefers-reduced-motion:reduce){#dock,.fly,#mini,#eb{transition:none;animation:none}}
 
 /* the app on its own: full screen, no browser around it */
 #bar-tint{position:absolute;width:0;height:0;background-color:var(--k1)}
