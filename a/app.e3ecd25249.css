@@ -323,11 +323,17 @@ button.glass{transition:transform .5s var(--spring),opacity .2s}button.glass:act
 /* a food in your hand */
 .held{opacity:0;transition:opacity .15s}.pt{position:absolute;left:10px;right:10px;top:56px;border-radius:26px;padding:12px 0 2px;--glass:var(--glass2);animation:rise .3s var(--e) both;transition:opacity .24s;z-index:6}.pt.out{opacity:0}.pt p{display:flex;justify-content:space-between;align-items:baseline;padding:0 18px}.pt b{font-weight:600}.pt .thr{margin:0 8px;height:42px}
 /* the running workout */
-.twr{padding:2px 0 0;position:relative;z-index:6}.twr .thr{height:40px}.wst{height:33cqh}
+.twr{padding:2px 0 0;position:relative;z-index:6}.twr .thr{height:40px}.wst{height:31.5cqh}
 .dock{overflow:visible}
 .rul .rv{font-size:46px;line-height:46px;transition:transform .45s var(--spring)}.rul .rv{transform-origin:50% 90%}.rul.up .rv{transform:scale(1.09)}
 .left div.tabs{padding:3px;margin:0;gap:0;overflow:visible}.left .tabs button{min-height:36px;padding:0;flex:none;width:44px}
-.dock .face{min-height:222px}.rest1{height:34px;margin:0 4px 8px}.rest1 .tt i{height:9px}.rest1 .tt .k{height:15px}
+.dock .face{min-height:178px}.dock .face.rest{min-height:212px}#wo .body{margin-bottom:-170px;padding-bottom:460px;scroll-padding-bottom:440px}
+.wsm{position:absolute;left:0;width:54%;top:calc(var(--st) + 90px);height:122px;padding:2px 0 0 var(--g);display:grid;align-content:center;justify-items:start;gap:2px;z-index:3;opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .2s,transform .3s var(--e),visibility 0s .2s;pointer-events:none}.wsm .h2{font-size:21px;line-height:24px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}.wsm button{text-align:left}.wsm .row{gap:4px;padding-top:4px}
+#wo.sm .wst{height:122px}#wo.sm .sr[data-k]{min-height:48px}#wo.sm .sr[data-k] button{min-height:48px}#wo.sm .sr.cur::before{top:13px;bottom:13px}#wo.sm .wsm{opacity:1;visibility:visible;transform:none;pointer-events:auto;transition:opacity .4s .16s,transform .55s var(--e) .1s,visibility 0s}#wo.sm .ttl{display:none}#wo.sm .body{padding-top:6px}
+.tk1{font-size:15px;font-weight:550;padding:0 14px;min-height:36px;border-radius:18px;background:var(--fill);box-shadow:inset 0 1px 0 var(--edge),inset 0 0 0 .5px var(--line);flex:none}
+.sr.wf{display:flex;gap:10px;width:calc(100% - 24px);min-height:34px;text-align:left}.sr.wf svg{width:18px;height:18px;stroke-width:2.4;color:var(--tone);display:block}
+.left1 .tabs{display:flex;gap:0;padding:3px;margin:0;overflow:visible;border-radius:22px;background:var(--fill);box-shadow:inset 0 1px 3px light-dark(rgba(60,42,14,.14),rgba(0,0,0,.4)),inset 0 0 0 .5px var(--line)}.left1 .tabs button{flex:1;min-width:0;min-height:40px;padding:0;border-radius:20px;text-align:center;font-size:17px;font-weight:600;font-variant-numeric:tabular-nums;transition:background .2s,color .2s}.left1 [aria-checked=true]{color:var(--got);background:linear-gradient(color-mix(in srgb,var(--go) 80%,#8fd3e2),var(--go));box-shadow:0 5px 12px -5px var(--go),inset 0 1px 0 rgba(255,255,255,.4)}
+.rest1{height:34px;margin:0 4px 8px}.rest1 .tt i{height:9px}.rest1 .tt .k{height:15px}
 .mini.fs{width:auto;padding:0 28px;height:50px;justify-content:center;color:var(--tone);--glass:var(--glass2)}
 .cs{display:block;cursor:grab}
 .ver{min-height:0;padding:5px 12px 5px 0;margin:-5px 0}.hold,.tm,.qk button{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
@@ -426,6 +432,14 @@ button.glass{transition:transform .5s var(--spring),opacity .2s}button.glass:act
 .fcl{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 20px}.fcl button{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:var(--ink3);min-height:32px}.fcl a{display:inline-flex;align-items:center;min-height:32px}
 .go:disabled{opacity:.45}
 @media (prefers-reduced-motion:reduce){.cfr i,.sk i{animation:none!important}}
+
+/* the week, away, a meal in words */
+.rvw{display:flex;align-items:center;gap:14px;width:100%;padding:18px 20px;text-align:left}.rvw .f>span{display:block}.rvw .c{padding-top:2px}
+.chn{padding:18px 18px 16px;transition:none}.chn .h2{padding:4px 0 6px}.chn .rg{padding-top:16px;margin:0;gap:8px}.chn .rg button{background:rgba(246,242,234,.13);color:#f6f2ea;box-shadow:inset 0 1px 0 rgba(255,255,255,.12)}.chn .rg .k{background:#fbf6ec;color:#12333e}
+.mb.nb{grid-template-columns:1fr;gap:6px}.days.dwk{padding:0 14px}
+.awy{text-align:center}.awy [data-d]{padding-top:12px;font-weight:550}
+.say{min-height:74px;line-height:24px;resize:none}.gm{display:flex;align-items:center;gap:5px;flex:none}.gm .fi{width:66px;min-height:42px;padding:0 10px;text-align:right;font-weight:600}
+.qk .ml{max-width:230px;background:linear-gradient(150deg,color-mix(in srgb,var(--tone) 15%,var(--plate)),var(--plate))}
 
 /* the app on its own: full screen, no browser around it */
 #bar-tint{position:absolute;width:0;height:0;background-color:var(--k1)}
