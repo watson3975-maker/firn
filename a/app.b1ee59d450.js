@@ -1,4 +1,4 @@
-window.BUILD={"n": "3.7", "t": 1798182914801};window.VERSION=(b=>{const d=new Date(b.t),z=x=>String(x).padStart(2,'0');return b.n+', '+d.getDate()+' '+'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')[d.getMonth()]+' '+z(d.getHours())+':'+z(d.getMinutes())})(window.BUILD);
+window.BUILD={"n": "3.8", "t": 1798183814423};window.VERSION=(b=>{const d=new Date(b.t),z=x=>String(x).padStart(2,'0');return b.n+', '+d.getDate()+' '+'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')[d.getMonth()]+' '+z(d.getHours())+':'+z(d.getMinutes())})(window.BUILD);
 window.FILES={"fig/figure.bin":"a/figure.46f0325c6b.bin","fig/mu-d.webp":"a/mu-d.2f40ba3ca7.webp","fig/mu-l.webp":"a/mu-l.4b493764bc.webp","fig/skin_c.webp":"a/skin_c.2bc60bd1c2.webp","fig/skin_id.png":"a/skin_id.2401645cb8.png","fig/skin_m.webp":"a/skin_m.ba2e00c3a5.webp","fig/skin_n.webp":"a/skin_n.e43adda31f.webp","fig/th-d.webp":"a/th-d.5155e9133f.webp","fig/th-l.webp":"a/th-l.cb350a1709.webp","fig/ex/air-squat.bin":"a/air-squat.036dcb4bda.bin","fig/ex/assisted-pullup.bin":"a/assisted-pullup.292ba94fbd.bin","fig/ex/back-lunge.bin":"a/back-lunge.3249647795.bin","fig/ex/bb-bench.bin":"a/bb-bench.5f66cfde7e.bin","fig/ex/bb-curl.bin":"a/bb-curl.ad76d1a701.bin","fig/ex/bb-press.bin":"a/bb-press.34cd1f16e8.bin","fig/ex/bb-row.bin":"a/bb-row.5927dfa4e8.bin","fig/ex/cable-crunch.bin":"a/cable-crunch.a9337e1fd4.bin","fig/ex/cable-curl.bin":"a/cable-curl.8555389497.bin","fig/ex/cable-fly.bin":"a/cable-fly.eaf8bffcde.bin","fig/ex/cable-lateral.bin":"a/cable-lateral.53686efb54.bin","fig/ex/cable-row.bin":"a/cable-row.d6e7bcfb37.bin","fig/ex/calf-machine.bin":"a/calf-machine.b20cb27cdc.bin","fig/ex/calf-raise.bin":"a/calf-raise.14a2d7906f.bin","fig/ex/case-row.bin":"a/case-row.a4a3e626de.bin","fig/ex/close-push-up.bin":"a/close-push-up.76b1ff99cb.bin","fig/ex/db-bench.bin":"a/db-bench.e94723189e.bin","fig/ex/db-lateral.bin":"a/db-lateral.940e7533fe.bin","fig/ex/db-overhead-ext.bin":"a/db-overhead-ext.7e774749d0.bin","fig/ex/db-press.bin":"a/db-press.16b0862175.bin","fig/ex/db-rdl.bin":"a/db-rdl.b8b39e5b8f.bin","fig/ex/db-row.bin":"a/db-row.2324bed7d9.bin","fig/ex/dip.bin":"a/dip.e48881894e.bin","fig/ex/f-barbell-deadlift.bin":"a/f-barbell-deadlift.686ff82bc9.bin","fig/ex/f-chin-up.bin":"a/f-chin-up.9d708cca85.bin","fig/ex/f-close-grip-barbell-bench-press.bin":"a/f-close-grip-barbell-bench-press.0ecd208faa.bin","fig/ex/f-crunches.bin":"a/f-crunches.8dabd8ae67.bin","fig/ex/f-dumbbell-rear-lunge.bin":"a/f-dumbbell-rear-lunge.fde855848f.bin","fig/ex/f-front-barbell-squat.bin":"a/f-front-barbell-squat.b2092cf2f3.bin","fig/ex/f-front-two-dumbbell-raise.bin":"a/f-front-two-dumbbell-raise.3ce5246561.bin","fig/ex/f-goblet-squat.bin":"a/f-goblet-squat.f7dde1ac67.bin","fig/ex/f-good-morning.bin":"a/f-good-morning.70f87620e6.bin","fig/ex/f-lying-triceps-press.bin":"a/f-lying-triceps-press.0a953fadf4.bin","fig/ex/f-reverse-barbell-curl.bin":"a/f-reverse-barbell-curl.1bedce85bd.bin","fig/ex/f-sumo-deadlift.bin":"a/f-sumo-deadlift.88d2bc2d7a.bin","fig/ex/f-tricep-dumbbell-kickback.bin":"a/f-tricep-dumbbell-kickback.a62e5fe023.bin","fig/ex/f-upright-barbell-row.bin":"a/f-upright-barbell-row.03bfe37572.bin","fig/ex/face-pull.bin":"a/face-pull.e65489f068.bin","fig/ex/glute-bridge.bin":"a/glute-bridge.9d57f1e50e.bin","fig/ex/hammer-curl.bin":"a/hammer-curl.e9f4a65a63.bin","fig/ex/hip-thrust.bin":"a/hip-thrust.9048279439.bin","fig/ex/incline-bb.bin":"a/incline-bb.7aae9c21f3.bin","fig/ex/incline-curl.bin":"a/incline-curl.ee48fb09dc.bin","fig/ex/incline-db.bin":"a/incline-db.d4746b43c8.bin","fig/ex/lat-pulldown.bin":"a/lat-pulldown.7328e75dbe.bin","fig/ex/leg-curl.bin":"a/leg-curl.3f5012f316.bin","fig/ex/leg-extension.bin":"a/leg-extension.664f7a4aef.bin","fig/ex/leg-press.bin":"a/leg-press.d4445fafa9.bin","fig/ex/leg-raise.bin":"a/leg-raise.e996ac08f8.bin","fig/ex/machine-press.bin":"a/machine-press.2b0b6446d8.bin","fig/ex/machine-row.bin":"a/machine-row.1a992957a6.bin","fig/ex/machine-shoulder.bin":"a/machine-shoulder.f793f7ea35.bin","fig/ex/overhead-ext.bin":"a/overhead-ext.99d3cc6201.bin","fig/ex/pec-deck.bin":"a/pec-deck.c1d7e13ae8.bin","fig/ex/pike-push-up.bin":"a/pike-push-up.b9482a59fb.bin","fig/ex/plank.bin":"a/plank.ba81b00f9a.bin","fig/ex/pull-up.bin":"a/pull-up.47b64ebdde.bin","fig/ex/push-up.bin":"a/push-up.2f581e9f53.bin","fig/ex/pushdown.bin":"a/pushdown.6481f662a6.bin","fig/ex/rdl.bin":"a/rdl.e9b154d402.bin","fig/ex/rear-fly.bin":"a/rear-fly.f2eb6efc28.bin","fig/ex/rest.bin":"a/rest.37ddb945af.bin","fig/ex/shrug.bin":"a/shrug.b07b7c1b8f.bin","fig/ex/split-squat.bin":"a/split-squat.aebde0e028.bin","fig/ex/squat.bin":"a/squat.67a7f26ba5.bin","fig/ex/step-calf-raise.bin":"a/step-calf-raise.65b757e1e8.bin","fig/ex/superman.bin":"a/superman.b7f92dc50b.bin","lib/zx.js":"a/zx.1af3e82a6b.js","lib/zx.wasm":"a/zx.98354cd653.wasm"};
 /* Exercise library. Own names, cues and ratings; no third-party text or media.
    m: muscle share per set (1 = direct, 0.5 = helps, as counted in the volume research)
@@ -444,6 +444,14 @@ mat4x3 bone(uvec4 i,vec4 w){mat4x3 m=mat4x3(0.);float s=w.x+w.y+w.z+w.w;for(int 
 // what one key pose adds: how far the skin moves (contact, tension) and how much sky it sees
 const KEYS=`uniform vec4 kw;uniform float dsc;in vec4 k0,k1,k2;vec4 key(){return k0*kw.x+k1*kw.y+k2*kw.z+vec4(0.,0.,0.,kw.w);}
 `;
+// how the body comes together: from the feet up, a little rough at the edge. form 0 is nothing yet, 1 is all of him
+const FORM=`uniform float form;
+float h13(vec3 p){p=fract(p*.1031);p+=dot(p,p.zyx+31.32);return fract((p.x+p.y)*p.z);}
+float reach(vec3 p,float h){return clamp(p.y/1.90,0.,1.)*.78+min(abs(p.x)*.14,.09)+h*.12;}
+`;
+// in the pieces: what isn't there yet is left out, its edge glows for a moment
+const GROW=`float grow(vec3 p){if(form>=1.)return 0.;float q=(form*1.30-reach(p,vn(p*46.)*.7+vn(p*150.)*.3))/.085;if(q<0.)discard;return 1.-smoothstep(0.,1.,q);}
+`;
 const LIGHT=`uniform vec3 eye,Lk,side;uniform mat4 SV;uniform sampler2DShadow sm;uniform sampler2D sd;uniform float day,fade;
 const vec2 D[16]=vec2[16](vec2(.0,.0),vec2(-.39,.19),vec2(.15,-.47),vec2(.42,.31),vec2(-.29,-.53),vec2(-.13,.62),vec2(.67,-.12),vec2(-.70,-.14),vec2(.42,-.64),vec2(.35,.74),vec2(-.62,.58),vec2(-.62,-.66),vec2(.93,.27),vec2(.06,-.96),vec2(-.97,.24),vec2(.86,-.52));
 float shade(vec3 P,vec3 N,float r){float nl=clamp(dot(N,Lk),0.,1.);vec4 q=SV*vec4(P+N*(.004+.010*(1.-nl)),1.);vec3 s=q.xyz*.5+.5;if(s.z>1.||any(lessThan(s.xy,vec2(.002)))||any(greaterThan(s.xy,vec2(.998))))return 1.;
@@ -476,11 +484,10 @@ vec3 tone(vec3 c){c=max(c,0.);float x=min(c.r,min(c.g,c.b)),o=(x<.08?x-6.25*x*x:
 `;
 const BODY_VS=HEAD+SKIN+KEYS+`layout(location=0) in vec3 p;layout(location=1) in vec3 n;layout(location=2) in vec3 t;layout(location=3) in vec2 uv;layout(location=4) in uvec4 wi;layout(location=5) in vec4 ww;
 uniform mat4 VP;out vec3 vP,vN,vT,vR;out vec2 vU;out float vA;void main(){vec4 k=key();mat4x3 m=bone(wi,ww);vP=m*vec4(p+k.xyz*dsc,1.);vN=mat3(m)*n;vT=mat3(m)*t;vU=uv;vA=k.w;vR=p;gl_Position=VP*vec4(vP,1.);}`;
-const NOISE=`float h13(vec3 p){p=fract(p*.1031);p+=dot(p,p.zyx+31.32);return fract((p.x+p.y)*p.z);}
-float vn(vec3 p){vec3 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(mix(h13(i),h13(i+vec3(1,0,0)),f.x),mix(h13(i+vec3(0,1,0)),h13(i+vec3(1,1,0)),f.x),f.y),mix(mix(h13(i+vec3(0,0,1)),h13(i+vec3(1,0,1)),f.x),mix(h13(i+vec3(0,1,1)),h13(i+vec3(1,1,1)),f.x),f.y),f.z);}
+const NOISE=`float vn(vec3 p){vec3 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(mix(h13(i),h13(i+vec3(1,0,0)),f.x),mix(h13(i+vec3(0,1,0)),h13(i+vec3(1,1,0)),f.x),f.y),mix(mix(h13(i+vec3(0,0,1)),h13(i+vec3(1,0,1)),f.x),mix(h13(i+vec3(0,1,1)),h13(i+vec3(1,1,1)),f.x),f.y),f.z);}
 `;
-const BODY_FS=HEAD+LIGHT+NOISE+`in vec3 vP,vN,vT,vR;in vec2 vU;in float vA;uniform sampler2D tn,tc,tm,ti;uniform float act[16];uniform vec3 glow,tint;uniform float pulse,nk;out vec4 o;
-void main(){vec3 G=normalize(vN),T=normalize(vT-G*dot(G,vT)),Bt=cross(G,T);vec3 q=texture(tn,vU).xyz*2.-1.;q.xy*=nk;vec3 N=normalize(T*q.x+Bt*q.y+G*q.z),V=normalize(eye-vP);
+const BODY_FS=HEAD+LIGHT+FORM+NOISE+GROW+`in vec3 vP,vN,vT,vR;in vec2 vU;in float vA;uniform sampler2D tn,tc,tm,ti;uniform float act[16];uniform vec3 glow,tint;uniform float pulse,nk;out vec4 o;
+void main(){float gw=grow(vR);vec3 G=normalize(vN),T=normalize(vT-G*dot(G,vT)),Bt=cross(G,T);vec3 q=texture(tn,vU).xyz*2.-1.;q.xy*=nk;vec3 N=normalize(T*q.x+Bt*q.y+G*q.z),V=normalize(eye-vP);
  vec3 a=texture(tc,vU).rgb;a=pow(a,vec3(2.2))*tint;vec3 m=texture(tm,vU).rgb;int id=int(texelFetch(ti,ivec2(vU*vec2(textureSize(ti,0))),0).r*255.+.5);
  float lv=mix(act[id&15],act[id>>4],m.g),on=smoothstep(.0,.9,lv)*m.r;
  float cav=mix(1.,m.b,.85),ao=vA*cav;
@@ -498,12 +505,13 @@ void main(){vec3 G=normalize(vN),T=normalize(vT-G*dot(G,vT)),Bt=cross(G,T);vec3 
 
  vec3 LB=normalize(side*.55+vec3(0.,.38,0.)-Lk*.70);float e=pow(1.-nv,3.);c+=e*(clamp(dot(N,LB)*.8+.2,0.,1.))*mix(vec3(.85,.80,.76),vec3(.20),day)*ao*un*mix(vec3(1.),a*2.+.4,.5);
  c+=glow*on*(.010+.014*pulse)*mix(1.2,.6,day);
+ c+=vec3(.62,.84,1.)*gw*gw*1.7;
  o=vec4(tone(c)*fade,fade);}`;
 // hair: locks with strands along them; everything hangs on the head
-const HAIR_VS=HEAD+`layout(location=0) in vec3 p;layout(location=1) in vec3 n;layout(location=2) in vec3 t;layout(location=3) in vec4 a;layout(location=4) in float k;uniform mat4 VP;uniform vec4 Hb[3];out vec3 vP,vN,vT;out vec4 vA;flat out float vK;
-void main(){vec4 q=vec4(p,1.);vP=vec3(dot(Hb[0],q),dot(Hb[1],q),dot(Hb[2],q));vN=vec3(dot(Hb[0].xyz,n),dot(Hb[1].xyz,n),dot(Hb[2].xyz,n));vT=vec3(dot(Hb[0].xyz,t),dot(Hb[1].xyz,t),dot(Hb[2].xyz,t));vA=a;vK=k;gl_Position=VP*vec4(vP,1.);}`;
-const HAIR_FS=HEAD+LIGHT+`in vec3 vP,vN,vT;in vec4 vA;flat in float vK;uniform vec3 hairc;out vec4 o;float h1(float x){x=fract(x*.1031);x*=x+33.33;x*=x+x;return fract(x);}
-void main(){float w=vA.x,v=vA.y,sd=vA.z,li=vA.w,far=clamp(fwidth(w)*7.-.25,0.,1.);float q=w*7.+sd*91.;float s=h1(floor(q)+17.),f=abs(fract(q)-.5)*2.;s=mix(s,.5,far);
+const HAIR_VS=HEAD+`layout(location=0) in vec3 p;layout(location=1) in vec3 n;layout(location=2) in vec3 t;layout(location=3) in vec4 a;layout(location=4) in float k;uniform mat4 VP;uniform vec4 Hb[3];out vec3 vP,vN,vT,vR;out vec4 vA;flat out float vK;
+void main(){vec4 q=vec4(p,1.);vP=vec3(dot(Hb[0],q),dot(Hb[1],q),dot(Hb[2],q));vN=vec3(dot(Hb[0].xyz,n),dot(Hb[1].xyz,n),dot(Hb[2].xyz,n));vT=vec3(dot(Hb[0].xyz,t),dot(Hb[1].xyz,t),dot(Hb[2].xyz,t));vA=a;vK=k;vR=p;gl_Position=VP*vec4(vP,1.);}`;
+const HAIR_FS=HEAD+LIGHT+FORM+NOISE+GROW+`in vec3 vP,vN,vT,vR;in vec4 vA;flat in float vK;uniform vec3 hairc;out vec4 o;float h1(float x){x=fract(x*.1031);x*=x+33.33;x*=x+x;return fract(x);}
+void main(){float gw=grow(vR);float w=vA.x,v=vA.y,sd=vA.z,li=vA.w,far=clamp(fwidth(w)*7.-.25,0.,1.);float q=w*7.+sd*91.;float s=h1(floor(q)+17.),f=abs(fract(q)-.5)*2.;s=mix(s,.5,far);
  if(vK>2.5){float g=fract(w*13.);if(v>.15&&abs(g-.5)>.5*(1.05-v))discard;}else if(vK<1.5&&v>mix(.80,1.02,s))discard;
  vec3 V=normalize(eye-vP),N=normalize(vN);if(dot(N,V)<0.)N=normalize(N-V*dot(N,V)*1.6);vec3 T=normalize(vT);N=normalize(N-T*dot(N,T));
  vec3 a=hairc*mix(.74,1.30,sd)*mix(.72,1.22,s)*mix(.60,1.10,v)*mix(1.,mix(1.,.72,f*f),1.-far);if(vK>2.5)a=hairc*.30;else if(vK>1.5)a=hairc*mix(.8,1.2,s);
@@ -511,11 +519,11 @@ void main(){float w=vA.x,v=vA.y,sd=vA.z,li=vA.w,far=clamp(fwidth(w)*7.-.25,0.,1.
  float d=mix(clamp(nl*.72+.28,0.,1.),sqrt(max(1.-tl*tl,0.))*clamp(nl*.6+.6,0.,1.),.45);vec3 H=normalize(Lk+V);
  vec3 T1=normalize(T+N*(.06+.16*(s-.5))),T2=normalize(T-N*(.10-.16*(s-.5)));float a1=dot(T1,H),a2=dot(T2,H);float p1=pow(max(1.-a1*a1,0.),46.),p2=pow(max(1.-a2*a2,0.),14.);float vs=clamp(nl*2.+.4,0.,1.);
  vec3 c=a*(KEYC*d*sh+amb(N,ao,a)*1.05+fill(N,ao))*.86+KEYC*sh*vs*ao*(p1*.040*vec3(1.,.93,.84)+p2*a*.80);
- c+=room(reflect(-V,N),.62)*.010*ao;o=vec4(tone(c)*fade,fade);}`;
+ c+=room(reflect(-V,N),.62)*.010*ao+vec3(.62,.84,1.)*gw*gw*1.7;o=vec4(tone(c)*fade,fade);}`;
 const THING_VS=HEAD+KEYS+SKIN+`layout(location=0) in vec3 p;layout(location=1) in vec3 n;layout(location=2) in float mt;layout(location=3) in vec2 ax;layout(location=4) in uvec4 wi;layout(location=5) in vec4 ww;uniform mat4 VP;uniform mat4 Mo;uniform float worn,rs;uniform float act[16];out vec3 vP,vN,vR,vQ;out vec2 vX;out float vA,vW;flat out int vM;
 void main(){vec4 k=key();vec3 q=p+k.xyz*dsc;mat4x3 m;if(worn>.5)m=bone(wi,ww);else m=mat4x3(Mo[0].xyz,Mo[1].xyz,Mo[2].xyz,Mo[3].xyz);vP=m*vec4(q,1.);vN=mat3(m)*n;vR=p*rs;vQ=n;vX=ax;vA=k.w;vM=int(mt+.5);vW=0.;gl_Position=VP*vec4(vP,1.);}`;
 // materials: colour, roughness, metal, surface
-const THING_FS=()=>HEAD+LIGHT+NOISE+MK.map((k,i)=>`#define M_${k} ${i}\n`).join('')+`in vec3 vP,vN,vR,vQ;in vec2 vX;in float vA,vW;flat in int vM;uniform vec3 glow;uniform float pulse;uniform vec4 mc[28];uniform vec4 mp[28];uniform float ghost;out vec4 o;
+const THING_FS=()=>HEAD+LIGHT+FORM+NOISE+GROW+MK.map((k,i)=>`#define M_${k} ${i}\n`).join('')+`in vec3 vP,vN,vR,vQ;in vec2 vX;in float vA,vW;flat in int vM;uniform vec3 glow;uniform float pulse;uniform vec4 mc[28];uniform vec4 mp[28];uniform float ghost;out vec4 o;
 float seam(float d,float wide,float w){return (1.-smoothstep(wide,wide+w*1.3,abs(d)))*min(1.,(wide*2.+.0006)/w);}
 float stitch(float d,float along,float w){return w<.0009?(1.-smoothstep(.0003,.0003+w,abs(d)))*step(.38,fract(along*260.)):0.;}
 int shorts(inout vec3 b,inout float dk,inout vec2 x2){float x=vR.x,z=vR.z,y=vR.y-(1.142-.06*clamp(z,-.1,.12)),ax=abs(x),h=vX.x,l=0.,st=0.,wx=fwidth(x)+1e-5,wy=fwidth(y)+1e-5,wz=fwidth(z)+1e-5,wh=fwidth(h)+1e-5;   // fine seams, everything in one colour
@@ -540,7 +548,7 @@ int eyeball(inout float dk,inout vec2 x2,inout float ao){vec2 q=vX;float d=lengt
  float i=1.-smoothstep(R-w,R+w,d),p=1.-smoothstep(.0027-w,.0027+w,d),lid=mix(1.,.34,smoothstep(-.0022,.0040,q.y));   // the lid lays a shadow over the upper part
  float white=mix(.54,.26,smoothstep(.0062,.0125,abs(q.x)))*mix(1.,1.08,far),iris=mix(1.02,.24,smoothstep(.0036,.0070,d))*mix(1.,.50,far);
  dk=mix(white,iris*(1.-.90*p),i)*lid;x2=vec2(float(M_iris),i);ao*=mix(.62,1.,i)*mix(1.,.62,far)*lid;return M_eye;}
-void main(){vec3 N=normalize(vN),V=normalize(eye-vP);if(!gl_FrontFacing)N=-N;vec3 b=vec3(0.);float dk=1.;int M=vM;vec2 x2=vec2(0.);float ao0=vA;if(M==30){M=shorts(b,dk,x2);if(!gl_FrontFacing){float q=1.-smoothstep(.07,.11,vX.x);dk*=mix(1.,.42,q);ao0*=mix(1.,.35,q);if(q<.5)N=-N;}}else if(M==31)M=shoe(dk,x2);else if(M==32)M=eyeball(dk,x2,ao0);vec3 a=mix(mc[M].rgb,mc[int(x2.x)].rgb,x2.y)*dk;float r=mp[M].x,me=mp[M].y,k=mp[M].z,sheen=mp[M].w;float ao=ao0;
+void main(){float gw=grow(vR);vec3 N=normalize(vN),V=normalize(eye-vP);if(!gl_FrontFacing)N=-N;vec3 b=vec3(0.);float dk=1.;int M=vM;vec2 x2=vec2(0.);float ao0=vA;if(M==30){M=shorts(b,dk,x2);if(!gl_FrontFacing){float q=1.-smoothstep(.07,.11,vX.x);dk*=mix(1.,.42,q);ao0*=mix(1.,.35,q);if(q<.5)N=-N;}}else if(M==31)M=shoe(dk,x2);else if(M==32)M=eyeball(dk,x2,ao0);vec3 a=mix(mc[M].rgb,mc[int(x2.x)].rgb,x2.y)*dk;float r=mp[M].x,me=mp[M].y,k=mp[M].z,sheen=mp[M].w;float ao=ao0;
  // surface: 1 leather grain, 2 knit, 3 knurl, 4 powder coat, 5 brushed, 6 rubber
  float px=length(fwidth(vR));
  if(k>.5){float s=k<1.5?620.:k<2.5?1500.:k<3.5?1.:k<4.5?700.:k<5.5?1.:420.;float am=k<1.5?.16:k<2.5?.17:k<4.5?.05:.10;float lod=clamp(1.3-px*s*.75,0.,1.);
@@ -554,10 +562,25 @@ void main(){vec3 N=normalize(vN),V=normalize(eye-vP);if(!gl_FrontFacing)N=-N;vec
  vec2 g=dfg(r,nv);float so=clamp(pow(nv+ao,exp2(-16.*r-1.))-1.+ao,0.,1.);c+=room(reflect(-V,N),r)*(f0*g.x+g.y)*mix(so,ao,.35)*mix(1.,.85,day);
  if(M==M_frame){vec3 G=normalize(vN)*sign(dot(N,vN)+1e-4);float gv=clamp(dot(G,V),.02,1.),f1=.04+.96*pow(1.-gv,5.),cl=sqrt(.00026+va);c=c*(1.-f1*.5)+room(reflect(-V,G),max(.11,sqrt(cl)*.8))*f1*mix(so,ao,.3)*mix(1.1,.30,day)+KEYC*clamp(dot(G,Lk),0.,1.)*sh*ggx(clamp(dot(G,H),0.,1.),cl)*vis(clamp(dot(G,Lk),0.,1.),gv,cl)*.04;}   // lacquer over the paint
  if(sheen>0.){float e=pow(1.-nv,3.5);c+=a*e*sheen*(KEYC*.25*sh+1.1*ao)*(.6+.4*nl);}
- float f=fade*ghost;o=vec4(tone(c)*f,f);}`;
+ c+=vec3(.62,.84,1.)*gw*gw*1.7;float f=fade*ghost;o=vec4(tone(c)*f,f);}`;
 const DB_VS=HEAD+SKIN+KEYS+`layout(location=0) in vec3 p;layout(location=4) in uvec4 wi;layout(location=5) in vec4 ww;uniform mat4 VP;void main(){gl_Position=VP*vec4(bone(wi,ww)*vec4(p+key().xyz*dsc,1.),1.);}`;
 const DT_VS=HEAD+`layout(location=0) in vec3 p;uniform mat4 VP,Mo;void main(){gl_Position=VP*Mo*vec4(p,1.);}`;
 const D_FS=HEAD+`void main(){}`;
+// snow: grains that come from the air and land where the skin is, or a set that lands in the muscle it trains (who, go)
+const GRAIN_VS=HEAD+SKIN+KEYS+FORM+`layout(location=0) in vec3 p;layout(location=3) in vec2 uv;layout(location=4) in uvec4 wi;layout(location=5) in vec4 ww;uniform mat4 VP;uniform float pt,who,go;uniform vec3 src;uniform sampler2D tm,ti;out float al,wm;
+float h1(float n){return fract(sin(n*12.9898)*43758.5453);}
+void main(){float n=float(gl_VertexID),a=h1(n),b=h1(n+7.3),c=h1(n+3.1);vec4 k=key();vec3 P=bone(wi,ww)*vec4(p+k.xyz*dsc,1.);al=0.;wm=0.;float r=.0032+.0058*b*b;vec3 Q=P;
+ if(who>=0.){vec3 m=textureLod(tm,uv,0.).rgb;int id=int(textureLod(ti,uv,0.).r*255.+.5);if(m.r<.45||float(m.g>.5?id>>4:id&15)!=who||a>.62){gl_Position=vec4(2.,2.,2.,1.);gl_PointSize=0.;return;}
+  float e=clamp((go*1.55-c*.55),0.,1.),u=1.-e;u=u*u*(1.+.35*u);vec3 off=vec3(cos(a*6.28),(b-.5)*1.6,sin(a*6.28))*.34*sin(3.1416*e);Q=mix(P,src+vec3(a-.5,(b-.5)*.3,c-.5)*.5,clamp(u,0.,1.))+off;al=smoothstep(0.,.12,e)*(1.-smoothstep(.93,1.,e));wm=1.;r*=1.15;}
+ else{float q=form*1.30-reach(p,c),e=clamp(q/.46+1.,0.,1.),u=pow(1.-e,1.45),w=a*6.2832+u*2.6;vec3 S=vec3(sin(w)*(.35+1.25*b),.55+1.5*c,cos(w)*(.35+1.05*b));Q=P*vec3(1.-u*.55,1.,1.-u*.55)+S*u;
+  al=smoothstep(0.,.16,e)*(1.-smoothstep(.015,.10,q));wm=smoothstep(.72,1.,e);}
+ gl_Position=VP*vec4(Q,1.);gl_PointSize=clamp(pt*r/gl_Position.w,1.3,26.);if(al<.01)gl_Position=vec4(2.,2.,2.,1.);}`;
+const GRAIN_FS=HEAD+`in float al,wm;uniform float fade,day,who;uniform vec3 glow;out vec4 o;void main(){vec2 q=gl_PointCoord*2.-1.;float d=dot(q,q);if(d>1.)discard;float a=exp(-d*2.6)*(1.-d)*al*fade;vec3 c=who>=0.?mix(vec3(1.,.80,.62),vec3(1.,.55,.34),day):mix(vec3(.74,.88,1.),vec3(1.,.97,.92),wm);a*=mix(1.5,1.25,day);a=min(a,1.);o=vec4(c*a,a*mix(.35,.85,day));}`;
+// snow that only falls, near and far
+const SNOW_VS=HEAD+`uniform mat4 VP;uniform vec3 ctr;uniform float pt,clock;out float al;float h1(float n){return fract(sin(n*78.233)*43758.5453);}
+void main(){float n=float(gl_VertexID)+1.,a=h1(n),b=h1(n+.37),c=h1(n+.71),v=.10+.16*h1(n+.13);vec3 Q=vec3(a*4.4-2.2+.16*sin(clock*.5+n)+clock*.05*b,0.,c*4.2-2.2);Q.x=mod(Q.x+2.2,4.4)-2.2;float y=fract(b-clock*v*.42);Q.y=y*2.9-.05;Q.x+=ctr.x;Q.z+=ctr.z;
+ al=smoothstep(0.,.08,y)*(1.-smoothstep(.82,1.,y))*(.35+.65*a);gl_Position=VP*vec4(Q,1.);gl_PointSize=clamp(pt*(.0028+.0062*c*c)/gl_Position.w,1.2,30.);}`;
+const SNOW_FS=HEAD+`in float al;uniform float fade,day,snow;out vec4 o;void main(){vec2 q=gl_PointCoord*2.-1.;float d=dot(q,q);if(d>1.)discard;float a=exp(-d*2.2)*(1.-d)*al*fade*snow;vec3 c=mix(vec3(.80,.90,1.),vec3(1.),day);o=vec4(c*a,a*mix(.45,1.,day));}`;
 const FLOOR_VS=HEAD+`layout(location=0) in vec2 p;uniform mat4 VP;uniform vec3 ctr;uniform float rad;out vec3 vP;out vec2 vD;void main(){vD=p;vP=vec3(ctr.x+p.x*rad,0.,ctr.z+p.y*rad);gl_Position=VP*vec4(vP,1.);vec4 b=VP*vec4(vP-vec3(0.,.035,0.),1.);gl_Position.z=b.z*gl_Position.w/b.w;}`;
 const FLOOR_FS=HEAD+LIGHT+`in vec3 vP;in vec2 vD;uniform sampler2D fs;uniform vec4 fr;uniform vec4 kw;uniform vec3 shc;out vec4 o;void main(){float d=length(vD);if(d>.92)discard;float e=1.-smoothstep(.45,1.,d);e*=e;
  vec2 q=(vP.xz-fr.xy)/fr.zw+.5;vec3 t=texture(fs,q).rgb;float in_=step(abs(q.x-.5),.5)*step(abs(q.y-.5),.5);float ao=1.-(1.-dot(t,kw.xyz)-kw.w/.86)*in_;
@@ -569,6 +592,9 @@ const persp=(f,a,n,z)=>{const t=1/Math.tan(f/2);return[t/a,0,0,0,0,t,0,0,0,0,(z+
 const ortho=(s,n,f)=>[1/s,0,0,0,0,1/s,0,0,0,0,-2/(f-n),0,0,0,-(f+n)/(f-n),1];
 const look=(e,c,u)=>{const z=nrm(sub(e,c)),x=nrm(cross(u,z)),y=cross(z,x);return[x[0],y[0],z[0],0,x[1],y[1],z[1],0,x[2],y[2],z[2],0,-dot(x,e),-dot(y,e),-dot(z,e),1]};
 const hex=h=>[1,3,5].map(i=>{const c=parseInt(h.slice(i,i+2),16)/255;return c<=.04045?c/12.92:Math.pow((c+.055)/1.055,2.4)});
+// the camera: which part of the picture it fills (fr), from where it looks
+function lens(c,fr,yaw0,pit0,zoom,wh){const fw=Math.max(.02,fr[2]),fh=Math.max(.02,fr[3]),asp=wh*fw/fh,yaw=(c[0]+yaw0)*RAD,pit=clamp(c[1]+pit0,-80,80)*RAD,ctr=[c[2],c[3],c[4]],fov=c[6]*RAD,hf=Math.min(fov,2*Math.atan(Math.tan(fov/2)*asp)),dist=c[5]*zoom/Math.sin(hf/2),eye=add(ctr,mul([Math.sin(yaw)*Math.cos(pit),Math.sin(pit),Math.cos(yaw)*Math.cos(pit)],dist));
+  const Pm=persp(fov,asp,.1,40),ox=fr[0]*2+fw-1,oy=1-fr[1]*2-fh;for(let i=0;i<4;i++){Pm[i*4]=Pm[i*4]*fw+Pm[i*4+3]*ox;Pm[i*4+1]=Pm[i*4+1]*fh+Pm[i*4+3]*oy}return{VP:m4m(Pm,look(eye,ctr,[0,1,0])),eye,ctr,fov,yaw,fh}}
 // name: [colour, roughness, metal, surface, sheen]
 const MAT={shorts:['#151C39',.74,0,2,.45],band:['#161E3D',.70,0,2,.45],trim:['#D9D2C4',.70,0,2,.3],knit:['#161D3A',.84,0,2,.45],foam:['#232A44',.70,0,6,0],sole:['#1A1F30',.66,0,6,0],lace:['#161D38',.8,0,2,.3],lining:['#141A33',.9,0,2,.2],
  frame:['#24505A',.42,0,4,0],pad:['#74432B',.50,0,1,.25],piping:['#4E2B1B',.55,0,1,.1],steel:['#C9CCD0',.22,1,0,0],knurl:['#A9ADB3',.38,1,0,0],rubber:['#1D1E21',.62,0,6,0],plastic:['#23262B',.40,0,0,0],ring:['#C96F4A',.5,0,0,0],white:['#ECE8DF',.5,0,0,0],eye:['#D8C6B8',.20,0,0,0],iris:['#6B4A2C',.10,0,0,0],pupil:['#0B0A0A',.08,0,0,0],heel:['#141B2B',.38,0,1,.10],mat:['#3A5F63',.85,0,1,.2],wood:['#B98E62',.45,0,5,0],cable:['#3A3D42',.35,.6,0,0],stack:['#33383F',.45,.3,0,0],gold:['#FFC468',.33,.78,0,0]};
@@ -576,10 +602,10 @@ const MK=Object.keys(MAT),MI={};MK.forEach((k,i)=>MI[k]=i);
 
 class Stage{
   constructor(cv,data,o={}){this.o=o;const gl=this.gl=o.gl||cv.getContext('webgl2',{alpha:true,antialias:true,premultipliedAlpha:true,powerPreference:'high-performance'});if(!gl)throw new Error('no WebGL 2');
-    this.theme='light';this.yaw=0;this.pit=0;this.zoom=1;this.fade=1;this.frame=null;this.act=new Float32Array(16);this.D=data;this.P={};if(!o.soft)for(const _ of this.build(data));}
+    this.theme='light';this.yaw=0;this.pit=0;this.zoom=1;this.fade=1;this.frame=null;this.act=new Float32Array(16);this.form=1;this.snow=0;this.clock=0;this.sets=null;this.D=data;this.P={};if(!o.soft)for(const _ of this.build(data));}
   // the same start in small steps with a picture of the page between them. The chip gets all programs first and says when they are ready.
   static async soft(cv,data,off=()=>false){const s=new Stage(cv,data,{soft:1}),rest=()=>new Promise(r=>requestAnimationFrame(()=>setTimeout(r,0)));for(const ready of s.build(data)){await rest();for(let i=0;ready&&i<240&&!ready();i++)await rest();if(off())return null}return s}
-  *build(data){const gl=this.gl,L=Object.entries({body:[BODY_VS,BODY_FS],hair:[HAIR_VS,HAIR_FS],thing:[THING_VS,THING_FS()],db:[DB_VS,D_FS],dt:[DT_VS,D_FS],floor:[FLOOR_VS,FLOOR_FS]}),Q={};
+  *build(data){const gl=this.gl,L=Object.entries({body:[BODY_VS,BODY_FS],hair:[HAIR_VS,HAIR_FS],thing:[THING_VS,THING_FS()],db:[DB_VS,D_FS],dt:[DT_VS,D_FS],floor:[FLOOR_VS,FLOOR_FS],grain:[GRAIN_VS,GRAIN_FS],snow:[SNOW_VS,SNOW_FS]}),Q={};
     for(const[k,[v,f]]of L){Q[k]=this.ask(v,f);yield}const x=gl.getExtension('KHR_parallel_shader_compile');
     for(const[k]of L){yield x&&(()=>gl.getProgramParameter(Q[k].p,x.COMPLETION_STATUS_KHR));this.P[k]=this.done(Q[k])}
     yield;this.shadowMap();yield;for(const _ of this.body(data))yield;const f=[];const F=[[-1,-1],[1,-1],[1,1],[-1,-1],[1,1],[-1,1]];F.forEach(q=>f.push(...q));this.fl=this.vao([[0,new Float32Array(f),2]]);
@@ -590,7 +616,7 @@ class Stage{
   // attributes: [place, data, size, type?, normalised?, whole numbers?]
   vao(L,ix){const gl=this.gl,v=gl.createVertexArray(),bufs=[];gl.bindVertexArray(v);for(const[l,d,s,n,int]of L){const b=gl.createBuffer();bufs.push(b);gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,d,gl.STATIC_DRAW);gl.enableVertexAttribArray(l);const t=d instanceof Float32Array?gl.FLOAT:d instanceof Uint8Array?gl.UNSIGNED_BYTE:d instanceof Int8Array?gl.BYTE:d instanceof Uint16Array?gl.UNSIGNED_SHORT:gl.SHORT;
       if(int)gl.vertexAttribIPointer(l,s,t,0,0);else gl.vertexAttribPointer(l,s,t,!!n,0,0)}
-    let c=L[0][1].length/L[0][2],it=0;if(ix){const b=gl.createBuffer();bufs.push(b);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,b);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,ix,gl.STATIC_DRAW);c=ix.length;it=ix instanceof Uint16Array?gl.UNSIGNED_SHORT:gl.UNSIGNED_INT}gl.bindVertexArray(null);return{v,c,it,bufs}}
+    const nv=L[0][1].length/L[0][2];let c=nv,it=0;if(ix){const b=gl.createBuffer();bufs.push(b);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,b);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,ix,gl.STATIC_DRAW);c=ix.length;it=ix instanceof Uint16Array?gl.UNSIGNED_SHORT:gl.UNSIGNED_INT}gl.bindVertexArray(null);return{v,c,it,bufs,nv}}
   tex(px,w,h,o={}){const gl=this.gl;if(px&&px.width){w=px.width;h=px.height}const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);gl.pixelStorei(gl.UNPACK_ALIGNMENT,1);const f=o.one?[gl.R8,gl.RED]:[gl.RGBA8,gl.RGBA];
     if(px&&px.length!==undefined)gl.texImage2D(gl.TEXTURE_2D,0,f[0],w,h,0,f[1],gl.UNSIGNED_BYTE,px);else gl.texImage2D(gl.TEXTURE_2D,0,f[0],f[1],gl.UNSIGNED_BYTE,px);
     const mip=!o.near&&w>4;if(mip)gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,o.near?gl.NEAREST:mip?gl.LINEAR_MIPMAP_LINEAR:gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,o.near?gl.NEAREST:gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
@@ -612,15 +638,13 @@ class Stage{
     on(this.b.v,o&&o.keys.body);['shorts','shoeL','shoeR'].forEach((s,i)=>this.worn[i]&&on(this.worn[i].v,o&&o.keys[s]));gl.bindVertexArray(null)}
   thing(g){return this.vao([[0,g.p,3],[1,g.n,3],[2,g.m,1],[3,g.ax,2]],g.ix)}
   keys(u,on,far){const gl=this.gl;if(!on)for(const l of[6,7,8])gl.vertexAttrib4f(l,0,0,0,1);if(u.kw)gl.uniform4fv(u.kw,this.kw||[1,0,0,0]);if(u.dsc)gl.uniform1f(u.dsc,on?(far?.12:.03):0)}
-  setup(P,X){const gl=this.gl,u=P.u;gl.useProgram(P.p);gl.uniformMatrix4fv(u.VP,false,X.VP);if(u.SV)gl.uniformMatrix4fv(u.SV,false,X.SV);if(u.eye)gl.uniform3fv(u.eye,X.eye);if(u.Lk)gl.uniform3fv(u.Lk,X.Lk);if(u.side)gl.uniform3fv(u.side,X.side);if(u.day)gl.uniform1f(u.day,X.day);if(u.fade)gl.uniform1f(u.fade,this.fade);if(u.sm)gl.uniform1i(u.sm,0);if(u.sd)gl.uniform1i(u.sd,7);if(u.B&&X.M)gl.uniform4fv(u.B,X.M);return u}
+  setup(P,X){const gl=this.gl,u=P.u;gl.useProgram(P.p);gl.uniformMatrix4fv(u.VP,false,X.VP);if(u.SV)gl.uniformMatrix4fv(u.SV,false,X.SV);if(u.eye)gl.uniform3fv(u.eye,X.eye);if(u.Lk)gl.uniform3fv(u.Lk,X.Lk);if(u.side)gl.uniform3fv(u.side,X.side);if(u.day)gl.uniform1f(u.day,X.day);if(u.fade)gl.uniform1f(u.fade,this.fade);if(u.form)gl.uniform1f(u.form,this.form);if(u.sm)gl.uniform1i(u.sm,0);if(u.sd)gl.uniform1i(u.sd,7);if(u.B&&X.M)gl.uniform4fv(u.B,X.M);return u}
   tx(i,t){const gl=this.gl;gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,t)}
   /* s: {M bones, cam:[yaw,pitch,x,y,z,r,fov], things:[{g:vao, M:mat4, ghost}], pulse} */
-  draw(s){const gl=this.gl,W=gl.drawingBufferWidth,H=gl.drawingBufferHeight,c=s.cam,fr=this.frame||[0,0,1,1],fw=Math.max(.02,fr[2]),fh=Math.max(.02,fr[3]),asp=W*fw/(H*fh),yaw=(c[0]+this.yaw)*RAD,pit=clamp(c[1]+this.pit,-80,80)*RAD,day=this.day!=null?this.day:this.theme==='light'?1:0;
-    const ctr=[c[2],c[3],c[4]],fov=c[6]*RAD,hf=Math.min(fov,2*Math.atan(Math.tan(fov/2)*asp)),dist=c[5]*this.zoom/Math.sin(hf/2),eye=add(ctr,mul([Math.sin(yaw)*Math.cos(pit),Math.sin(pit),Math.cos(yaw)*Math.cos(pit)],dist));
-    const Pm=persp(fov,asp,.1,40),ox=fr[0]*2+fw-1,oy=1-fr[1]*2-fh;for(let i=0;i<4;i++){Pm[i*4]=Pm[i*4]*fw+Pm[i*4+3]*ox;Pm[i*4+1]=Pm[i*4+1]*fh+Pm[i*4+3]*oy}
+  draw(s){const gl=this.gl,W=gl.drawingBufferWidth,H=gl.drawingBufferHeight,c=s.cam,fr=this.frame||[0,0,1,1],day=this.day!=null?this.day:this.theme==='light'?1:0,{VP:VP_,eye,ctr,fov,yaw,fh}=lens(c,fr,this.yaw,this.pit,this.zoom,W/H);
     const ly=yaw+.80,Lk=nrm([Math.sin(ly)*.82,.92,Math.cos(ly)*.82]),side=nrm([Math.cos(yaw),0,-Math.sin(yaw)]),lc=[ctr[0],Math.max(.75,ctr[1]*.9),ctr[2]];
-    const X={VP:m4m(Pm,look(eye,ctr,[0,1,0])),SV:m4m(ortho(1.75,.5,8),look(add(lc,mul(Lk,4)),lc,[0,1,0.001])),eye,Lk,side,day,M:s.M};
-    const things=s.things||[];
+    const X={VP:VP_,SV:m4m(ortho(1.75,.5,8),look(add(lc,mul(Lk,4)),lc,[0,1,0.001])),eye,Lk,side,day,M:s.M};
+    const things=s.things||[];this.VP=X.VP;this.eye=eye;
     // shadow
     gl.bindSampler(7,null);this.tx(7,null);this.tx(0,null);
     gl.bindFramebuffer(gl.FRAMEBUFFER,this.sm.f);gl.viewport(0,0,KS,KS);gl.disable(gl.BLEND);gl.enable(gl.DEPTH_TEST);gl.depthMask(true);gl.clear(gl.DEPTH_BUFFER_BIT);gl.enable(gl.POLYGON_OFFSET_FILL);gl.polygonOffset(1.5,2);gl.disable(gl.CULL_FACE);
@@ -628,18 +652,23 @@ class Stage{
     u=this.setup(this.P.dt,{VP:X.SV});for(const t of things){if((t.ghost??1)<.6)continue;gl.uniformMatrix4fv(u.Mo,false,t.M);gl.bindVertexArray(t.g.v);gl.drawElements(gl.TRIANGLES,t.g.c,t.g.it,t.g.off||0)}gl.disable(gl.POLYGON_OFFSET_FILL);
     // picture
     gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,W,H);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);if(this.fade<=.002)return;this.tx(0,this.sm.t);this.tx(7,this.sm.t);gl.bindSampler(7,this.sm.p);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);
-    const floor=()=>{if(this.nofloor)return;gl.enable(gl.BLEND);gl.depthMask(false);u=this.setup(this.P.floor,X);gl.uniform3fv(u.ctr,[ctr[0],0,ctr[2]]);gl.uniform1f(u.rad,2.3);gl.uniform4fv(u.kw,s.floor?this.kw:[1,0,0,0]);gl.uniform3fv(u.shc,day?[.13,.105,.085]:[0,0,0]);this.tx(1,s.floor||this.white);gl.uniform1i(u.fs,1);gl.uniform4fv(u.fr,s.floorAt||[0,0,4,4]);gl.bindVertexArray(this.fl.v);gl.drawArrays(gl.TRIANGLES,0,6);gl.depthMask(true);gl.disable(gl.BLEND)};
+    const floor=()=>{if(this.nofloor)return;gl.enable(gl.BLEND);gl.depthMask(false);u=this.setup(this.P.floor,X);if(this.form<1)gl.uniform1f(u.fade,this.fade*Math.max(0,Math.min(1,(this.form-.12)/.6)));gl.uniform3fv(u.ctr,[ctr[0],0,ctr[2]]);gl.uniform1f(u.rad,2.3);gl.uniform4fv(u.kw,s.floor?this.kw:[1,0,0,0]);gl.uniform3fv(u.shc,day?[.13,.105,.085]:[0,0,0]);this.tx(1,s.floor||this.white);gl.uniform1i(u.fs,1);gl.uniform4fv(u.fr,s.floorAt||[0,0,4,4]);gl.bindVertexArray(this.fl.v);gl.drawArrays(gl.TRIANGLES,0,6);gl.depthMask(true);gl.disable(gl.BLEND)};
     const pal=PAL[this.theme];
     u=this.setup(this.P.body,X);const T=this.T;[T.n,T.c,T.m,T.i].forEach((t,i)=>this.tx(1+i,t));gl.uniform1i(u.tn,1);gl.uniform1i(u.tc,2);gl.uniform1i(u.tm,3);gl.uniform1i(u.ti,4);gl.uniform1fv(u.act,this.act);gl.uniform3fv(u.glow,pal.glow);gl.uniform3fv(u.tint,pal.tint);gl.uniform1f(u.pulse,s.pulse??.5);gl.uniform1f(u.nk,1);gl.bindVertexArray(this.b.v);this.keys(u,this.cur);gl.drawElements(gl.TRIANGLES,this.b.c,this.b.it,0);
     u=this.setup(this.P.thing,X);gl.uniform4fv(u.mc,MCOL);gl.uniform4fv(u.mp,MPAR);gl.uniform1fv(u.act,this.act);gl.uniform3fv(u.glow,pal.glow);gl.uniform1f(u.pulse,s.pulse??.5);gl.uniform1f(u.rs,1);gl.uniform1f(u.worn,1);gl.uniform1f(u.ghost,1);this.worn.forEach((w,i)=>{gl.bindVertexArray(w.v);this.keys(u,this.cur&&i<3,!i);gl.drawElements(gl.TRIANGLES,w.c,w.it,0)});
-    const pieces=soft=>{u=this.setup(this.P.thing,X);gl.uniform1f(u.worn,0);gl.vertexAttribI4ui(4,0,0,0,0);gl.vertexAttrib4f(5,1,0,0,0);for(const t of things){const g=t.ghost??1;if(g<.01||(g<1)!==soft)continue;if(g<1)gl.enable(gl.BLEND);gl.uniform1f(u.ghost,g);gl.uniform1f(u.rs,t.baked?3:1);gl.uniformMatrix4fv(u.Mo,false,t.M);gl.bindVertexArray(t.g.v);this.keys(u,t.baked);gl.drawElements(gl.TRIANGLES,t.g.c,t.g.it,t.g.off||0);if(g<1)gl.disable(gl.BLEND)}};pieces(false);
-    if(this.h){u=this.setup(this.P.hair,X);gl.uniform4fv(u.Hb,s.M.subarray(HB,HB+12));gl.uniform3fv(u.hairc,pal.hair);gl.bindVertexArray(this.h.v);gl.drawElements(gl.TRIANGLES,this.h.c,this.h.it,0)}
+    const pieces=soft=>{u=this.setup(this.P.thing,X);if(u.form)gl.uniform1f(u.form,1);gl.uniform1f(u.worn,0);gl.vertexAttribI4ui(4,0,0,0,0);gl.vertexAttrib4f(5,1,0,0,0);for(const t of things){const g=t.ghost??1;if(g<.01||(g<1)!==soft)continue;if(g<1)gl.enable(gl.BLEND);gl.uniform1f(u.ghost,g);gl.uniform1f(u.rs,t.baked?3:1);gl.uniformMatrix4fv(u.Mo,false,t.M);gl.bindVertexArray(t.g.v);this.keys(u,t.baked);gl.drawElements(gl.TRIANGLES,t.g.c,t.g.it,t.g.off||0);if(g<1)gl.disable(gl.BLEND)}};pieces(false);
+    if(this.h&&this.form>.3){u=this.setup(this.P.hair,X);gl.uniform4fv(u.Hb,s.M.subarray(HB,HB+12));gl.uniform3fv(u.hairc,pal.hair);gl.bindVertexArray(this.h.v);gl.drawElements(gl.TRIANGLES,this.h.c,this.h.it,0)}
     floor();if(things.some(t=>(t.ghost??1)<1))pieces(true);
+    const pt=H*fh/(2*Math.tan(fov/2))*2;
+    if(this.form<1||this.sets&&this.sets.length){gl.enable(gl.BLEND);gl.depthMask(false);u=this.setup(this.P.grain,X);gl.uniform1f(u.pt,pt);gl.uniform1i(u.tm,3);gl.uniform1i(u.ti,4);this.tx(3,T.m);this.tx(4,T.i);
+      const run=(who,go,src,L)=>{gl.uniform1f(u.who,who);gl.uniform1f(u.go,go);gl.uniform3fv(u.src,src);L.forEach((b,i)=>{gl.bindVertexArray(b.v);this.keys(u,this.cur&&i<4,i===1);gl.drawArrays(gl.POINTS,0,b.nv)})};
+      if(this.form<1)run(-1,0,[0,0,0],[this.b,...this.worn.slice(0,3)]);if(this.sets)for(const q of this.sets)run(q.m,q.t,q.from||[0,-.2,1.2],[this.b]);gl.depthMask(true);gl.disable(gl.BLEND)}
+    if(this.snow>.003){gl.enable(gl.BLEND);gl.depthMask(false);u=this.setup(this.P.snow,X);gl.uniform1f(u.snow,this.snow);gl.uniform1f(u.pt,pt);gl.uniform1f(u.clock,this.clock);gl.uniform3fv(u.ctr,[ctr[0],0,ctr[2]]);gl.bindVertexArray(null);gl.disableVertexAttribArray(0);gl.drawArrays(gl.POINTS,0,340);gl.depthMask(true);gl.disable(gl.BLEND)}
     gl.bindVertexArray(null)}
 }
 const PAL={light:{glow:hex('#CB3A20'),tint:[.92,.89,.88],hair:hex('#3B2A20')},dark:{glow:hex('#D9411F'),tint:[.94,.91,.90],hair:hex('#38281F')}};
 const MCOL=new Float32Array(112),MPAR=new Float32Array(112);MK.forEach((k,i)=>{const[c,r,m,s,w]=MAT[k];MCOL.set([...hex(c),1],i*4);MPAR.set([r,m,s,w],i*4)});
-root.Studio={Stage,MAT,MI,MK,m4m,hex,PAL,MCOL,MPAR};
+root.Studio={Stage,lens,MAT,MI,MK,m4m,hex,PAL,MCOL,MPAR};
 })(typeof window!=='undefined'?window:globalThis);
 
 ;/* The figure on the page: fetches its files, plays an exercise, glides from one to the next. Needs rig.js, pose.js, scene.js and stage.js. */
@@ -670,7 +699,7 @@ let base=null;const load=()=>base||(base=(async()=>{const[f,...t]=await Promise.
 const files=new Map();function scene(id){if(!files.has(id)){const p=get('fig/ex/'+id+'.bin').then(Sc.inflate).then(Sc.parse);p.catch(()=>files.delete(id));files.set(id,p)}return files.get(id)}
 // ---------- one picture ----------
 class Stage{
-  constructor(cv,o={}){this.cv=cv;this.o=o;this.theme='light';this.yaw=0;this.pit=0;this.zoom=1;this.fade=1;this.frame=null;this.speed=1;this.t=0;this.loops=0;this.mv=0;this.act=new Float32Array(16);this.actT=new Float32Array(16);this.id=null;this.up=new Map();this.ready=false;this.play=null;this.past=[];this.skin=null;this.loose=0;
+  constructor(cv,o={}){this.cv=cv;this.o=o;this.theme='light';this.yaw=0;this.pit=0;this.zoom=1;this.fade=1;this.frame=null;this.speed=1;this.t=0;this.loops=0;this.mv=0;this.act=new Float32Array(16);this.actT=new Float32Array(16);this.form=1;this.snow=0;this.tall=this.broad=1;this.sets=null;this.id=null;this.up=new Map();this.ready=false;this.play=null;this.past=[];this.skin=null;this.loose=0;
     if(!cv.getContext('webgl2',{alpha:true,antialias:true,premultipliedAlpha:true,powerPreference:'high-performance'}))throw new Error('no WebGL 2');
     load().then(async d=>{if(this.dead)return;const g=o.soft?await root.Studio.Stage.soft(cv,d,()=>this.dead):new root.Studio.Stage(cv,d);if(!g||this.dead)return;this.g=g;this.warm()}).catch(e=>{this.error=e})}
   async warm(){this.based=true;if(this.next)this.take(this.next)}
@@ -699,17 +728,25 @@ class Stage{
     // cloth and skin: loosen from the old pose, then settle into the new one
     if(this.skin!==q){this.loose=Math.min(1,this.loose+dt/(q.dur*.4));if(this.loose>=1)this.skin=q}else if(this.loose>0&&q.mv<=.4)this.loose=Math.max(0,this.loose-dt/(q.dur*.4));
     const s=this.skin,sk=s===q?q.k:this.phase(s.t,s.u.S.tempo).k;this.phase(q.t);
-    this.M=q.at;this.k=q.k;this.cam=q.cam;this.mv=q.mv;this.t=q.t;const cam=q.cam;
+    this.M=suit(q.at,this.tall,this.broad);g.form=this.form;g.snow=this.snow;g.clock+=dt;g.sets=this.sets;this.k=q.k;this.cam=q.cam;this.mv=q.mv;this.t=q.t;const cam=q.cam;
     g.theme=this.theme;g.day=this.day;g.yaw=this.yaw;g.pit=Math.max(-cam[1]-4,Math.min(62-cam[1],this.pit));g.zoom=this.zoom;g.fade=this.fade*ease((performance.now()-this.born)/420);g.frame=this.frame;g.act.set(this.act);g.kw=Sc.weights(sk,ease(this.loose));g.use(s.u);
-    g.draw({M:q.at,cam,things:list,pulse:.35+.65*q.con,floor:s.u.floor,floorAt:s.u.S.floorAt})}
+    g.draw({M:this.M,cam,things:list,pulse:.35+.65*q.con,floor:s.u.floor,floorAt:s.u.S.floorAt})}
+  // where a spot on the body is in the picture: [0..1 across, 0..1 down, how much it faces the eye]
+  spot(bone,at,face){const g=this.g,M=this.M;if(!g||!g.VP||!M)return null;const m=P.BI[bone]*12,X=[0,1,2].map(r=>M[m+r*4]*at[0]+M[m+r*4+1]*at[1]+M[m+r*4+2]*at[2]+M[m+r*4+3]),V4=g.VP,c=j=>V4[j]*X[0]+V4[j+4]*X[1]+V4[j+8]*X[2]+V4[j+12],w=c(3);let f=1;if(face){const n=V.nrm([0,1,2].map(r=>M[m+r*4]*face[0]+M[m+r*4+1]*face[1]+M[m+r*4+2]*face[2])),e=V.nrm(V.sub(g.eye,X));f=n[0]*e[0]+n[1]*e[1]+n[2]*e[2]}return[c(0)/w*.5+.5,.5-c(1)/w*.5,f,X]}
+  world(X){const V4=this.g&&this.g.VP;if(!V4)return null;const c=j=>V4[j]*X[0]+V4[j+4]*X[1]+V4[j+8]*X[2]+V4[j+12],w=c(3);return[c(0)/w*.5+.5,.5-c(1)/w*.5]}
   linked(o){for(let q=this.play;q;q=q.from)if(q===o)return true;return false}
   dispose(){this.dead=true;const e=this.g&&this.g.gl.getExtension('WEBGL_lose_context');if(e)e.loseContext()}
 }
+// as tall and as broad as you: every bone keeps its joint, what hangs on it gets a little wider across it
+const BROAD={root:1,spine05:1,spine04:1,spine03:1,spine02:.9,spine01:.6,neck01:.5,neck02:.45,head:.1,clavicle:.35,shoulder01:.4,upperarm01:.75,upperarm02:.85,lowerarm01:.7,lowerarm02:.4,wrist:.12,upperleg01:1,upperleg02:1,lowerleg01:.8,lowerleg02:.6,foot:.12};
+const AXIS={};BN.forEach(([b,h],i)=>{const s=/\.[LR]$/.test(b)?b.slice(-2):'',k=s?b.slice(0,-2):b,nx={upperarm01:'lowerarm01',upperarm02:'lowerarm01',lowerarm01:'wrist',lowerarm02:'wrist',upperleg01:'lowerleg01',upperleg02:'lowerleg01',lowerleg01:'foot',lowerleg02:'foot',clavicle:'shoulder01',shoulder01:'upperarm01'}[k],t=nx&&BN.find(x=>x[0]===nx+s),d=t?V.nrm(V.sub(t[1],h)):[0,1,0];AXIS[i]={w:BROAD[k]||0,d,h}});
+function suit(M,tall,broad){if(tall===1&&broad===1)return M;const o=new Float32Array(M);for(let i=0;i<NB;i++){const x=AXIS[i],g=1+(broad-1)*x.w,d=x.d,h=x.h,m=i*12;if(g!==1){const dh=d[0]*h[0]+d[1]*h[1]+d[2]*h[2],mv=h.map((v,j)=>v-(g*v+(1-g)*d[j]*dh));for(let r=0;r<3;r++){const a=m+r*4,A=[M[a],M[a+1],M[a+2]],ad=A[0]*d[0]+A[1]*d[1]+A[2]*d[2];for(let j=0;j<3;j++)o[a+j]=g*A[j]+(1-g)*ad*d[j];o[a+3]=M[a+3]+A[0]*mv[0]+A[1]*mv[1]+A[2]*mv[2]}}
+    if(tall!==1)for(let j=0;j<12;j++)o[m+j]*=tall}return o}
 // a place on the way, held
 const still=q=>q.M?q:{M:1,at:q.at,cam:q.cam,go:0,t:q.t,u:q.u,gear:q.gear};
 // matrices back to turns and places, so two poses can be mixed joint by joint
 function open(M){const T={},R={};BN.forEach(([b,h],i)=>{const m=i*12,r=[M[m],M[m+4],M[m+8],M[m+1],M[m+5],M[m+9],M[m+2],M[m+6],M[m+10]];R[b]=r;const p=V.mv(r,h);T[b]=[p[0]+M[m+3],p[1]+M[m+7],p[2]+M[m+11]]});return{T,R,M,grip:{},th:{}}}
-root.Fig={Stage,load,scene,ahead(ids){ids.slice(0,6).forEach(i=>scene(i).catch(()=>{}))},progress(f){listen.add(f);return()=>listen.delete(f)},yaw:id=>(CAMS[id]||CAMS.rest).cam[0],muscles:MUS,PAL:root.Studio.PAL};
+root.Fig={Stage,suit,load,scene,ahead(ids){ids.slice(0,6).forEach(i=>scene(i).catch(()=>{}))},progress(f){listen.add(f);return()=>listen.delete(f)},yaw:id=>(CAMS[id]||CAMS.rest).cam[0],muscles:MUS,PAL:root.Studio.PAL};
 })(window);
 
 ;/* Everything the app remembers and works out, without any screen code.
@@ -1097,6 +1134,7 @@ const figId=e=>known(e)?e.id:e.fig||(e.still?'rest':(like(e)||{id:'rest'}).id);
 function Viewer(own){this.own=own;this.st=null;this.cv=null;this.slot=null;this.o=null;this.run=false;this.last=0;this.vy=0;this.vis=0;this.d=[0,0,0,0,0];this.dv=[0,0,0,0,0];this.dts=[];this.lv=0;this.busy=-1e9;this.hold=0;this.odd=0}
 // what a phone has to draw: sharpness, and every picture or every second one. It starts at the first and steps down only if the phone falls behind.
 const LEVELS=[[2,1],[1.6,1],[1.3,1],[1.3,2]],TALL=.74;
+const ONE=[1,1];
 Viewer.prototype={
  start(){if(this.st||this.fail)return!!this.st;try{this.cv=this.own?document.createElement('canvas'):$('#gl');this.st=new Fig.Stage(this.cv,{soft:this.own});light(this.st);
     this.cv.addEventListener('webglcontextlost',e=>{e.preventDefault();this.st=null;if(!this.own){const c=this.cv.cloneNode();this.cv.replaceWith(c)}this.slot=null;setTimeout(restage,300)});return true}catch(e){this.fail=true;return false}},
@@ -1119,7 +1157,7 @@ Viewer.prototype={
    if(st.error){if(!w.dataset.bad){w.dataset.bad=1;w.innerHTML='<button class="t">The 3D figure did not load. Try again</button>';w.firstChild.onclick=()=>{w.replaceWith();this.again()}}}
    else w.firstChild.style.transform=`scaleX(${got.toFixed(3)})`},
  again(){this.run=false;if(this.st&&!this.st.g){this.st=null;if(!this.own){const c=this.cv.cloneNode();this.cv.replaceWith(c)}}this.slot=null;this.o=null;restage()},
- turn(to){const st=this.st;const d=((to-st.yaw)%360+540)%360-180;this.tw={a:st.yaw,d,t:0}},
+ turn(to){const st=this.st;if(!st)return;const d=((to-st.yaw)%360+540)%360-180;this.tw={a:st.yaw,d,t:0}},
  size(){const c=this.cv,b=this.own?this.slot:c,d=Math.min(LEVELS[this.lv][0],root.devicePixelRatio||1),w=Math.max(2,Math.round(b.clientWidth*d)),h=Math.max(2,Math.round(b.clientHeight*d));if(c.width!==w||c.height!==h){c.width=w;c.height=h}},
  tick(t){if(!this.st){this.run=false;return}
    // a sheet that comes in, a chat that scrolls or a figure out of sight: he waits, the finger comes first
@@ -1138,7 +1176,7 @@ Viewer.prototype={
    if(this.tw&&!this.drag){this.tw.t=Math.min(1,this.tw.t+dt/.75);const x=this.tw.t,e=x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;st.yaw=this.tw.a+this.tw.d*e;if(x>=1)this.tw=null}
    else if(!this.drag){st.yaw+=this.vy*dt;this.vy*=Math.pow(.05,dt);if(o.spin&&!this.free&&!still())st.yaw+=o.spin*dt;if(o.home&&this.free&&Math.abs(this.vy)<6&&t-this.up>1400){this.free=false;this.turn(this.home(o))}}
    if(o.cycle&&o.cycle.length>1&&!o.stay&&!sw&&!still()&&!this.drag&&st.mv<=0&&!st.next&&(st.loops||0)>=2){this.ci=o.ci=(this.ci+1)%o.cycle.length;this.put(o.cycle[this.ci],o);st.loops=0;if(o.on)o.on(o.cycle[this.ci],this.ci)}
-   st.fixed=still()?.5:undefined;this.size();if(!st.ready||this.waits)this.wait();const ty=sw?sw.yaw:0;st.yaw+=ty;try{st.render(dt)}catch(e){this.run=false;return}st.yaw-=ty;
+   st.fixed=still()?.5:undefined;this.size();if(this.fx)this.fx(dt,st);{const b=this.suit||ONE,k=Math.min(1,dt*7);st.tall=Math.abs(b[0]-st.tall)<.0004?b[0]:st.tall+(b[0]-st.tall)*k;st.broad=Math.abs(b[1]-st.broad)<.0004?b[1]:st.broad+(b[1]-st.broad)*k}if(!st.ready||this.waits)this.wait();const ty=sw?sw.yaw:0;st.yaw+=ty;try{st.render(dt)}catch(e){this.run=false;return}st.yaw-=ty;if(this.after)this.after(st);
    if(raw<120)this.ms=(this.ms||raw)*.96+raw*.04;if(st.ready&&t-this.busy>400)this.watch(raw);go()},
  // looks at 24 pictures at a time: too slow means one step lighter. If lighter does not help, the phone itself holds back (low power), and the sharp picture returns.
  watch(ms){if(this.capped||ms>120)return;const L=this.dts;L.push(ms);if(L.length<24)return;const m=[...L].sort((a,b)=>a-b)[14];L.length=0;const two=LEVELS[this.lv][1];if(m<20.5*two){this.was=0;return}
@@ -1160,6 +1198,9 @@ const Main=new Viewer(false),Pop=new Viewer(true);
 const viewer=slot=>slot&&slot.closest('#sheets')?Pop:Main;
 function setStage(slot,o){if(!slot)return;slot._s=o;slot._k=0;if(!slot._wired){slot._wired=1;viewer(slot).wire(slot)}restage()}
 // the same figure takes another place on the page: he glides there
+function move(slot,o){const V=viewer(slot),was=V.cur,on=V.slot===slot&&was&&V.vis>.1&&!still(),d=on?V.d.slice():null;setStage(slot,o);if(on){const r=V.rect();V.d=r.map((v,i)=>was[i]-v).concat(was[4]-(o.zoom||1));V.dv.fill(0)}}
+// the word in the room says something else at once, without coming and going
+function reword(t,like){const w=$('#ground .word:not(.old)');if(!w)return;const f=fit(like||t,150);w._t=t;w.innerHTML=`<span style="font-size:${f.z}px;font-stretch:${f.w}%">${esc(t)}</span>`}
 function shift(slot,at,zoom){const V=viewer(slot),o=slot._s,was=V.cur;if(!o)return;o.at=at;o.zoom=zoom;if(V.slot===slot&&was&&V.vis>.1&&!still()){V.d=V.rect().map((v,i)=>was[i]-v).concat(was[4]-zoom);V.dv.fill(0)}}
 // ---------- the room behind it: soft light and one big word ----------
 const ADV={"c":"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789 &-'.","a":[416,413,393,413,406,250,388,408,203,202,408,202,615,408,410,413,413,262,363,248,408,362,568,396,359,359,483,474,500,500,447,391,526,499,232,411,496,400,661,503,537,465,537,491,445,448,491,463,688,479,479,456,417,356,412,416,403,421,416,370,405,416,121,516,240,191,206],"b":[587,613,581,613,591,330,612,607,271,269,578,271,900,607,618,613,613,385,561,351,607,552,811,580,552,522,729,726,737,742,686,625,805,761,307,608,734,597,880,761,796,685,796,734,683,648,755,701,967,712,706,659,601,602,602,602,602,601,602,602,602,601,194,774,333,255,309],"d":[759,748,749,748,763,456,749,736,298,296,711,298,1146,736,764,748,748,460,689,476,736,680,1027,726,680,646,921,905,944,934,864,794,1013,977,360,717,930,735,1131,977,1015,859,1015,927,859,832,957,885,1203,927,891,846,772,687,769,776,759,775,778,709,789,778,312,965,416,252,332]};
@@ -1180,7 +1221,8 @@ function pose(v){const y=Math.max(0,v.scrollTop),c=v._g||(v._g={s:$('.slab',v),t
 function wear(q){const g=$('#gl'),w=$('.word:not(.old):not(.nx)');Main.hid=q.hid;if(g){g.style.transform=q.gy?`translate3d(0,${q.gy.toFixed(1)}px,0)`:'';g.style.opacity=q.go<1?q.go.toFixed(3):''}if(w)w.style.transform=q.wx||q.wy?`translate3d(${(q.wx||0).toFixed(1)}px,${q.wy.toFixed(1)}px,0)`:'';const e=$('#et');if(e)e.classList.toggle('on',!!q.edge)}
 function glide(v){wear(layer()===v?pose(v):{hid:false,gy:0,go:1,wy:0,edge:false});const f=root.Workout&&root.Workout.float;if(f)f(layer()===v&&pose(v).hid)}
 const layer=()=>['#onb','#wo','#view'].map(s=>$(s)).find(x=>!x.hidden&&!x.classList.contains('off'));
-function restage(closing){const S=$$('#sheets>.sheet:not(.out)'),full=S.some(s=>s.classList.contains('full'));let p=null;for(let i=S.length-1;i>=0;i--){p=$$('[data-stage]',S[i]).find(x=>x._s);if(p||S[i].classList.contains('full'))break}
+let held=null;const hold_=s=>{held=s;if(s)restage()};
+function restage(closing){if(held){if(closing!==true){Main.paused=0;Main.show(held)}return}const S=$$('#sheets>.sheet:not(.out)'),full=S.some(s=>s.classList.contains('full'));let p=null;for(let i=S.length-1;i>=0;i--){p=$$('[data-stage]',S[i]).find(x=>x._s);if(p||S[i].classList.contains('full'))break}
   // a sheet comes in alone: the figure behind it stops at once, the one in it starts when the sheet is there
   clearTimeout(restage.p);const now=performance.now(),in_=opened+520-now;if(p&&closing!==true){if(!Pop.st&&in_>0)restage.p=setTimeout(restage,in_);else Pop.show(p)}
   const l=layer(),m=l&&$$('[data-stage]',l).find(x=>x._s);if(l&&l._room)room(...l._room);clearTimeout(restage.t);cover(full);const rest=()=>{Main.run=false;Main.paused=1};if(S.length){if(Main.vis>=1)rest();else restage.t=setTimeout(rest,380)}else if(closing===true){}else{if(Main.paused){Main.paused=0;if(!Main.run&&Main.slot)Main.loop()}Main.show(m||null);const v=$('#view');if(v)glide(v)}}
@@ -1328,7 +1370,7 @@ const slosh=v=>{if(vsl&&vsl.el.isConnected)vsl.push(v)};
 const thread=(L,cl='')=>`<div class="tk ${cl}">${L.map(x=>`<u class="${x.c||''}" style="flex-grow:${x.n}">${Array.from({length:x.n},(_,i)=>`<i class="${i<(x.d||0)?'d':''}"></i>`).join('')}</u>`).join('')}</div>`;
 // words that make room for the next ones in the direction the finger moves
 function slip(el,t,d=1){if(!el||el._s===t)return;el._s=t;if(still()||!el.animate){el.textContent=t;return}el.textContent=t;el.animate([{transform:`translate3d(${d*16}px,0,0)`,opacity:0},{transform:'none',opacity:1}],{duration:260,easing:'cubic-bezier(.22,.8,.2,1)'})}
-root.UI={shift,vessel,slosh,thread,slip,pose,wear,mkword,layer,fit,head,room,glide,mi,ring,$,$$,esc,ic,mark,theme,paint,Main,Pop,setStage,restage,setActs,mus,figId,th,thumbs,sheet,closeSheet,done,closeAll,sheets,swipe,pull,menu,toast,ruler,wireRulers,wake,beep,num,line,spark,half,mbar,tabs,segs,count,evidence,nice,day,still};
+root.UI={shift,move,reword,hold:hold_,vessel,slosh,thread,slip,pose,wear,mkword,layer,fit,head,room,glide,mi,ring,$,$$,esc,ic,mark,theme,paint,Main,Pop,setStage,restage,setActs,mus,figId,th,thumbs,sheet,closeSheet,done,closeAll,sheets,swipe,pull,menu,toast,ruler,wireRulers,wake,beep,num,line,spark,half,mbar,tabs,segs,count,evidence,nice,day,still};
 })(window);
 
 ;/* The liquid drop. Press a bar or a row of choices: the chosen plate lifts off as a clear drop of glass, follows the finger, enlarges what lies under it,
@@ -1377,6 +1419,37 @@ function lane(at,up){const row=$('#tabs .bar');if(!row)return;if(at===null){if(!
   if(!ln||g!==ln){end();ln=g=make(row,$$(':scope>button',row));ln.led=true}const q=ln,i=clamp(Math.floor(at),0,q.R.length-2),f=clamp(at-i,-.2,1.2);q.tx=q.x=mix(q.R[i].c,q.R[i+1].c,f);q.v=0;q.L+=(clamp(up,0,1)-q.L)*.22;q.Lv=0;q.S=0;place(q)}
 function init(){const a=$('#app');a.addEventListener('pointerdown',down);a.addEventListener('pointermove',move,{passive:true});a.addEventListener('pointerup',up);a.addEventListener('pointercancel',up);a.addEventListener('click',click,true)}
 root.Liquid={init,end,lane,busy:()=>!!g,make,place,step};
+})(window);
+
+;/* The opening: snow in the dark comes together to the man, the day breaks, and the app is there. Firn is old snow that has become firm. */
+(function(root){
+const d=document,H=d.documentElement,UI=root.UI,A=root.App,{$}=UI,V=UI.Main;
+const app=()=>$('#app'),still=()=>UI.still(),ease=x=>{x=Math.max(0,Math.min(1,x));return x*x*x*(x*(x*6-15)+10)},out=x=>1-Math.pow(1-Math.max(0,Math.min(1,x)),3),mix=(a,b,t)=>a+(b-a)*t;
+const DAY=()=>UI.theme()==='dark'?.24:1,NIGHT=.09;let T=0,rate=1,phase='',goal=null,snow=0,fast=null;
+const tint=()=>{if(root.Site)root.Site.tint()};
+// night: the dark room with the word in it. It is there with the first picture of the page, before anything else has loaded.
+function night(on){H.classList.toggle('dk',on);tint()}
+const isNight=()=>H.classList.contains('dk');
+function stop(){V.fx=null;const s=V.st;if(s){s.form=1;s.snow=0;s.day=DAY()}phase='';if(fast){d.removeEventListener('pointerdown',fast,true);fast=null}}
+// the page comes in from its edges while the light comes up
+function arrive(){const a=app();a.classList.remove('opening');a.classList.add('arrive');setTimeout(()=>a.classList.remove('arrive'),1500)}
+
+// ---------- every start of the app ----------
+function day(){if(!isNight())return;const a=app();if(still()||A.S.active||d.hidden){night(false);return}
+  a.classList.add('opening');const el=$('#open [data-stage]');el._s={acts:{},yaw:-24,at:[0,.115,1,.60],zoom:.95};UI.hold(el);T=0;rate=1;phase='wait';const t0=performance.now();
+  fast=()=>{rate=3.2;if(phase==='wait')leave()};d.addEventListener('pointerdown',fast,true);
+  const leave=()=>{if(phase!=='wait')return;phase='late';UI.hold(null);night(false);arrive();stop();UI.restage()};
+  const look=setInterval(()=>{if(phase!=='wait'){clearInterval(look);return}const s=V.st;if(V.fail||performance.now()-t0>2600){clearInterval(look);leave();return}if(!s||!s.ready)return;clearInterval(look);phase='form';s.form=-.34;V.vis=1;s.born=-1e9;V.fx=step},16);
+  setTimeout(()=>{if(phase&&phase!=='late'){UI.hold(null);night(false);a.classList.remove('opening');stop();UI.restage()}},7000)}
+let turned=0;function step(dt,s){T+=dt*rate;const f=T/1.65;s.form=Math.min(1,mix(-.34,1.001,out(f*.9)*.55+ease(f)*.45));snow=T<1.5?out(T/.5)*.9:Math.max(0,.9-(T-1.5)/1.1);s.snow=snow;
+  if(phase==='form'){s.day=NIGHT;V.tw=null;V.vy=0;s.yaw=-24-Fig.yaw('rest')-46*(1-out(T/1.9));if(V.o)V.o.zoom=mix(.74,.95,ease(T/1.7));if(s.form>=1){phase='dawn';turned=T;UI.hold(null);night(false);arrive();UI.restage()}}
+  else{const k=(T-turned)/.95;s.day=mix(NIGHT,DAY(),ease(k));if(k>=1&&snow<=0)stop()}}
+
+// ---------- the very first page: the same, but the night stays until you go on ----------
+function first(){night(true);T=0;phase='first';if(still()){V.fx=(dt,s)=>{s.day=NIGHT;s.snow=0;s.form=1};return}
+  let was=null;V.fx=(dt,s)=>{if(!s.ready){return}if(was!==s){was=s;T=0;s.born=-1e9;V.vis=1}T+=dt;const f=T/2.3;s.form=Math.min(1,mix(-.34,1.001,out(f*.9)*.55+ease(f)*.45));s.day=NIGHT;s.snow=out(T/1.2)*.95}}
+function dawn(){if(!isNight()&&phase!=='first')return;night(false);const from=V.st?V.st.day:NIGHT,sn=V.st?V.st.snow:0;let k=0;phase='dawn';if(still()){stop();return}V.fx=(dt,s)=>{k+=dt/1.1;s.form=Math.min(1,s.form+dt*1.6);s.day=mix(from,DAY(),ease(k));s.snow=Math.max(0,sn*(1-k*.8));if(k>=1.3&&s.form>=1)stop()}}
+root.Opening={day,first,dawn,night,stop,get on(){return!!phase}};
 })(window);
 
 ;/* One way to move along every line. Press: the line itself grows under the finger, nothing lies on top of it. Move: the swell follows, a bead stretches with its speed,
@@ -2115,73 +2188,131 @@ function meal(k,text=''){if(text&&text!==W.t){W.t=text;W.L=null}let ctl=null,bus
 Object.assign(root.Sheets,{away,fuel,review,meal,mealCan:can});
 })(window);
 
-;/* First start: a few pages, the figure answers along, then the real algorithm builds the week. */
+;/* First start: he stands in the snow, then he becomes you. Every answer shows on him at once, and at the end every set lands in the muscle it trains. */
 (function(root){
-const A=root.App,E=root.Engine,G=root.GYM,{$,$$,esc,ic,th,tabs,segs,ruler,wireRulers}=root.UI;
-let p,k=0,again=false,smp=false;
-const ORDER=['hello','goal','you','time','focus','gear','lifts','build','plan'];
-const GOAL={recomp:['Build muscle, get leaner','A small food gap, all the work goes into muscle'],muscle:['Build muscle','A little more food, a little more size'],strength:['Get stronger','Heavier sets, longer rests'],lean:['Lose fat, keep muscle','A bigger gap, just enough sets to hold on']};
+const A=root.App,E=root.Engine,G=root.GYM,UI=root.UI,{$,$$,esc,ic,th,tabs,segs,ruler,wireRulers}=UI,V=UI.Main,O=()=>root.Opening;
+let p,k=0,again=false,smp=false,mode='grow',lift='bb-bench',last='height';
+const ORDER=['hello','goal','you','body','week','gym','lifts','link','build','plan'],STEPS=7;
+const GOAL={recomp:['Build muscle, get leaner','A small food gap, enough protein','Both'],muscle:['Build muscle','A little more food, more size','Muscle'],strength:['Get stronger','Heavier sets, longer rests','Strong'],lean:['Lose fat, keep muscle','A bigger gap, sets that hold on','Lean']};
 const GP={recomp:'incline-db',muscle:'bb-bench',strength:'squat',lean:'cable-row'};
 const LV=[['new','New'],['mid','6 months to 2 years'],['adv','Longer']];
-const FC=[['upper','Upper body'],['chest','Chest'],['back','Back'],['shoulders','Shoulders'],['arms','Arms'],['legs','Legs'],['glutes','Glutes'],['abs','Abs'],['calves','Calves']];
-const LIFTS=[['bb-bench','Bench press'],['lat-pulldown','Lat pulldown'],['squat','Squat'],['db-press','Dumbbell press'],['leg-press','Leg press']];
-const fa=()=>{const a={};p.focus.flatMap(f=>E.FOCUS[f]||[]).forEach(m=>a[m]=1);return a};
-const cap=t=>`<p class="c m" style="padding-top:20px">${t}</p>`,wide=h=>`<div class="wide">${h}</div>`;
+const LIFTS=[['bb-bench','Bench press'],['squat','Squat'],['lat-pulldown','Lat pulldown'],['db-press','Dumbbell press'],['leg-press','Leg press']];
+const GYMS=[['all','Full gym','cable-row'],['db','Dumbbells','db-press'],['none','Nothing','push-up']];
+// where a muscle or a joint sits on him: bone, place, which way it looks, side of its label
+const SPOT={shoulders:['upperarm01.R',[-.235,1.555,.045],[-.6,.35,.7],0,'Shoulders',12],arms:['upperarm02.R',[-.325,1.44,.075],[-.3,.1,.95],0,'Arms',29],abs:['spine03',[-.03,1.24,.13],[0,0,1],0,'Abs',46],legs:['upperleg02.R',[-.13,.80,.10],[-.2,0,1],0,'Legs',64],chest:['spine01',[.085,1.47,.13],[.15,.1,1],1,'Chest',14],back:['spine02',[.10,1.38,-.12],[.25,0,-1],1,'Back',31],glutes:['root',[.09,.98,-.13],[.2,0,-1],1,'Glutes',49],calves:['lowerleg01.L',[.17,.42,-.05],[.25,0,-1],1,'Calves',72]};
+const JOINT={shoulder:['upperarm01.R',[-.205,1.57,.05],[-.6,.35,.7],0,'Shoulder',14],elbow:['lowerarm01.R',[-.39,1.34,.03],0,0,'Elbow',33],wrist:['wrist.R',[-.53,1.20,.23],0,0,'Wrist',52],lowback:['spine05',[.03,1.13,-.10],[.1,0,-1],1,'Lower back',30],hip:['upperleg01.L',[.14,1.02,.07],[.6,0,.8],1,'Hip',48],knee:['lowerleg01.L',[.165,.57,.08],[.1,0,1],1,'Knee',67]};
+const JM={shoulder:['frontDelt','sideDelt'],elbow:['forearms'],wrist:['forearms'],lowback:['lowerBack'],hip:['glutes'],knee:['quads']};
+const fa=()=>{const a={};p.focus.flatMap(f=>E.FOCUS[f]||[]).forEach(m=>a[m]=1);return a},ja=()=>{const a={};p.avoid.flatMap(j=>JM[j]||[]).forEach(m=>a[m]=1);return a},acts=()=>mode==='grow'?fa():ja();
+const cap=t=>`<p class="c m">${t}</p>`,wide=h=>`<div class="wide">${h}</div>`;
 const pick=(a,L,on)=>`<div class="pick">${L.map(([v,n])=>`<button data-${a}="${v}" aria-pressed="${on(v)}">${n}</button>`).join('')}</div>`;
+const hours=()=>{const m=p.days*p.minutes;return`${Math.floor(m/60)?Math.floor(m/60)+' h ':''}${m%60?m%60+' min ':''}a week`};
+const gymNow=()=>A.ALL.every(q=>p.equipment.includes(q))?'all':!p.equipment.length?'none':p.equipment.length===2&&p.equipment.includes('dumbbell')&&p.equipment.includes('bench')?'db':'';
+const strip=()=>{const L=A.SCHEDULE[p.days]||[];return`<div class="days dwk">${[...'MTWTFSS'].map((c,i)=>`<div class="${L.includes(i)?'on':''}"><span>${c}</span><i>${L.includes(i)?ic('check'):''}</i></div>`).join('')}</div>`};
+const bmi=()=>p.weight/Math.pow(p.height/100,2),suit=()=>[Math.max(.80,Math.min(1.14,p.height/184)),Math.max(.90,Math.min(1.24,1+(bmi()-23.6)*.021))];
+const known=()=>Object.keys(p.known).filter(id=>p.known[id].w).map(id=>`<button class="chip soft" data-un="${esc(id)}" aria-label="Take ${esc((LIFTS.find(x=>x[0]===id)||[0,G.byId[id].name])[1])} out"><span class="el">${esc((LIFTS.find(x=>x[0]===id)||[0,G.byId[id].name])[1])} ${E.fmt(p.known[id].w)} × ${p.known[id].r||5}</span>${ic('x')}</button>`).join('');
+const lv=id=>{const v=p.known[id];return v&&v.w?v:{w:E.next(G.byId[id],Object.assign({},p,{known:{}}),[],1,{}).w,r:8}};
+const liftRul=()=>{const e=G.byId[lift],v=lv(lift),st=e.inc||2.5;return`<div class="two2">${ruler('lw',{min:0,max:Math.ceil(Math.max(120,v.w*2.4)/st)*st,step:st,val:Math.round(v.w/st)*st,every:st===2.5?4:5,unit:'kg'+(e.hand?' each':''),label:'Weight'})}${ruler('lr',{min:1,max:20,step:1,val:v.r||8,unit:'reps',label:'Reps'})}</div>`};
 const Q={
- goal:()=>['What are you training for?',`<div class="opts" role="radiogroup">${Object.keys(GOAL).map(g=>`<button class="opt" role="radio" aria-checked="${p.goal===g}" data-o="goal" data-v="${g}">${th(GP[g])}<span class="f"><span class="w">${GOAL[g][0]}</span><br><span class="c m">${GOAL[g][1]}</span></span><i class="rd">${ic('check')}</i></button>`).join('')}</div>`],
- you:()=>['Your numbers',wide(tabs('sex',[['m','Male'],['f','Female'],['x','Other']],p.sex))+`<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px 0;margin:16px calc(-1*var(--g)) 0">${ruler('height',{min:140,max:215,step:1,val:p.height,unit:'cm',label:'Height'})}${ruler('weight',{min:40,max:160,step:.5,val:p.weight,every:10,unit:'kg',label:'Weight'})}</div><div style="margin:18px calc(-1*var(--g)) 0">${ruler('age',{min:14,max:80,step:1,val:p.age,unit:'years old',label:'Age'})}</div>`],
- time:()=>['Your training',cap('How long you have been lifting')+wide(tabs('level',LV,p.level))+cap('Days a week')+wide(tabs('days',[2,3,4,5,6].map(n=>[n,n]),p.days))+cap('Minutes each time')+wide(tabs('minutes',[30,45,60,75,90].map(n=>[n,n]),p.minutes))+`<div class="s2"></div><button class="r" role="switch" aria-checked="${p.supersets}" data-sw="supersets"><span class="f">Supersets<br><span class="c m">Two exercises back to back save about a third of the time</span></span><span class="sw"></span></button>`],
- focus:()=>['What should grow most?',`<p class="m" style="padding-bottom:12px">Up to three. They get more sets, the rest gets enough to keep growing.</p>${pick('f',FC,f=>p.focus.includes(f))}`],
- gear:()=>['What you have, what hurts',`<div class="row" style="gap:8px;padding-bottom:16px">${[['all','Full gym'],['db','Dumbbells'],['none','Nothing']].map(([v,n])=>`<button class="go q sm" style="flex:1;font-size:15px;padding:0 6px" data-g="${v}">${n}</button>`).join('')}</div>${pick('e',Object.entries(G.equipment),e=>p.equipment.includes(e))}${cap('Painful joints. Exercises that stress them stay out. For real pain, see a doctor first.')}${pick('j',[['','None'],...Object.entries(G.joints)],j=>j?p.avoid.includes(j):!p.avoid.length)}`],
- lifts:()=>['Weights you know',`<p class="m" style="padding-bottom:8px">Optional. One is enough to set all the others better.</p><div class="list">${LIFTS.map(([id,n])=>{const v=p.known[id]||{};return`<div class="r"><span class="f">${n}</span><input class="fi n" style="width:64px;text-align:right" id="k-${id}" data-k="${id}" data-q="w" inputmode="decimal" placeholder="kg" aria-label="${n} weight in kg" value="${v.w||''}"><span class="m">×</span><input class="fi n" style="width:52px;text-align:right" id="r-${id}" data-k="${id}" data-q="r" inputmode="numeric" placeholder="reps" aria-label="${n} reps" value="${v.r||''}"></div>`}).join('')}</div>`]};
+ goal:()=>['What is your goal?','',`<div class="opts" role="radiogroup">${Object.keys(GOAL).map(g=>`<button class="opt" role="radio" aria-checked="${p.goal===g}" data-o="goal" data-v="${g}">${th(GP[g])}<span class="f"><span class="w">${GOAL[g][0]}</span><br><span class="c m">${GOAL[g][1]}</span></span><i class="rd">${ic('check')}</i></button>`).join('')}</div>`],
+ you:()=>['Your numbers','He becomes as tall and as broad as you.',wide(tabs('sex',[['m','Male'],['f','Female'],['x','Other']],p.sex)),`<div class="two2 tri">${ruler('height',{min:140,max:215,step:1,val:p.height,unit:'cm',label:'Height'})}${ruler('weight',{min:40,max:160,step:.5,val:p.weight,every:10,unit:'kg',label:'Weight'})}${ruler('age',{min:14,max:80,step:1,val:p.age,unit:'years',label:'Age'})}</div>`],
+ body:()=>['',`<div class="tw2">${tabs('mode',[['grow','What should grow'],['hurt','What hurts']],mode)}</div><p class="c m" data-bt></p>`],
+ week:()=>['Your week','',strip(),`<p class="wl" style="padding-inline:0"><b data-wk>${p.days} times ${p.minutes} minutes</b><span class="c m n" data-hr>${hours()}</span></p>`,cap('Days')+wide(tabs('days',[2,3,4,5,6].map(n=>[n,n]),p.days)),cap('Minutes each time')+wide(tabs('minutes',[30,45,60,75,90].map(n=>[n,n]),p.minutes)),cap('How long you have been lifting')+wide(tabs('level',LV,p.level)),`<button class="r" role="switch" aria-checked="${p.supersets}" data-sw="supersets" style="margin-top:14px"><span class="f">Supersets<br><span class="c m">Back to back, about a third less time</span></span><span class="sw"></span></button>`],
+ gym:()=>['Where do you train?','',`<div class="gyms">${GYMS.map(([v,n,e])=>`<button data-g="${v}" aria-pressed="${gymNow()===v}">${th(e)}<span>${n}</span></button>`).join('')}</div>`,cap('Tap away what is missing')+`<div style="height:8px"></div>`+pick('e',Object.entries(G.equipment),e=>p.equipment.includes(e))],
+ lifts:()=>['Weights you know','One is enough to set the others better.',`<div class="wide">${tabs('lift',LIFTS,lift,'radio','pills')}</div>`,`<div data-lr>${liftRul()}</div>`,`<div class="chips" data-kn style="padding:16px 0 0;flex-wrap:wrap">${known()}</div>`],
+ link:()=>{const me=root.Cloud&&root.Cloud.me;return['Connect your data','Everything works without it too.',`<div class="list lnk"><div class="r"><span class="lk hl">${ic('heart')}</span><span class="f"><span class="w">Apple Health</span><br><span class="c m">Weight, sleep and steps come in by themselves. Starts with the iPhone app</span></span><span class="chg flat">Soon</span></div>${root.Account?`<button class="r" ${me?'disabled style="opacity:1"':'data-have'}><span class="lk">${ic('user')}</span><span class="f"><span class="w">Your Firn profile</span><br><span class="c m">Coach, friends, every phone</span></span>${me?`<span class="chg">${ic('check')}</span>`:ic('right')}</button>`:''}<div class="r"><span class="lk">${ic('photo')}</span><span class="f"><span class="w">Camera</span><br><span class="c m">For barcodes and labels. Asks at the first scan</span></span></div></div>`]}};
+// how tall his place is on each page, where he stands in it, and what he does there
+const ST={goal:[30,.285],you:[43,.40],body:[66,.60],week:[25,.235],gym:[30,.285],lifts:[33,.315],link:[30,.285]},WORD={week:()=>`${p.days} × ${p.minutes}`,gym:()=>'Gym',lifts:()=>{const v=p.known[lift];return v&&v.w?E.fmt(v.w):'Lifts'},link:()=>'Yours',body:()=>'',goal:()=>GOAL[p.goal][2],you:()=>String(p[last])};
+const RM={goal:'plan',you:'progress',body:'today',week:'food',gym:'plan',lifts:'progress',link:'today'};
+// what each page needs below him, in px: on a short phone he gives way
+const NEED={goal:400,you:292,body:96,week:456,gym:390,lifts:372,link:366};
+function fitS(id){const H=$('#app').clientHeight||874,w=$('#onb .wtop'),top=w&&w.offsetTop+w.offsetHeight<220&&w.offsetHeight?w.offsetTop+w.offsetHeight:105,full=ST[id][0]/100*H,h=Math.min(full,Math.max(170,H-top-100-NEED[id]));return{H,top,h,r:h/full}}
+function pose(id){const{H,top,r}=fitS(id),box=(up,h)=>[0,(top+up)/H,1,h*r],at=box(-13,ST[id][1]);return id==='goal'?{ex:GP[p.goal],at,zoom:.98}:id==='you'?{acts:{},yaw:-20,at:box(9,.405),zoom:1.03}:id==='body'?{acts:acts(),yaw:mode==='grow'?-14:-18,at:box(-5,.56),zoom:.86}:id==='week'?{cycle:['cable-row','db-lateral','bb-curl'],at,zoom:.96}:id==='gym'?{ex:(GYMS.find(x=>x[0]===gymNow())||GYMS[0])[2],at,zoom:.96}:id==='lifts'?{ex:lift,at,zoom:.98}:{acts:{chest:.55},yaw:-24,spin:10,at,zoom:.88}}
+
+// ---------- open and close ----------
 // swiped away half way: the answers wait here, the plan stays as it was
-let left=null,base='';
-function open(redo){again=!!redo;base=JSON.stringify(A.S.profile);p=JSON.parse(base);if(redo){delete p.split;k=1;if(left&&left.base===base){p=left.p;k=left.k}}else k=0;left=null;const o=$('#onb');o.hidden=false;o.classList.add('off');void o.offsetWidth;o.classList.remove('off');$('#view').classList.add('off');$('#tabs').classList.add('away');draw()}
-function close(now){const o=$('#onb'),end=()=>{if(o.classList.contains('off')){o.hidden=true;o.innerHTML=''}};clearInterval(wt);o.classList.add('off');$('#view').classList.remove('off');$('#tabs').classList.remove('away');if(now===true)end();else setTimeout(end,300);UI.restage()}
+let left=null,base='',wt=0;
+function open(redo){again=!!redo;base=JSON.stringify(A.S.profile);p=JSON.parse(base);mode='grow';if(redo){delete p.split;k=1;if(left&&left.base===base){p=left.p;k=left.k}}else k=0;left=null;const o=$('#onb');o.hidden=false;o.classList.add('off');void o.offsetWidth;o.classList.remove('off');$('#view').classList.add('off');$('#tabs').classList.add('away');draw()}
+function close(now){const o=$('#onb'),end=()=>{if(o.classList.contains('off')){o.hidden=true;o.innerHTML=''}};clearInterval(wt);calm();if(O()&&k===0)O().dawn();o.classList.add('off');$('#view').classList.remove('off');$('#tabs').classList.remove('away');if(now===true)end();else setTimeout(end,300);UI.restage()}
 function leave(now){if(ORDER[k]==='plan'){A.S.onb=true;A.save();close(now);root.Main.tab('today',true);return}const q=JSON.parse(base);delete q.split;const f=document.activeElement;if(f&&$('#onb').contains(f)&&f.blur)f.blur();if(JSON.stringify(q)!==JSON.stringify(p)){left={p,k,base};UI.toast('Your answers are kept. The plan changes when you finish.',{ms:3600})}close(now)}
 const HAND='<button class="grab" data-x aria-label="Close"></button>',can=()=>again&&!$('#onb').hidden&&ORDER[k]!=='build';
-const joint=()=>{const M={shoulder:['frontDelt','sideDelt'],elbow:['forearms'],wrist:['forearms'],lowback:['lowerBack'],hip:['glutes'],knee:['quads']},a={};p.avoid.flatMap(j=>M[j]).forEach(m=>a[m]=1);return a};
-const RM={goal:['plan','Goal'],you:['progress','You'],time:['food','Time'],focus:['today','Focus'],gear:['plan','Gym'],lifts:['progress','Lifts']},room=(a,b)=>{$('#onb')._room=[a,b];UI.room(a,b)};
-const SHOW={goal:{cycle:['incline-db','lat-pulldown','squat']},you:{acts:{},yaw:-24},time:{cycle:['cable-row','db-lateral','bb-curl']},gear:{cycle:['bb-bench','cable-fly','db-press','leg-press']},lifts:{cycle:['bb-bench','lat-pulldown','squat']}};
-function stageFor(id){const s=$('#onb [data-stage]');if(s)UI.setStage(s,Object.assign({at:[0,.125,1,.265],zoom:id==='you'||id==='focus'||(id==='gear'&&p.avoid.length)?.84:.94},id==='focus'?{acts:fa(),spin:18,yaw:-24}:id==='gear'&&p.avoid.length?{acts:joint(),spin:18,yaw:-24}:SHOW[id]||{}))}
-let wt=0;
-function draw(){clearInterval(wt);const id=ORDER[k],o=$('#onb');
-  if(id==='hello'){room('today','Firn');o.innerHTML=`<div class="ob"><div data-stage style="flex:1;min-height:0"></div><div class="pad st" style="flex:none;padding-bottom:calc(10px + var(--sb))"><h1 class="h" style="padding-bottom:8px">A plan worked out for you</h1><p class="m" style="margin:0 0 22px">From your numbers and from research. Every set has a reason you can read.</p><button class="go" data-n="1">Build my plan</button><button class="go q glass" style="margin-top:10px" data-look>Look around first</button>${root.Account&&!root.Cloud.me?'<div style="display:flex;justify-content:center;padding-top:4px"><button class="t" data-have>I have a profile or an invite</button></div>':''}</div></div>`;UI.setStage($('[data-stage]',o),{cycle:['incline-db','lat-pulldown','db-press','squat','cable-row','db-lateral'],fit:[24,-24,.4],zoom:.94,home:1});return}
-  if(id==='build')return build();if(id==='plan')return reveal();
-  const[t,h]=Q[id](),n=ORDER.indexOf('lifts');room(...RM[id]);
-  // the page changes, the figure stays and moves on to the next pose
-  if(!$('.ost',o)){o.innerHTML=`<div class="ob">${again?HAND:''}<div class="wtop"><button class="gb glass" data-n="-1" aria-label="Back">${ic('left')}</button><div class="pr" role="progressbar" aria-valuemax="${n}" aria-label="Progress"><i></i></div><span style="width:44px"></span></div><div class="ost" data-stage></div><div class="q slab"></div><div class="ft"><button class="go" data-n="1"></button></div></div>`}
-  $('.wtop .gb',o).style.visibility=again&&k===1?'hidden':'';$('.pr i',o).style.width=k/n*100+'%';$('.pr',o).setAttribute('aria-valuenow',k);const q=$('.q',o);q.classList.remove('in');void q.offsetWidth;q.innerHTML=`<h1 class="h" style="padding-bottom:12px">${t}</h1><div>${h}</div>`;q.classList.add('in');q.scrollTop=0;const u=$('.tabs [aria-checked=true]',q);if(u&&u.scrollIntoView)u.scrollIntoView({block:'nearest',inline:'center'});
-  wireRulers(q,(n,v)=>{p[n]=v});next();stageFor(id)}
-const next=()=>{const b=$('#onb .ft .go');if(b)b.textContent=ORDER[k]==='lifts'?(Object.values(p.known).some(x=>x.w)?'Build my plan':'Skip and build my plan'):'Continue'};
-function build(){const o=$('#onb');A.S.profile=p;const sets=()=>A.sum(A.S.plan.days.map(d=>A.sum(d.items.map(i=>i.sets)))),keepWeek=A.S.week,had=!!A.S.plan;A.makePlan();if(again&&had)A.S.week=keepWeek;root.Screens.st.day=null;const P=A.S.plan,ne=G.exercises.filter(e=>E.usable(e,p)).length,ns=Object.keys(G.studies).length;
-  const L=[`${ne} exercises fit your equipment and joints`,`${P.options.length} ways to split your week compared`,`${sets()} sets placed where they add the most`,`First weights from ${Object.values(p.known).some(x=>x.w)?'your lifts':'your body weight'}`,`Checked against ${ns} studies`];
-  room('work','Building');o.innerHTML=`<div class="ob"><div data-stage style="flex:1;min-height:0"></div><div class="pad" style="flex:none;padding-bottom:calc(24px + var(--sb))"><ul class="bl glass"><h1 class="h2" style="padding-bottom:10px">Building your week</h1>${L.map(x=>`<li><span class="f">${x}</span>${ic('check')}</li>`).join('')}</ul></div></div>`;UI.setStage($('[data-stage]',o),{acts:{},spin:40,yaw:-30,fit:[-2,-4],zoom:.86});
-  const it=P.days.flatMap(d=>d.items);let i=0;const T=UI.still()?60:520;const step=()=>{if(o.hidden)return;const l=$$('.bl li',o)[i];if(l){l.classList.add('on');UI.setActs(A.acts(it.slice(0,Math.ceil(it.length*(i+1)/5))));i++;setTimeout(step,T)}else setTimeout(()=>{k++;draw()},T*.9)};setTimeout(step,T*.7)}
-function reveal(){const o=$('#onb'),P=A.S.plan,W=A.weekly(P.days),T=P.targets,ms=Object.keys(G.muscles).filter(m=>T[m]>=4).sort((a,b)=>W.all[b]-W.all[a]).slice(0,8),mx=Math.max(...ms.map(m=>Math.max(W.all[m],T[m])))*1.05;
-  room('today','Ready');o.innerHTML=`<div class="ob">${again?HAND:''}<div class="q" style="padding:0"><div data-stage style="height:50cqh"></div><div class="slab" style="padding-bottom:24px"><div class="pad"><h1 class="h">${esc(P.split)}</h1><p class="m" style="margin:4px 0 14px">${P.days.length} days, about ${Math.round(A.sum(P.days.map(d=>A.minutes(d.items)))/P.days.length)} minutes each${P.options.length>1?`, the best of ${P.options.length} splits`:''}</p>
-   <div class="list">${P.days.map((d,i)=>`<div class="r"><span class="num1">${i+1}</span><span class="f"><span style="font-weight:600">${esc(d.name)}</span><br><span class="c m">${esc(d.items.slice(0,3).map(i=>G.byId[i.id].name).join(', '))}${d.items.length>3?`, ${d.items.length-3} more`:''}</span></span><span class="v">${A.minutes(d.items)} min</span></div>`).join('')}</div>
-   <h2 class="h2" style="padding:26px 0 6px">Sets a week</h2>${ms.map(m=>UI.mbar(m,W.all[m],T[m],mx,'disabled style="opacity:1"')).join('')}
+// nothing of the setup stays on him
+const calm=()=>{V.suit=null;V.after=null;if(V.st)V.st.sets=null};
+
+// ---------- a page ----------
+function draw(){clearInterval(wt);const id=ORDER[k],o=$('#onb');V.after=null;if(id!=='you'&&id!=='body')V.suit=null;
+  if(id==='hello')return hello();if(id==='build')return build();if(id==='plan')return reveal();
+  o.classList.remove('nite');const[t,sub,...H]=Q[id](),W=WORD[id]();o._room=[RM[id],W];UI.room(RM[id],W);
+  let was=null;if(!$('.ost',o))o.innerHTML=`<div class="ob ob2">${again?HAND:''}<div class="wtop"><button class="gb glass" data-n="-1" aria-label="Back">${ic('left')}</button><div class="prs" role="progressbar" aria-valuemax="${STEPS}" aria-label="Progress">${'<i></i>'.repeat(STEPS)}</div><span style="width:44px"></span></div><div class="ost" data-stage></div><div class="q slab"></div><div class="ft"><button class="go" data-n="1"></button></div></div>`;else was=$('.q',o).getBoundingClientRect().top;
+  $('.wtop .gb',o).style.visibility=again&&k===1?'hidden':'';$('.prs',o).setAttribute('aria-valuenow',k);$$('.prs i',o).forEach((x,i)=>x.className=i<k-1?'on':i===k-1?'on at':'');
+  const s=$('.ost',o),q=$('.q',o);s.style.height=fitS(id).h.toFixed(0)+'px';s.innerHTML=[...s.children].filter(x=>x.matches('.ld,.nogl')).map(x=>x.outerHTML).join('');q.className=`q slab q-${id}`;q.innerHTML=`<div class="qi">${t?`<div><h1 class="h">${t}</h1>${sub?`<p class="m">${sub}</p>`:''}</div>`:''}${(t?H:[sub,...H]).map(h=>`<div>${h}</div>`).join('')}</div>`;q.scrollTop=0;$$('.qi>div',q).forEach((x,i)=>x.style.setProperty('--i',i));q.classList.add('in');
+  // the paper glides to its new height, the page itself is there at once
+  if(was!==null&&!UI.still()&&q.animate){const d=was-q.getBoundingClientRect().top;if(Math.abs(d)>1)q.animate([{transform:`translateY(${d}px)`},{transform:'none'}],{duration:620,easing:'cubic-bezier(.22,.8,.2,1)'})}
+  $$('.tabs [aria-checked=true]',q).forEach(u=>{const b=u.parentNode;if(b.scrollWidth>b.clientWidth+4)b.scrollLeft=u.offsetLeft-b.clientWidth/2+u.offsetWidth/2});
+  wire(q,id);next();UI.move(s,pose(id));if(id==='you'){V.suit=suit();tape(s)}if(id==='body'){V.suit=null;pins(s)}}
+const next=()=>{const b=$('#onb .ft .go');if(b)b.textContent=ORDER[k]==='link'?'Build my plan':ORDER[k]==='lifts'&&!Object.values(p.known).some(x=>x.w)?'Skip':'Continue'};
+function wire(q,id){wireRulers(q,(n,v)=>{if(n==='lw'||n==='lr'){const c=p.known[lift]&&p.known[lift].w?p.known[lift]:(p.known[lift]=Object.assign({},lv(lift)));c[n==='lw'?'w':'r']=v;if(!(c.w>0))delete p.known[lift];UI.reword(WORD.lifts(),'000');const x=$('[data-kn]',q);if(x)x.innerHTML=known();next();return}
+    p[n]=v;last=n;if(n!=='age')V.suit=suit();UI.reword(String(v),'0'.repeat(String(v).length))},{lw:v=>E.fmt(v)})}
+
+// ---------- the measure beside him ----------
+function tape(s){const L=[];for(let c=140;c<=215;c+=5)L.push(c);s.insertAdjacentHTML('beforeend',`<div class="tape" aria-hidden="true">${L.map(c=>`<i class="${c%10?'':'k'}" data-c="${c}">${c%10||c<150||c>210?'':`<span>${c}</span>`}</i>`).join('')}<b><span class="n"></span></b></div>`);
+  const T=$('.tape',s),I=$$('i',T),B=$('b',T),n=$('span',B),app=$('#app'),y=(st,h)=>{const q=st.world([0,h,0]);return q?q[1]*app.clientHeight*.74-s.offsetTop:null};
+  V.after=st=>{if(!T.isConnected){V.after=null;return}if(!st.ready)return;const u=1.872/184;I.forEach(i=>{const v=y(st,i.dataset.c*u);if(v!==null)i.style.transform=`translateY(${v.toFixed(1)}px)`});const v=y(st,184*st.tall*u);if(v===null)return;B.style.transform=`translateY(${v.toFixed(1)}px)`;const x=p.height+' cm';if(n.textContent!==x)n.textContent=x;T.classList.add('on')}}
+
+// ---------- tap him: what should grow, what hurts ----------
+function pins(s){const S=()=>mode==='grow'?SPOT:JOINT,on=f=>mode==='grow'?p.focus.includes(f)||p.focus.includes('upper')&&['chest','back','shoulders','arms'].includes(f):p.avoid.includes(f);let P=[],svg;
+  const wd=t=>Math.round(t.length*8.3+34),lay=()=>{const D=S();$$('.pin,.pins',s).forEach(x=>x.remove());s.insertAdjacentHTML('beforeend',`<svg class="pins" aria-hidden="true"></svg>${Object.keys(D).map((f,i)=>`<button class="pin glass" data-pin="${f}" aria-pressed="${on(f)}" style="top:${D[f][5]}%;width:${wd(D[f][4])}px;left:${D[f][3]?`calc(100% - ${wd(D[f][4])+12}px)`:'12px'};--i:${i}">${D[f][4]}</button>`).join('')}`);svg=$('.pins',s);svg.innerHTML=Object.keys(D).map(f=>`<g data-f="${f}"><path/><circle r="4.500"/></g>`).join('');P=Object.keys(D).map(f=>({f,d:D[f],b:$(`[data-pin="${f}"]`,s),g:$(`g[data-f="${f}"]`,svg)}));P.forEach(x=>{x.x=x.d[3]?s.clientWidth-14-wd(x.d[4]):14+wd(x.d[4]);x.y=x.b.offsetTop+x.b.offsetHeight/2})};
+  const say=()=>{const t=$('#onb [data-bt]'),n=mode==='grow'?p.focus.length:p.avoid.length;if(t)t.textContent=mode==='grow'?(n?`${n} of 3. They get more sets than the rest.`:'Tap him or a name, up to three.'):(n?'Exercises that stress it stay out.':'Tap what hurts. If nothing does, go on.')};
+  const mark=()=>{P.forEach(x=>{const a=on(x.f);x.b.setAttribute('aria-pressed',a);x.g.classList.toggle('on',a)});UI.setActs(acts());say()};
+  const hit=f=>{UI.wake();const L=mode==='grow'?p.focus:p.avoid,up=['chest','back','shoulders','arms'];if(mode==='grow'&&L.includes('upper')){L.splice(L.indexOf('upper'),1);up.forEach(x=>{if(!L.includes(x))L.push(x)});while(L.length>4)L.shift()}const i=L.indexOf(f);if(i>=0)L.splice(i,1);else{L.push(f);if(mode==='grow'&&L.length>3)L.shift()}
+    // he turns, so you see it
+    const D=S()[f];if(i<0&&D[2]&&V.st&&V.st.spot){const q=V.st.spot(D[0],D[1],D[2]);if(q&&q[2]<.15){V.free=true;V.up=performance.now()+1e9;V.turn((D[2][2]<0?152:-20)-Fig.yaw('rest'))}}mark()};
+  lay();mark();s.onclick=e=>{const b=e.target.closest('[data-pin]');if(b){hit(b.dataset.pin);return}const r=s.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;let m=null,md=64;P.forEach(q=>{if(q.vis<.05||q.px===undefined)return;const d=Math.hypot(q.px-x,q.py-y);if(d<md){md=d;m=q}});if(m)hit(m.f)};
+  s._mode=m=>{mode=m;lay();mark();V.free=false;if(m==='hurt'||!p.focus.some(f=>SPOT[f]&&SPOT[f][2][2]<0))V.turn(-16-Fig.yaw('rest'))};
+  const app=$('#app');V.after=st=>{if(!svg||!svg.isConnected){if(!s.isConnected)V.after=null;return}if(!st.ready)return;const W=app.clientWidth,H=app.clientHeight*.74;P.forEach(q=>{const a=st.spot(q.d[0],q.d[1],q.d[2]||undefined);if(!a)return;const x=a[0]*W,y=a[1]*H-s.offsetTop;q.px=x;q.py=y;q.vis=q.d[2]?a[2]:1;const mx=q.x+(x-q.x)*.42;q.g.firstChild.setAttribute('d',`M${q.x} ${q.y.toFixed(1)}H${mx.toFixed(1)}L${x.toFixed(1)} ${y.toFixed(1)}`);const c=q.g.lastChild;c.setAttribute('cx',x.toFixed(1));c.setAttribute('cy',y.toFixed(1));q.g.style.opacity=q.vis>.05?1:.22});svg.classList.add('on')}}
+
+// ---------- the first page, in the snow ----------
+function hello(){const o=$('#onb');calm();o.classList.add('nite');o._room=['today',''];UI.room('today','');if(O())O().first();
+  o.innerHTML=`<div class="ob hl"><div data-stage style="flex:1;min-height:0"></div><div class="hlt"><h1 class="d">Your plan,<br>worked out for you</h1><p>From your numbers and from research. It changes with every set you do.</p><button class="go" data-n="1">Build my plan</button><button class="go q glass" data-look>Look around first</button>${root.Account&&!root.Cloud.me?'<button class="t" data-have>I have a profile or an invite</button>':''}</div></div>`;$$('.hlt>*',o).forEach((x,i)=>x.style.setProperty('--i',i));
+  UI.setStage($('[data-stage]',o),{acts:{},yaw:-24,at:[0,.10,1,Math.min(.475,.9-350/($('#app').clientHeight||874))],zoom:.90,keep:0})}
+
+// ---------- the plan is worked out: every set lands in its muscle ----------
+function build(){const o=$('#onb');calm();A.S.profile=p;const keepWeek=A.S.week,had=!!A.S.plan;A.makePlan();if(again&&had)A.S.week=keepWeek;root.Screens.st.day=null;const P=A.S.plan,sets=A.sum(P.days.map(d=>A.sum(d.items.map(i=>i.sets)))),ne=G.exercises.filter(e=>E.usable(e,p)&&(!e.home||!p.equipment.some(q=>['barbell','dumbbell','cable','machine'].includes(q)))).length,ns=Object.keys(G.studies).length;
+  const L=[`${ne} exercises fit your equipment and joints`,`${P.options.length} way${P.options.length>1?'s':''} to split your week compared`,`${sets} sets placed where they add the most`,`First weights from ${Object.values(p.known).some(x=>x.w)?'your lifts':'your body weight'}`,`Checked against ${ns} studies`];
+  o._room=['work','0'];UI.room('work','0');o.innerHTML=`<div class="ob"><div data-stage style="flex:1;min-height:0"></div><div class="pad" style="flex:none;padding-bottom:calc(24px + var(--sb))"><ul class="bl glass"><h1 class="h2" style="padding-bottom:10px">Building your week</h1>${L.map(x=>`<li><span class="f">${x}</span>${ic('check')}</li>`).join('')}</ul></div></div>`;UI.setStage($('[data-stage]',o),{acts:{},spin:46,yaw:-30,fit:[-2,-4],zoom:.86});
+  // which muscle gets how many sets, day by day
+  const MU=Fig.muscles,rain=[];P.days.forEach(d=>d.items.forEach(i=>{const e=G.byId[i.id],m=Object.keys(e.m).filter(x=>e.m[x]===1);for(let s=0;s<i.sets;s++)rain.push(m[s%m.length]||m[0])}));const n=rain.length,quick=UI.still(),DUR=quick?.4:3.6;let t=0,shot=0,run=[],got={},done=0;
+  const lit=m=>{got[m]=(got[m]||0)+1;const mx=Math.max(...MU.map(x=>rain.filter(y=>y===x).length));UI.setActs(Object.fromEntries(Object.entries(got).map(([x,v])=>[x,Math.min(.95,.18+.77*v/mx)])))};
+  V.fx=(dt,st)=>{if(!st.ready)return;t+=dt;while(shot<n&&t>=.35+DUR*shot/n){const m=rain[shot++];if(!quick&&run.filter(r=>!r.end).length<5&&!run.some(r=>r.k===m&&r.t<.35)){run.push({k:m,m:MU.indexOf(m),t:0,from:[(shot%2?-.5:.5)*(.4+shot%3*.2),-.35,1.1]})}else lit(m);UI.reword(String(shot),'000')}
+    run.forEach(r=>{r.t+=dt/.85;if(r.t>=.72&&!r.end){r.end=1;lit(r.k)}});run=run.filter(r=>r.t<1);st.sets=run.length?run:null};
+  let i=0;const T=quick?60:760,step=()=>{if(o.hidden||ORDER[k]!=='build')return;const l=$$('.bl li',o)[i];if(l){l.classList.add('on');i++;setTimeout(step,T)}else if(!done){done=1;setTimeout(()=>{if(ORDER[k]!=='build')return;V.fx=null;if(V.st)V.st.sets=null;k++;draw()},quick?60:620)}};setTimeout(step,T*.7)}
+
+// ---------- the finished week: swipe through the days, he shows each of them ----------
+function reveal(){const o=$('#onb'),P=A.S.plan,W=A.weekly(P.days),T=P.targets,ms=Object.keys(G.muscles).filter(m=>T[m]>=4).sort((a,b)=>W.all[b]-W.all[a]).slice(0,8),mx=Math.max(...ms.map(m=>Math.max(W.all[m],T[m])))*1.05;calm();
+  o._room=['today','Ready'];UI.room('today','Ready');o.innerHTML=`<div class="ob rv2">${again?HAND:''}<div class="q" style="padding:0"><div data-stage style="height:47cqh"></div><div class="slab" style="padding-bottom:24px"><div class="pad"><h1 class="h">${esc(P.split)}</h1><p class="m" style="margin:4px 0 14px">${P.days.length} days, about ${Math.round(A.sum(P.days.map(d=>A.minutes(d.items)))/P.days.length)} minutes each${P.options.length>1?`, the best of ${P.options.length} splits`:''}</p></div>
+   <div class="dcs" data-dc>${P.days.map((d,i)=>`<article class="dcd plate"><p class="c m">Day ${i+1}, ${A.minutes(d.items)} min</p><h2 class="h2">${esc(d.name)}</h2><div class="dth">${d.items.slice(0,4).map(x=>th(x.id)).join('')}</div><p class="c m">${esc(d.items.slice(0,2).map(i=>G.byId[i.id].name).join(', '))}${d.items.length>2?`, ${d.items.length-2} more`:''}</p></article>`).join('')}</div>
+   <div class="pad"><h2 class="h2" style="padding:24px 0 6px">Sets a week</h2>${ms.map(m=>UI.mbar(m,W.all[m],T[m],mx,'disabled style="opacity:1"')).join('')}
    <div class="s2"></div><div class="plate stats" style="margin:0 -8px;padding:16px 4px"><div><b>${P.nutrition.kcal.toLocaleString('en-US')}</b><span class="c m">kcal a day</span></div><div><b>${P.nutrition.protein} g</b><span class="c m">protein</span></div><div><b>${P.nutrition.diff<0?'−':'+'}${Math.abs(P.nutrition.diff)}</b><span class="c m">to what you burn</span></div></div>
    ${again?'':`<div class="s2"></div><button class="r" role="switch" aria-checked="${smp}" data-smp><span class="f">Show it with sample training<br><span class="c m">Four weeks to look at. It goes when you start your first workout</span></span><span class="sw"></span></button>`}</div></div></div>
-   <div class="ft" style="background:var(--slab2)"><button class="go" data-end>${again?'Use this plan':'Start'}</button></div></div>`;UI.setStage($('[data-stage]',o),{acts:A.acts(P.days.flatMap(d=>d.items)),spin:14,yaw:-26,at:[0,.13,1,.37],zoom:.84})}
+   <div class="ft" style="background:var(--slab2)"><button class="go" data-end>${again?'Use this plan':'Start'}</button></div></div>`;
+  const s=$('[data-stage]',o),all=A.acts(P.days.flatMap(d=>d.items)),show=i=>{const d=P.days[i],f=d&&d.items[0];if(!f)return;UI.move(s,{ex:f.id,acts:A.acts(d.items),at:[0,.13,1,.34],zoom:.96})};UI.setStage(s,{acts:all,spin:14,yaw:-26,at:[0,.13,1,.34],zoom:.84});UI.thumbs();
+  const c=$('[data-dc]',o);let at=0,tm=0;c.addEventListener('scroll',()=>{clearTimeout(tm);tm=setTimeout(()=>{const w=(c.firstElementChild||{}).offsetWidth+10,i=Math.max(0,Math.min(P.days.length-1,Math.round(c.scrollLeft/w)));if(i!==at){at=i;show(i)}},90)},{passive:true});const f=setTimeout(()=>{if(s.isConnected&&ORDER[k]==='plan'&&at===0)show(0)},UI.still()?0:2300);void f}
 function end(){A.S.onb=true;if(!again&&smp&&!A.S.log.length)A.sampleData();A.save();close();root.Main.tab('today',true)}
+
 function init(){const o=$('#onb');UI.pull(o,{can,gone(){leave(true)}});o.addEventListener('click',e=>{const c=s=>e.target.closest(s);let b;
     if(c('.tabs button'))return;
-    if(b=c('[data-n]')){UI.wake();if(again&&k===1&&b.dataset.n==='-1'){close();return}k=Math.max(again?1:0,k+ +b.dataset.n);draw();return}
+    if(b=c('[data-n]')){UI.wake();if(again&&k===1&&b.dataset.n==='-1'){close();return}const was=k;k=Math.max(again?1:0,k+ +b.dataset.n);if(was===0&&k===1&&O())O().dawn();draw();return}
     if(c('[data-have]'))return root.Account.start();if(c('[data-look]')){A.S.profile=p;A.makePlan();smp=true;end();return}
     if(c('[data-end]'))return end();if(c('[data-x]')){leave();return}
     if(b=c('[data-smp]')){smp=!smp;b.setAttribute('aria-checked',smp);return}
-    if(b=c('[data-o]')){p[b.dataset.o]=b.dataset.v;$$('[data-o]',o).forEach(x=>x.setAttribute('aria-checked',x===b));return}
+    if(b=c('[data-o]')){p[b.dataset.o]=b.dataset.v;$$('[data-o]',o).forEach(x=>x.setAttribute('aria-checked',x===b));o._room=['plan',WORD.goal()];UI.room('plan',WORD.goal());UI.move($('.ost',o),pose('goal'));return}
     if(b=c('[data-sw]')){p.supersets=!p.supersets;b.setAttribute('aria-checked',p.supersets);return}
-    if(b=c('[data-f]')){const f=b.dataset.f,i=p.focus.indexOf(f),up=['chest','back','shoulders','arms'];if(i>=0)p.focus.splice(i,1);else{if(f==='upper')p.focus=p.focus.filter(x=>!up.includes(x));if(up.includes(f))p.focus=p.focus.filter(x=>x!=='upper');p.focus.push(f);if(p.focus.length>3)p.focus.shift()}$$('[data-f]',o).forEach(x=>x.setAttribute('aria-pressed',p.focus.includes(x.dataset.f)));UI.setActs(fa());return}
-    if(b=c('[data-g]')){p.equipment=b.dataset.g==='all'?A.ALL.slice():b.dataset.g==='db'?['dumbbell','bench']:[]}else if(b=c('[data-e]')){const i=p.equipment.indexOf(b.dataset.e);i>=0?p.equipment.splice(i,1):p.equipment.push(b.dataset.e)}
-    if(c('[data-g]')||c('[data-e]')){$$('[data-e]',o).forEach(x=>x.setAttribute('aria-pressed',p.equipment.includes(x.dataset.e)));return}
-    if(b=c('[data-j]')){const j=b.dataset.j;if(!j)p.avoid=[];else{const i=p.avoid.indexOf(j);i>=0?p.avoid.splice(i,1):p.avoid.push(j)}$$('[data-j]',o).forEach(x=>x.setAttribute('aria-pressed',x.dataset.j?p.avoid.includes(x.dataset.j):!p.avoid.length));stageFor('gear')}});
-  segs(o,(n,v)=>{p[n]=n==='sex'||n==='level'?v:+v});
-  o.addEventListener('input',e=>{const t=e.target;if(t.dataset.k){const v=parseFloat(t.value.replace(',','.'));const q=p.known[t.dataset.k]=p.known[t.dataset.k]||{};if(v>0&&v<600)q[t.dataset.q]=v;else delete q[t.dataset.q];if(!q.w)delete p.known[t.dataset.k];next()}})}
-root.Onb={open,close,leave,can,init,state:()=>({k,p})};
+    if(b=c('[data-un]')){delete p.known[b.dataset.un];$('[data-kn]',o).innerHTML=known();next();UI.reword(WORD.lifts(),WORD.lifts()==='Lifts'?'':'000');return}
+    const g0=gymNow();if(b=c('[data-g]')){p.equipment=b.dataset.g==='all'?A.ALL.slice():b.dataset.g==='db'?['dumbbell','bench']:[]}else if(b=c('[data-e]')){const i=p.equipment.indexOf(b.dataset.e);i>=0?p.equipment.splice(i,1):p.equipment.push(b.dataset.e)}
+    if(b&&(c('[data-g]')||c('[data-e]'))){$$('[data-e]',o).forEach(x=>x.setAttribute('aria-pressed',p.equipment.includes(x.dataset.e)));const g=gymNow();$$('[data-g]',o).forEach(x=>x.setAttribute('aria-pressed',x.dataset.g===g));if(g&&g!==g0)UI.move($('.ost',o),pose('gym'))}});
+  segs(o,(n,v)=>{if(n==='mode'){const s=$('.ost',o);if(s._mode)s._mode(v);return}
+    if(n==='lift'){lift=v;$('[data-lr]',o).innerHTML=liftRul();wire($('.q',o),'lifts');UI.reword(WORD.lifts(),WORD.lifts()==='Lifts'?'':'000');UI.move($('.ost',o),pose('lifts'));return}
+    p[n]=n==='sex'||n==='level'?v:+v;if(n==='days'||n==='minutes'){const D=A.SCHEDULE[p.days]||[],q=$('.dwk',o);$$(':scope>div',q).forEach((x,i)=>{const y=D.includes(i);x.classList.toggle('on',y);$('i',x).innerHTML=y?ic('check'):''});$('[data-wk]',o).textContent=`${p.days} times ${p.minutes} minutes`;$('[data-hr]',o).textContent=hours();o._room=['food',WORD.week()];UI.reword(WORD.week())}})}
+root.Onb={open,close,leave,can,init,state:()=>({k,p}),go(id){k=ORDER.indexOf(id);draw()}};
 })(window);
 
 ;/* The coach: a calm chat. Claude answers with the plan, the history and the study list in hand, word by word, and can put live pieces of the app into an answer.
@@ -2717,7 +2848,7 @@ function boot(data){A.load(data);root.UI.paint();bar();W.init();root.Onb.init();
   document.addEventListener('visibilitychange',()=>{if(!document.hidden){if(A.tidy()&&$('#wo').hidden)render();root.UI.restage()}});
   try{matchMedia('(prefers-color-scheme:light)').addEventListener('change',()=>root.UI.paint())}catch(e){}
   try{new MutationObserver(()=>{const t=root.UI.theme();if(root.UI.Main.st&&root.UI.Main.st.theme!==t)root.UI.paint()}).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']})}catch(e){}
-  if(!A.S.onb||!A.S.plan)root.Onb.open();else{A.tidy();render(true);if(A.S.active)W.mini()}
+  if(!A.S.onb||!A.S.plan)root.Onb.open();else{A.tidy();render(!document.documentElement.classList.contains('dk'));if(A.S.active)W.mini();root.Opening.day()}
   try{window.claude&&window.claude.hot&&window.claude.hot.snapshot&&window.claude.hot.snapshot(()=>A.S)}catch(e){}}
 root.Main={render,tab:go,act,keep};
 const hot=window.claude&&window.claude.hot;if(hot&&hot.ready)hot.ready(boot);else if(root.Site)root.Site.start(boot);else boot(hot&&hot.data);
