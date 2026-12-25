@@ -1,5 +1,5 @@
-window.BUILD={"n": "4.8", "t": 1798232019748};window.VERSION=(b=>{const d=new Date(b.t),z=x=>String(x).padStart(2,'0');return b.n+', '+d.getDate()+' '+'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')[d.getMonth()]+' '+z(d.getHours())+':'+z(d.getMinutes())})(window.BUILD);
-window.FILES={"fig/figure.bin":"a/figure.45b9eff6ae.bin","fig/hair_t.webp":"a/hair_t.2a9e589e60.webp","fig/mu-d.webp":"a/mu-d.d2792862cc.webp","fig/mu-l.webp":"a/mu-l.b9415dd3ce.webp","fig/skin_c.webp":"a/skin_c.956546e913.webp","fig/skin_id.png":"a/skin_id.2401645cb8.png","fig/skin_m.webp":"a/skin_m.208d26ee8e.webp","fig/skin_n.webp":"a/skin_n.e43adda31f.webp","fig/th-d.webp":"a/th-d.09e1c8feb2.webp","fig/th-l.webp":"a/th-l.8ad0ae6764.webp","fig/ex/air-squat.bin":"a/air-squat.30563e7564.bin","fig/ex/assisted-pullup.bin":"a/assisted-pullup.9c346a1aa3.bin","fig/ex/back-lunge.bin":"a/back-lunge.f9b73e518a.bin","fig/ex/bb-bench.bin":"a/bb-bench.1d11d5577b.bin","fig/ex/bb-curl.bin":"a/bb-curl.333a402780.bin","fig/ex/bb-press.bin":"a/bb-press.72bbbc6b95.bin","fig/ex/bb-row.bin":"a/bb-row.cc8cc07bcd.bin","fig/ex/cable-crunch.bin":"a/cable-crunch.9fbc59a101.bin","fig/ex/cable-curl.bin":"a/cable-curl.45e1ee997a.bin","fig/ex/cable-fly.bin":"a/cable-fly.8603863496.bin","fig/ex/cable-lateral.bin":"a/cable-lateral.935fd16a68.bin","fig/ex/cable-row.bin":"a/cable-row.7092e9315e.bin","fig/ex/calf-machine.bin":"a/calf-machine.ece11b8b5e.bin","fig/ex/calf-raise.bin":"a/calf-raise.ff63c63c73.bin","fig/ex/case-row.bin":"a/case-row.75ab74d69c.bin","fig/ex/close-push-up.bin":"a/close-push-up.243a0ed712.bin","fig/ex/db-bench.bin":"a/db-bench.6b0629f607.bin","fig/ex/db-lateral.bin":"a/db-lateral.b34b85fe28.bin","fig/ex/db-overhead-ext.bin":"a/db-overhead-ext.d908bc82fc.bin","fig/ex/db-press.bin":"a/db-press.c08bbee88f.bin","fig/ex/db-rdl.bin":"a/db-rdl.8d6961d961.bin","fig/ex/db-row.bin":"a/db-row.e520061806.bin","fig/ex/dip.bin":"a/dip.967f9c6111.bin","fig/ex/f-barbell-deadlift.bin":"a/f-barbell-deadlift.346a3d6ada.bin","fig/ex/f-chin-up.bin":"a/f-chin-up.3994e16b91.bin","fig/ex/f-close-grip-barbell-bench-press.bin":"a/f-close-grip-barbell-bench-press.7976242977.bin","fig/ex/f-crunches.bin":"a/f-crunches.18792f44cf.bin","fig/ex/f-dumbbell-rear-lunge.bin":"a/f-dumbbell-rear-lunge.9c1df0aa66.bin","fig/ex/f-front-barbell-squat.bin":"a/f-front-barbell-squat.5a7573d6d0.bin","fig/ex/f-front-two-dumbbell-raise.bin":"a/f-front-two-dumbbell-raise.959c771ca9.bin","fig/ex/f-goblet-squat.bin":"a/f-goblet-squat.d2bfb792e9.bin","fig/ex/f-good-morning.bin":"a/f-good-morning.6c6ebe4608.bin","fig/ex/f-lying-triceps-press.bin":"a/f-lying-triceps-press.3a5906444e.bin","fig/ex/f-reverse-barbell-curl.bin":"a/f-reverse-barbell-curl.564deadd27.bin","fig/ex/f-sumo-deadlift.bin":"a/f-sumo-deadlift.c0a2f66e20.bin","fig/ex/f-tricep-dumbbell-kickback.bin":"a/f-tricep-dumbbell-kickback.88e4b242fe.bin","fig/ex/f-upright-barbell-row.bin":"a/f-upright-barbell-row.ade56ac039.bin","fig/ex/face-pull.bin":"a/face-pull.66e5282b04.bin","fig/ex/glute-bridge.bin":"a/glute-bridge.690252a6fb.bin","fig/ex/hammer-curl.bin":"a/hammer-curl.1eed63e720.bin","fig/ex/hip-thrust.bin":"a/hip-thrust.071c7c0d89.bin","fig/ex/incline-bb.bin":"a/incline-bb.2935886f48.bin","fig/ex/incline-curl.bin":"a/incline-curl.7b129624cf.bin","fig/ex/incline-db.bin":"a/incline-db.df2f272b51.bin","fig/ex/lat-pulldown.bin":"a/lat-pulldown.70029f1b63.bin","fig/ex/leg-curl.bin":"a/leg-curl.1fd6009598.bin","fig/ex/leg-extension.bin":"a/leg-extension.37efdd2bd6.bin","fig/ex/leg-press.bin":"a/leg-press.1ccce1a9e0.bin","fig/ex/leg-raise.bin":"a/leg-raise.8c81edea36.bin","fig/ex/machine-press.bin":"a/machine-press.d049c659d2.bin","fig/ex/machine-row.bin":"a/machine-row.73804b2a7d.bin","fig/ex/machine-shoulder.bin":"a/machine-shoulder.0c7d7d2c62.bin","fig/ex/overhead-ext.bin":"a/overhead-ext.2c2d89955b.bin","fig/ex/pec-deck.bin":"a/pec-deck.6164a697e1.bin","fig/ex/pike-push-up.bin":"a/pike-push-up.a4a4879957.bin","fig/ex/plank.bin":"a/plank.1e92ec5997.bin","fig/ex/pull-up.bin":"a/pull-up.eec6b18fb5.bin","fig/ex/push-up.bin":"a/push-up.de0da01490.bin","fig/ex/pushdown.bin":"a/pushdown.70623b0e8d.bin","fig/ex/rdl.bin":"a/rdl.9a3fef1872.bin","fig/ex/rear-fly.bin":"a/rear-fly.a2abe7e106.bin","fig/ex/rest.bin":"a/rest.bcef3a0920.bin","fig/ex/shrug.bin":"a/shrug.db8d02b10d.bin","fig/ex/split-squat.bin":"a/split-squat.6c95d68c78.bin","fig/ex/squat.bin":"a/squat.a734417a22.bin","fig/ex/step-calf-raise.bin":"a/step-calf-raise.4c8e571c7f.bin","fig/ex/superman.bin":"a/superman.3c963f4f74.bin","lib/zx.js":"a/zx.1af3e82a6b.js","lib/zx.wasm":"a/zx.98354cd653.wasm"};
+window.BUILD={"n": "4.9", "t": 1798233608625};window.VERSION=(b=>{const d=new Date(b.t),z=x=>String(x).padStart(2,'0');return b.n+', '+d.getDate()+' '+'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')[d.getMonth()]+' '+z(d.getHours())+':'+z(d.getMinutes())})(window.BUILD);
+window.FILES={"fig/figure.bin":"a/figure.45b9eff6ae.bin","fig/hair_t.webp":"a/hair_t.2a9e589e60.webp","fig/mu-d.webp":"a/mu-d.d2792862cc.webp","fig/mu-l.webp":"a/mu-l.b9415dd3ce.webp","fig/op0d.webp":"a/op0d.2ee9f4db7b.webp","fig/op0n.webp":"a/op0n.d5b1ea3a79.webp","fig/op1d.webp":"a/op1d.cb17f2605d.webp","fig/op1n.webp":"a/op1n.fc77999ddf.webp","fig/op2d.webp":"a/op2d.cbe3907fe4.webp","fig/op2n.webp":"a/op2n.a8dfd69c8e.webp","fig/op3d.webp":"a/op3d.0482944b81.webp","fig/op3n.webp":"a/op3n.91d7aaac19.webp","fig/op4d.webp":"a/op4d.ef391c6f71.webp","fig/op4n.webp":"a/op4n.5af1ca7d34.webp","fig/op5d.webp":"a/op5d.1f0067720b.webp","fig/op5n.webp":"a/op5n.e3c00c66da.webp","fig/opl.webp":"a/opl.d3d4319a82.webp","fig/skin_c.webp":"a/skin_c.956546e913.webp","fig/skin_id.png":"a/skin_id.2401645cb8.png","fig/skin_m.webp":"a/skin_m.208d26ee8e.webp","fig/skin_n.webp":"a/skin_n.e43adda31f.webp","fig/th-d.webp":"a/th-d.09e1c8feb2.webp","fig/th-l.webp":"a/th-l.8ad0ae6764.webp","fig/ex/air-squat.bin":"a/air-squat.30563e7564.bin","fig/ex/assisted-pullup.bin":"a/assisted-pullup.9c346a1aa3.bin","fig/ex/back-lunge.bin":"a/back-lunge.f9b73e518a.bin","fig/ex/bb-bench.bin":"a/bb-bench.1d11d5577b.bin","fig/ex/bb-curl.bin":"a/bb-curl.333a402780.bin","fig/ex/bb-press.bin":"a/bb-press.72bbbc6b95.bin","fig/ex/bb-row.bin":"a/bb-row.cc8cc07bcd.bin","fig/ex/cable-crunch.bin":"a/cable-crunch.9fbc59a101.bin","fig/ex/cable-curl.bin":"a/cable-curl.45e1ee997a.bin","fig/ex/cable-fly.bin":"a/cable-fly.8603863496.bin","fig/ex/cable-lateral.bin":"a/cable-lateral.935fd16a68.bin","fig/ex/cable-row.bin":"a/cable-row.7092e9315e.bin","fig/ex/calf-machine.bin":"a/calf-machine.ece11b8b5e.bin","fig/ex/calf-raise.bin":"a/calf-raise.ff63c63c73.bin","fig/ex/case-row.bin":"a/case-row.75ab74d69c.bin","fig/ex/close-push-up.bin":"a/close-push-up.243a0ed712.bin","fig/ex/db-bench.bin":"a/db-bench.6b0629f607.bin","fig/ex/db-lateral.bin":"a/db-lateral.b34b85fe28.bin","fig/ex/db-overhead-ext.bin":"a/db-overhead-ext.d908bc82fc.bin","fig/ex/db-press.bin":"a/db-press.c08bbee88f.bin","fig/ex/db-rdl.bin":"a/db-rdl.8d6961d961.bin","fig/ex/db-row.bin":"a/db-row.e520061806.bin","fig/ex/dip.bin":"a/dip.967f9c6111.bin","fig/ex/f-barbell-deadlift.bin":"a/f-barbell-deadlift.346a3d6ada.bin","fig/ex/f-chin-up.bin":"a/f-chin-up.3994e16b91.bin","fig/ex/f-close-grip-barbell-bench-press.bin":"a/f-close-grip-barbell-bench-press.7976242977.bin","fig/ex/f-crunches.bin":"a/f-crunches.18792f44cf.bin","fig/ex/f-dumbbell-rear-lunge.bin":"a/f-dumbbell-rear-lunge.9c1df0aa66.bin","fig/ex/f-front-barbell-squat.bin":"a/f-front-barbell-squat.5a7573d6d0.bin","fig/ex/f-front-two-dumbbell-raise.bin":"a/f-front-two-dumbbell-raise.959c771ca9.bin","fig/ex/f-goblet-squat.bin":"a/f-goblet-squat.d2bfb792e9.bin","fig/ex/f-good-morning.bin":"a/f-good-morning.6c6ebe4608.bin","fig/ex/f-lying-triceps-press.bin":"a/f-lying-triceps-press.3a5906444e.bin","fig/ex/f-reverse-barbell-curl.bin":"a/f-reverse-barbell-curl.564deadd27.bin","fig/ex/f-sumo-deadlift.bin":"a/f-sumo-deadlift.c0a2f66e20.bin","fig/ex/f-tricep-dumbbell-kickback.bin":"a/f-tricep-dumbbell-kickback.88e4b242fe.bin","fig/ex/f-upright-barbell-row.bin":"a/f-upright-barbell-row.ade56ac039.bin","fig/ex/face-pull.bin":"a/face-pull.66e5282b04.bin","fig/ex/glute-bridge.bin":"a/glute-bridge.690252a6fb.bin","fig/ex/hammer-curl.bin":"a/hammer-curl.1eed63e720.bin","fig/ex/hip-thrust.bin":"a/hip-thrust.071c7c0d89.bin","fig/ex/incline-bb.bin":"a/incline-bb.2935886f48.bin","fig/ex/incline-curl.bin":"a/incline-curl.7b129624cf.bin","fig/ex/incline-db.bin":"a/incline-db.df2f272b51.bin","fig/ex/lat-pulldown.bin":"a/lat-pulldown.70029f1b63.bin","fig/ex/leg-curl.bin":"a/leg-curl.1fd6009598.bin","fig/ex/leg-extension.bin":"a/leg-extension.37efdd2bd6.bin","fig/ex/leg-press.bin":"a/leg-press.1ccce1a9e0.bin","fig/ex/leg-raise.bin":"a/leg-raise.8c81edea36.bin","fig/ex/machine-press.bin":"a/machine-press.d049c659d2.bin","fig/ex/machine-row.bin":"a/machine-row.73804b2a7d.bin","fig/ex/machine-shoulder.bin":"a/machine-shoulder.0c7d7d2c62.bin","fig/ex/overhead-ext.bin":"a/overhead-ext.2c2d89955b.bin","fig/ex/pec-deck.bin":"a/pec-deck.6164a697e1.bin","fig/ex/pike-push-up.bin":"a/pike-push-up.a4a4879957.bin","fig/ex/plank.bin":"a/plank.1e92ec5997.bin","fig/ex/pull-up.bin":"a/pull-up.eec6b18fb5.bin","fig/ex/push-up.bin":"a/push-up.de0da01490.bin","fig/ex/pushdown.bin":"a/pushdown.70623b0e8d.bin","fig/ex/rdl.bin":"a/rdl.9a3fef1872.bin","fig/ex/rear-fly.bin":"a/rear-fly.a2abe7e106.bin","fig/ex/rest.bin":"a/rest.bcef3a0920.bin","fig/ex/shrug.bin":"a/shrug.db8d02b10d.bin","fig/ex/split-squat.bin":"a/split-squat.6c95d68c78.bin","fig/ex/squat.bin":"a/squat.a734417a22.bin","fig/ex/step-calf-raise.bin":"a/step-calf-raise.4c8e571c7f.bin","fig/ex/superman.bin":"a/superman.3c963f4f74.bin","lib/zx.js":"a/zx.1af3e82a6b.js","lib/zx.wasm":"a/zx.98354cd653.wasm"};
 /* Exercise library. Own names, cues and ratings; no third-party text or media.
    m: muscle share per set (1 = direct, 0.5 = helps, as counted in the volume research)
    w: typical working weight (10 reps, 2 in reserve) as a share of body weight, about one year of training
@@ -739,8 +739,8 @@ class Stage{
   // an exercise that comes soon: its file is read and on the graphics chip before anything moves
   async pre(id){const S=await scene(id);if(this.dead||!this.g||this.up.has(id))return;this.up.set(id,this.g.scene(S))}
   // Everything the opening will need is drawn once where nobody sees it, so no picture has to wait for it later. false: not all of it is there yet
-  prime(id){const g=this.g,c=this.cur,M=this.M,cam=this.cam;if(!g||!c||!M||!g.more(['bodyF','hairF','thingF','grain','snow']))return false;const u=id&&this.up.get(id),gl=g.gl,was=[g.form,g.snow,g.fade],
-    one=(form,snow,o,things)=>{g.form=form;g.snow=snow;g.use(o);g.draw({M,cam,things,pulse:.4,floor:o.floor,floorAt:o.S.floorAt})};g.fade=.004;one(.5,1,c,[]);one(1,0,c,[]);if(u&&u!==c){one(1,.5,u,g.gear(u,0,.5));one(1,0,u,g.gear(u,0))}
+  prime(id){const g=this.g,c=this.cur,M=this.M,cam=this.cam;if(!g||!c||!M)return false;const u=id&&this.up.get(id),gl=g.gl,was=[g.form,g.snow,g.fade],
+    one=(form,snow,o,things)=>{g.form=form;g.snow=snow;g.use(o);g.draw({M,cam,things,pulse:.4,floor:o.floor,floorAt:o.S.floorAt})};g.fade=.004;one(1,0,c,[]);if(u&&u!==c)one(1,0,u,g.gear(u,0));
     [g.form,g.snow,g.fade]=was;g.use(c);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);if(gl.fenceSync){this.sync=gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE,0);gl.flush()}return true}
   primed(){const g=this.g;if(!this.sync||!g)return true;const s=g.gl.getSyncParameter(this.sync,g.gl.SYNC_STATUS);if(s!==g.gl.SIGNALED&&s!==0)return false;g.gl.deleteSync(this.sync);this.sync=null;return true}
   setActs(a){MUS.forEach((k,i)=>this.actT[i]=a[k]||0)}
@@ -1177,7 +1177,7 @@ Viewer.prototype={
  start(){if(this.st||this.fail)return!!this.st;try{this.cv=this.own?document.createElement('canvas'):$('#gl');this.st=new Fig.Stage(this.cv,{soft:this.own});light(this.st);
     this.cv.addEventListener('webglcontextlost',e=>{e.preventDefault();this.st=null;if(!this.own){const c=this.cv.cloneNode();this.cv.replaceWith(c)}this.slot=null;setTimeout(restage,300)});return true}catch(e){this.fail=true;return false}},
  // fit: from so far below the top of the big word to so far past the end of its own place, so it never covers the text under it, however low the window is
- rect(){return this.place(this.slot)},
+ rect(){return this.pin||this.place(this.slot)},
  place(s){if(this.own)return[0,0,1,1];if(s._s&&s._s.fit)return room4(s);if(s._s&&s._s.at)return s._s.at;const a=$('#app').getBoundingClientRect(),b=s.getBoundingClientRect(),w=a.width||1,h=a.height||1;return[(b.left-a.left)/w,(b.top-a.top)/h,b.width/w,b.height/h]},
  show(slot){const o=slot?slot._s:null;if(!slot){this.gone=true;return}if(!this.start()){if(!$('.nogl',slot))slot.insertAdjacentHTML('beforeend','<div class="nogl">This browser cannot show the 3D figure.</div>');return}
    this.gone=false;const moved=this.slot!==slot;if(moved){const was=this.cur;this.slot=slot;if(this.own){slot.prepend(this.cv);this.vis=0;this.d.fill(0)}else if(was&&this.vis>.1&&!still()){const r=this.rect();this.d=r.map((v,i)=>was[i]-v).concat(was[4]-(o.zoom||1));this.dv.fill(0)}else{this.d.fill(0);this.dv.fill(0)}}
@@ -1520,56 +1520,78 @@ function wire(box,o){$$('.nh',box).forEach(el=>{let m=null;
 root.Roll={html,wire,end,get held(){return!!(q&&q.held)},busy:()=>!!q,_:{make,draw,lift,set q(c){q=c}}};
 })(window);
 
-;/* The opening: snow in the dark comes together to the man, the day breaks, and the app is there. Firn is old snow that has become firm.
-   First everything it needs is loaded and drawn once unseen. Only then does it start, and while it plays nothing else in the app works. */
+;/* The opening: the app's icon comes alive. In the night the layers of snow rise one after the other, the warm line draws itself into them, the light comes down
+   from the summit, and then the last layer comes: that one is the app. Firn is old snow, layer on layer.
+   Everything that moves is a finished picture that only the graphics chip pushes around, so nothing the app does meanwhile can make it stutter. */
 (function(root){
-const d=document,H=d.documentElement,UI=root.UI,A=root.App,{$}=UI,V=UI.Main;
-const app=()=>$('#app'),still=()=>UI.still(),ease=x=>{x=Math.max(0,Math.min(1,x));return x*x*x*(x*(x*6-15)+10)},out=x=>1-Math.pow(1-Math.max(0,Math.min(1,x)),3),mix=(a,b,t)=>a+(b-a)*t;
-const DAY=()=>UI.theme()==='dark'?.24:1,NIGHT=.09,LONG=3600;let T=0,rate=1,phase='',fast=null,wait=[],run=0;
+const d=document,H=d.documentElement,UI=root.UI,A=root.App,{$,$$}=UI,V=UI.Main;
+const app=()=>$('#app'),still=()=>UI.still(),ease=x=>{x=Math.max(0,Math.min(1,x));return x*x*x*(x*(x*6-15)+10)},mix=(a,b,t)=>a+(b-a)*t;
+const dark=()=>UI.theme()==='dark',DAY=()=>dark()?.24:1,LONG=2600;let rate=1,phase='',fast=null,wait=[],run=0,dw=0,an=[],raf=0,t0=0,T=0,last_=0;
 const tint=()=>{if(root.Site)root.Site.tint()};
-// ---------- how smooth it was on this phone. Too many late pictures: the next one is lighter ----------
-const KEY='firn.open',LV=[{keep:.38},{keep:.17},{keep:0}];let mem={lv:0};try{mem=Object.assign(mem,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}let F=[];
-const lv=()=>LV[Math.max(0,Math.min(2,mem.lv|0))];
-const mark=ms=>{if(phase==='form'||phase==='dawn')F.push(ms)};
+// ---------- how smooth it was on this phone. Too many late pictures: next time he comes in after the last layer, not with it ----------
+const KEY='firn.open';let mem={lv:0};try{mem=Object.assign(mem,JSON.parse(localStorage.getItem(KEY)||'{}'));if(mem.v!==2)mem={lv:0,v:2}}catch(e){mem={lv:0,v:2}}let F=[];
+const mark=()=>{};
 function note(){const L=F;F=[];if(L.length<20)return;const s=[...L].sort((a,b)=>a-b),mid=s[s.length>>1],late=L.filter(x=>x>Math.max(26,mid*1.7)).length;Object.assign(mem,{mid:+mid.toFixed(1),long:Math.round(s[s.length-1]),late,n:L.length});
   // the phone itself holds back (low power): lighter would not help
-  if(mid>29&&mid<37&&late<4){mem.low=1}else{mem.low=0;if((late>4||mid>21)&&mem.lv<2)mem.lv++}try{localStorage.setItem(KEY,JSON.stringify(mem))}catch(e){}}
+  if(mid>29&&mid<37&&late<4){mem.low=1}else{mem.low=0;if((late>6||mid>21)&&mem.lv<1)mem.lv++}try{localStorage.setItem(KEY,JSON.stringify(mem))}catch(e){}}
 const last=()=>mem.n?`${Math.min(120,Math.round(1000/mem.mid))} pictures a second, longest wait ${mem.long} ms`:'Not played yet';
-// ---------- night: the dark room with the word in it. It is there with the first picture of the page, before anything else has loaded ----------
-function night(on){H.classList.toggle('dk',on);tint()}
+// ---------- night: it is there with the first picture of the page, before anything else has loaded ----------
+function night(on){H.classList.toggle('dk',on);if(!on)H.classList.remove('lt1','first','calm');tint()}
 const isNight=()=>H.classList.contains('dk');
 function free(){run=0;const L=wait;wait=[];L.forEach(f=>setTimeout(f,350))}
-function stop(){note();V.fx=null;const s=V.st;if(s){s.form=1;s.snow=0;s.day=DAY();if(s.g)s.g.keep=0}phase='';if(fast){d.removeEventListener('pointerdown',fast,true);fast=null}free()}
-// the page comes in from its edges while the light comes up
-function arrive(){const a=app();a.classList.remove('opening');a.classList.add('arrive');setTimeout(()=>a.classList.remove('arrive'),1500)}
-// Everything ready: files read, on the graphics chip, every kind of drawing done once. Then go() with the next picture.
-function ready(ex,go,late){const t0=performance.now();let k=0,pre=null,calm=0;V.fx=(dt,s)=>{s.form=-.34;s.snow=0;s.day=NIGHT};
-  const look=()=>{if(phase!=='wait')return;const s=V.st;if(V.fail||performance.now()-t0>LONG){late();return}requestAnimationFrame(look);if(!s||!s.ready)return;s.form=-.34;s.snow=0;
+function stop(){cancelAnimationFrame(raf);raf=0;note();V.fx=null;V.hid=false;V.pin=null;const s=V.st;if(s){s.form=1;s.snow=0;s.day=DAY()}for(const a of an)try{a.cancel()}catch(e){}an=[];app().classList.remove('opening','rise');$$('#open .hl,#ground>.ob').forEach(x=>x.remove());dw=0;phase='';if(fast){d.removeEventListener('pointerdown',fast,true);fast=null}free()}
+
+// ---------- the whole film: what, from when, how long, how, and from where to where (y in points of a 402 wide screen, h in heights of the app, x in its own width) ----------
+const OUT=[.16,.84,.24,1],LINE=[.5,0,.22,1],SOFT=[.4,0,.4,1],RISE=[.5,0,.18,1],SINK=[.56,0,.3,1],LIN=[0,0,1,1];
+const PATH=[[0.0,458.9],[16.75,452.6],[33.5,448.7],[50.25,447.6],[67.0,448.5],[83.75,449.4],[100.5,447.8],[117.25,441.4],[134.0,428.4],[150.75,409.4],[167.5,385.2],[184.25,358.4],[201.0,332.7],[217.75,312.4],[234.5,304.8],[251.25,314.8],[268.0,334.7],[284.75,360.6],[301.5,387.6],[318.25,413.4],[335.0,436.1],[351.75,454.6],[368.5,468.9],[385.25,478.5],[402.0,484.6]];
+const GO=1420,LEN=1200,END=GO+LEN,FAR=1.24;     // when the last layer starts to come, how long it takes
+function build(dk,stay){const L=dk?[.62,.5,.42,.36,.3,.26]:[1,1,1,1,1,1];
+  const f=[['.ol5',0,1100,OUT,{y:[26,0]}],['.ol4',0,1100,OUT,{y:[54,0]}],['.ol3',30,1100,OUT,{y:[150,0],sy:[.72,1]}],['.ol2',100,1150,OUT,{y:[250,0],sy:[.62,1]}],['.ol1',170,1200,OUT,{y:[350,0],sy:[.52,1]}],['.ol0',240,1250,OUT,{y:[440,0],sy:[.46,1]}],
+   ['.olw',620,860,LINE,{x:[-100,0]}],['.oli',620,860,LINE,{x:[100,0]}],['.otp',620,860,LINE,{p:PATH}],['.otp i',620,860,LIN,{o:[0,1,1,1,0]}]];
+  if(!stay)f.push(['.osd',900,900,SOFT,{o:[0,dk?.40:1]}],...L.map((o,i)=>['.ol'+i+' .oid',980+i*85,620,SOFT,{o:[0,o]}]));return f}
+// the last layer. on: what of the app comes with it
+const rise=(at,on)=>[['.os',at,LEN,RISE,{h:[0,-.17]}],...['#ground','#crest'].map(s=>[s,at,LEN,RISE,{h:[FAR,0]}]),['#crest svg',at,LEN,RISE,{sy:[1,.3]}],['#gl',at,LEN,RISE,{h:[FAR+.09,0]}],['#ground .word',at,LEN,RISE,{y:[90,0]}],
+  ...on.map(s=>[s,at,LEN,RISE,{h:[FAR+.05,0]}]),['#view .slab',at,LEN,RISE,{y:[70,0]}],...on[0]==='#view'?[['.late',at+760,560,OUT,{o:[0,1],y:[64,0]}],['#eb',at+760,560,OUT,{o:[0,1]}]]:[]];   // the menu bar and what lies behind it belong to the app, never to the setup
+const sink=[...['#ground','#crest'].map(s=>[s,0,700,SINK,{h:[0,FAR]}]),['#crest svg',0,700,SINK,{sy:[.3,1]}],['#gl',0,700,SINK,{h:[0,FAR+.09]}],['.os',0,700,SINK,{h:[-.17,0]}]];
+const css=(p,i,k,h)=>{const o={},tr=[],v=a=>a[i];if(p.p)tr.push(`translate3d(${(p.p[i][0]*k).toFixed(2)}px,${(p.p[i][1]*k).toFixed(2)}px,0)`);if(p.y)tr.push(`translate3d(0,${(v(p.y)*k).toFixed(2)}px,0)`);if(p.h)tr.push(`translate3d(0,${(v(p.h)*h).toFixed(2)}px,0)`);if(p.x)tr.push(`translate3d(${v(p.x)}%,0,0)`);if(p.sy)tr.push(`scale3d(1,${v(p.sy)},1)`);if(tr.length)o.transform=tr.join(' ');if(p.o)o.opacity=v(p.o);return o};
+function play(L){const a=app(),k=a.clientWidth/402,h=a.clientHeight;for(const[q,from,dur,e,p]of L){const n=(p.p||p.o||p.y||p.h||p.x||p.sy).length;for(const el of q[0]==='.'&&q!=='.late'?$$('#open '+q):$$(q)){if(!el.animate)continue;const x=el.animate(Array.from({length:n},(_,i)=>css(p,i,k,h)),{delay:from,duration:dur,easing:`cubic-bezier(${e})`,fill:'both'});if(rate!==1)x.playbackRate=rate;an.push(x)}}}
+const quick=()=>{rate=3.4;for(const a of an)try{a.updatePlaybackRate?a.updatePlaybackRate(rate):a.playbackRate=rate}catch(e){}};
+// one clock beside the film: it lets him in with the last layer and ends it all
+function clock(marks,end){t0=0;T=0;const f=t=>{if(!phase)return;raf=requestAnimationFrame(f);const dt=t0?t-t0:0;t0=t;if(dt>0&&phase==='play')F.push(dt);T+=Math.min(dt,120)*rate;while(marks.length&&T>=marks[0][0])marks.shift()[1]();if(T>=end[0]){cancelAnimationFrame(raf);raf=0;end[1]()}};raf=requestAnimationFrame(f)}
+
+// the strip behind the clock takes the colour of the last layer while its edge goes past the top
+const strip=at=>[1,2,3,4,5,6,7,8].map(i=>[at+LEN*(.59+.022*i),()=>{if(root.Site&&root.Site.strip)root.Site.strip(ease(i/8))}]);
+// Everything ready: the pictures read, he and the exercise of today on the graphics chip and drawn once. If he takes too long it plays without him.
+function ready(ex,go){const s0=performance.now();let k=0,pre=null,calm=0,img=0;Promise.all($$('#open img').map(i=>i.decode?i.decode().catch(()=>{}):0)).then(()=>{img=1});V.fx=(dt,s)=>{s.fade=0};
+  const look=()=>{if(phase!=='wait')return;const s=V.st,late=performance.now()-s0>LONG;if(img&&(V.fail||late)){phase='go';go(null);return}requestAnimationFrame(look);if(!img||!s||!s.ready)return;
     if(!pre){pre=1;const L=(ex||[]).filter(Boolean);if(s.pre&&L.length)Promise.all(L.map(x=>s.pre(x).catch(()=>{}))).then(()=>{pre=2});else pre=2;return}
     if(pre<2)return;if(!k){if(!s.prime||s.prime((ex||[])[0]))k=1;return}if(s.primed&&!s.primed())return;if(++calm<3)return;phase='go';go(s)};
   requestAnimationFrame(look)}
+// from here the last layer is on its way
+const lift=s=>{V.hid=false;V.vis=1;if(s)s.born=-1e9;const w=mem.lv>0;let k=0;V.fx=(dt,s)=>{k+=dt*rate;s.day=mix(DAY()*.45,DAY(),ease((k-.4)/.75));if(w)s.fade=0}};
+const land=()=>{const w=mem.lv>0;night(false);stop();if(w)V.vis=0;UI.restage()};
+const late=on=>$$('#tabs,#mini,#dock,#view .turn').forEach(e=>e.classList.toggle('late',on));
 
 // ---------- every start of the app ----------
-function day(){if(!isNight())return;const a=app();if(still()||A.S.active||d.hidden){night(false);return}
-  a.classList.add('opening');const el=$('#open [data-stage]'),v=$('#view [data-stage]'),o=v&&v._s,first=o&&(o.cycle?o.cycle[o.ci||0]:o.ex),e=first&&root.GYM.byId[first];
-  el._s={acts:{},yaw:-24,at:[0,.115,1,.60],zoom:.95};UI.hold(el);T=0;rate=1;phase='wait';run=1;F=[];
-  const leave=()=>{if(phase!=='wait')return;phase='late';UI.hold(null);night(false);arrive();stop();UI.restage()};
-  fast=()=>{rate=3.2;if(phase==='wait')leave()};d.addEventListener('pointerdown',fast,true);
-  ready([e&&UI.figId(e)],s=>{phase='form';V.vis=1;s.born=-1e9;V.last=performance.now();if(s.g)s.g.keep=lv().keep;V.fx=step},leave);
-  setTimeout(()=>{if(phase&&phase!=='late'){UI.hold(null);night(false);a.classList.remove('opening');stop();UI.restage()}},LONG+5000)}
-// the light comes first, the man's way to the exercise of today a moment later: never everything in the same picture
-let turned=0,away=0;function step(dt,s){dt=Math.min(dt,.034);T+=dt*rate;const plain=!lv().keep;
-  s.snow=T<1.5?out(T/.5)*.9:Math.max(0,.9-(T-1.5)/1.1);
-  if(phase==='form'){const f=T/1.65;s.form=plain?1:Math.min(1,mix(-.32,1.001,out(f*.9)*.55+ease(f)*.45));s.day=NIGHT;V.tw=null;V.vy=0;s.yaw=-24-Fig.yaw('rest')-46*(1-out(T/1.9));if(V.o)V.o.zoom=mix(.74,.95,ease(T/1.7));
-    if(s.form>=1&&(!plain||T>1.1)){phase='dawn';turned=T;away=0;night(false);arrive()}}
-  else{const k=(T-turned)/.95;s.day=mix(NIGHT,DAY(),ease(k));if(!away&&T-turned>.10){away=1;UI.hold(null);UI.restage()}if(k>=1&&s.snow<=0){if(!away)UI.hold(null);stop()}}}
+function day(){if(!isNight())return;H.classList.remove('first');const a=app();if(still()||A.S.active||d.hidden||!a.animate){night(false);return}
+  a.classList.add('opening');const v=$('#view [data-stage]'),o=v&&v._s,first=o&&(o.cycle?o.cycle[o.ci||0]:o.ex),e=first&&root.GYM.byId[first];rate=1;phase='wait';run=1;F=[];
+  fast=quick;d.addEventListener('pointerdown',fast,true);
+  ready([e&&UI.figId(e)],s=>{if(phase!=='go')return;phase='play';if(s&&V.slot)V.pin=V.rect();late(true);H.classList.add('lt1');a.classList.add('rise');play([...build(dark()),...rise(GO,['#view'])]);clock([[GO+40,()=>lift(s)],...strip(GO)],[END+180,()=>{late(false);land()}])});
+  setTimeout(()=>{if(phase==='wait'||phase==='go'){late(false);land()}},LONG+4000)}
 
-// ---------- the very first page: the same, but the night stays until you go on ----------
-function first(){night(true);T=0;phase='wait';run=1;if(still()){phase='stay';run=0;V.fx=(dt,s)=>{s.day=NIGHT;s.snow=0;s.form=1};return}
-  const go=s=>{phase='first';T=0;s.born=-1e9;V.vis=1;if(s.g)s.g.keep=lv().keep||.17;V.fx=(dt,s)=>{T+=Math.min(dt,.034);const f=T/2.3;s.form=Math.min(1,mix(-.32,1.001,out(f*.9)*.55+ease(f)*.45));s.day=NIGHT;s.snow=out(T/1.2)*.95;if(s.form>=1&&phase==='first'){phase='stay';free()}}};
-  ready(['incline-db'],go,()=>{phase='stay';free();V.fx=(dt,s)=>{s.day=NIGHT;s.form=1;s.snow=.95}})}
-function dawn(){if(!isNight()&&!phase)return;night(false);const from=V.st?V.st.day:NIGHT,sn=V.st?V.st.snow:0;let k=0;phase='light';if(run)free();if(still()){stop();return}V.fx=(dt,s)=>{k+=dt/1.1;s.form=s.form<0?1:Math.min(1,s.form+dt*1.6);s.day=mix(from,DAY(),ease(k));s.snow=Math.max(0,sn*(1-k*.8));if(k>=1.3&&s.form>=1)stop()}}
-root.Opening={day,first,dawn,night,stop,mark,last,then(f){if(run)wait.push(f);else f()},get phase(){return phase},get run(){return!!run},get on(){return!!phase}};
+// ---------- the very first page: the same night, but the last layer waits until you go on ----------
+function first(){const cut=dw,back=!isNight();if(cut)stop();H.classList.add('first');night(true);if(phase){H.classList.add('lt1');return}
+  if(cut||still()||!app().animate){phase='stay';run=0;H.classList.add('lt1','calm');return}
+  phase='wait';run=1;rate=1;const stay=()=>{$$('#ground>.ob').forEach(x=>x.remove());phase='stay';app().classList.remove('rise');free()};
+  // from the next page back to here: the last layer goes down again and there it still is
+  if(back){phase='play';app().classList.add('rise');const p=$('#onb .ob2');if(p)$('#ground').append(p.cloneNode(true));if(V.st&&V.slot)V.pin=V.rect();play([...build(dark(),1).map(x=>[x[0],-3000,...x.slice(2)]),...sink]);clock([[260,()=>H.classList.add('lt1')]],[720,()=>{V.pin=null;stay()}]);return}
+  V.fx=(dt,s)=>{s.fade=0};ready(['incline-db'],()=>{phase='play';H.classList.add('lt1');play(build(dark(),1));clock([],[1500,()=>{note();stay()}])})}
+function dawn(){if(!isNight()&&!phase)return;cancelAnimationFrame(raf);raf=0;if(run)free();if(still()||!app().animate){night(false);stop();return}
+  // the words of the first page go with the mountain
+  const a=app(),t=$('#onb .hlt'),r=t&&t.getBoundingClientRect(),b=a.getBoundingClientRect();if(t){const x=d.createElement('div');x.className='hl';const c=t.cloneNode(true);c.style.top=(r.top-b.top).toFixed(1)+'px';x.append(c);$('#open .os').append(x)}
+  phase='dawn';rate=1;run=dw=1;a.classList.add('rise');V.fx=(dt,s)=>{s.fade=0};requestAnimationFrame(()=>{if(phase!=='dawn')return;phase='play';const o=$('#onb'),in_=!o.hidden&&!o.classList.contains('off');late(!in_);if(V.st&&V.slot)V.pin=V.rect();
+    if(!an.length)play(build(dark(),1).map(x=>[x[0],-3000,...x.slice(2)]));play(rise(0,[in_?'#onb':'#view']));clock([[30,()=>lift(V.st)],...strip(0)],[LEN+(in_?0:180),()=>{late(false);land()}])})}
+root.Opening={day,first,dawn,night,stop,mark,last,film:{build,rise,css,GO,END,LIN},then(f){if(run)wait.push(f);else f()},get phase(){return phase},get run(){return!!run},get on(){return!!phase}};
 })(window);
 
 ;/* One way to move along every line. Press: the line itself grows under the finger, nothing lies on top of it. Move: the swell follows, a bead stretches with its speed,
@@ -2660,8 +2682,12 @@ addEventListener('pointerdown',()=>{touched=true},{capture:true,passive:true});
 
 // ---------- the strip behind the clock has the colour of the room ----------
 let last='';
-function tint(){const r=$('#bar-tint');if(!r)return;const m=(getComputedStyle(r).backgroundColor.match(/[\d.]+/g)||[]).map(Number);if(m.length<3)return;const k=/^color/.test(getComputedStyle(r).backgroundColor)?255:1,c='#'+m.slice(0,3).map(v=>Math.round(Math.max(0,Math.min(255,v*k))).toString(16).padStart(2,'0')).join('');
-  if(c===last)return;last=c;d.querySelectorAll('meta[name=theme-color]').forEach(x=>x.remove());const t=d.createElement('meta');t.name='theme-color';t.content=c;d.head.append(t);H.style.backgroundColor=c;d.body.style.backgroundColor=c;try{localStorage.setItem('firn.bar',c)}catch(e){}}
+const rgb=c=>{const m=(c.match(/[\d.]+/g)||[]).map(Number);return m.length<3?null:m.slice(0,3).map(v=>Math.max(0,Math.min(255,v*(/^color/.test(c)?255:1))))},hex=m=>'#'+m.map(v=>Math.round(v).toString(16).padStart(2,'0')).join('');
+function tint(){const r=$('#bar-tint'),m=r&&rgb(getComputedStyle(r).backgroundColor);if(m)put(hex(m),1)}
+// the opening: from the colour of the night (0) to the colour of the page (1)
+function strip(p){const r=$('#crest .cf'),m=r&&rgb(getComputedStyle(r).fill);if(m)put(hex(m.map((v,i)=>[11,38,49][i]+(v-[11,38,49][i])*p)))}
+function put(c,keep){
+  if(c===last)return;last=c;d.querySelectorAll('meta[name=theme-color]').forEach(x=>x.remove());const t=d.createElement('meta');t.name='theme-color';t.content=c;d.head.append(t);H.style.backgroundColor=c;d.body.style.backgroundColor=c;if(keep)try{localStorage.setItem('firn.bar',c)}catch(e){}}
 // Some iOS versions already start the page below the clock and still report its height as free space on top. Then nothing is added twice.
 function fit(){if(!app)return;const p=d.createElement('div');p.style.cssText='position:fixed;top:0;height:env(safe-area-inset-top,0px);width:1px;visibility:hidden';d.body.append(p);const top=p.offsetHeight;p.remove();const tall=Math.max(screen.width,screen.height),up=innerHeight>=innerWidth;H.classList.toggle('cut',up&&top>10&&tall-innerHeight>=top-6)}
 addEventListener('resize',fit);
@@ -2700,7 +2726,7 @@ const fps=()=>{const m=root.UI&&root.UI.Main,t=m&&m.ms;return t?`${Math.min(120,
 const rows=()=>`<div class="r" style="min-height:56px"><span class="f">Version</span><span class="m n">${root.VERSION||''}</span></div><div class="r" style="min-height:56px"><span class="f">Without internet</span><span class="m" data-off>${off()}</span></div><div class="r" style="min-height:56px"><span class="f">3D figure</span><span class="m n">${fps()}</span></div>${root.Opening&&root.Opening.last?`<div class="r" style="min-height:56px"><span class="f">Opening</span><span class="m n">${root.Opening.last()}</span></div>`:''}<button class="r" data-p="upd" style="min-height:56px"><span class="f">${fresh?'Load the new version':'Look for a new version'}</span></button>`;
 function show(){const x=$('[data-off]');if(x)x.textContent=off()}
 async function update(){if(fresh)return apply();const t=root.UI.toast;t('Looking');const y=await check();if(!y)setTimeout(()=>{if(!fresh)t('You have the newest version')},900)}
-root.Site={start,tint,rows,update,app,offer,apply,get fresh(){return fresh}};
+root.Site={start,tint,strip,rows,update,app,offer,apply,get fresh(){return fresh}};
 })(window);
 
 ;/* Profiles, the copy of everything in Supabase, friends and the line to the coach. The app works fully without any of it. */
