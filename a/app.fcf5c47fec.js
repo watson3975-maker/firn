@@ -1,4 +1,4 @@
-window.BUILD={"n": "4.2", "t": 1798208403628};window.VERSION=(b=>{const d=new Date(b.t),z=x=>String(x).padStart(2,'0');return b.n+', '+d.getDate()+' '+'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')[d.getMonth()]+' '+z(d.getHours())+':'+z(d.getMinutes())})(window.BUILD);
+window.BUILD={"n": "4.3", "t": 1798208988406};window.VERSION=(b=>{const d=new Date(b.t),z=x=>String(x).padStart(2,'0');return b.n+', '+d.getDate()+' '+'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')[d.getMonth()]+' '+z(d.getHours())+':'+z(d.getMinutes())})(window.BUILD);
 window.FILES={"fig/figure.bin":"a/figure.46f0325c6b.bin","fig/mu-d.webp":"a/mu-d.2f40ba3ca7.webp","fig/mu-l.webp":"a/mu-l.4b493764bc.webp","fig/skin_c.webp":"a/skin_c.2bc60bd1c2.webp","fig/skin_id.png":"a/skin_id.2401645cb8.png","fig/skin_m.webp":"a/skin_m.ba2e00c3a5.webp","fig/skin_n.webp":"a/skin_n.e43adda31f.webp","fig/th-d.webp":"a/th-d.5155e9133f.webp","fig/th-l.webp":"a/th-l.cb350a1709.webp","fig/ex/air-squat.bin":"a/air-squat.036dcb4bda.bin","fig/ex/assisted-pullup.bin":"a/assisted-pullup.292ba94fbd.bin","fig/ex/back-lunge.bin":"a/back-lunge.3249647795.bin","fig/ex/bb-bench.bin":"a/bb-bench.5f66cfde7e.bin","fig/ex/bb-curl.bin":"a/bb-curl.ad76d1a701.bin","fig/ex/bb-press.bin":"a/bb-press.34cd1f16e8.bin","fig/ex/bb-row.bin":"a/bb-row.5927dfa4e8.bin","fig/ex/cable-crunch.bin":"a/cable-crunch.a9337e1fd4.bin","fig/ex/cable-curl.bin":"a/cable-curl.8555389497.bin","fig/ex/cable-fly.bin":"a/cable-fly.eaf8bffcde.bin","fig/ex/cable-lateral.bin":"a/cable-lateral.53686efb54.bin","fig/ex/cable-row.bin":"a/cable-row.d6e7bcfb37.bin","fig/ex/calf-machine.bin":"a/calf-machine.b20cb27cdc.bin","fig/ex/calf-raise.bin":"a/calf-raise.14a2d7906f.bin","fig/ex/case-row.bin":"a/case-row.a4a3e626de.bin","fig/ex/close-push-up.bin":"a/close-push-up.76b1ff99cb.bin","fig/ex/db-bench.bin":"a/db-bench.e94723189e.bin","fig/ex/db-lateral.bin":"a/db-lateral.940e7533fe.bin","fig/ex/db-overhead-ext.bin":"a/db-overhead-ext.7e774749d0.bin","fig/ex/db-press.bin":"a/db-press.16b0862175.bin","fig/ex/db-rdl.bin":"a/db-rdl.b8b39e5b8f.bin","fig/ex/db-row.bin":"a/db-row.2324bed7d9.bin","fig/ex/dip.bin":"a/dip.e48881894e.bin","fig/ex/f-barbell-deadlift.bin":"a/f-barbell-deadlift.686ff82bc9.bin","fig/ex/f-chin-up.bin":"a/f-chin-up.9d708cca85.bin","fig/ex/f-close-grip-barbell-bench-press.bin":"a/f-close-grip-barbell-bench-press.0ecd208faa.bin","fig/ex/f-crunches.bin":"a/f-crunches.8dabd8ae67.bin","fig/ex/f-dumbbell-rear-lunge.bin":"a/f-dumbbell-rear-lunge.fde855848f.bin","fig/ex/f-front-barbell-squat.bin":"a/f-front-barbell-squat.b2092cf2f3.bin","fig/ex/f-front-two-dumbbell-raise.bin":"a/f-front-two-dumbbell-raise.3ce5246561.bin","fig/ex/f-goblet-squat.bin":"a/f-goblet-squat.f7dde1ac67.bin","fig/ex/f-good-morning.bin":"a/f-good-morning.70f87620e6.bin","fig/ex/f-lying-triceps-press.bin":"a/f-lying-triceps-press.0a953fadf4.bin","fig/ex/f-reverse-barbell-curl.bin":"a/f-reverse-barbell-curl.1bedce85bd.bin","fig/ex/f-sumo-deadlift.bin":"a/f-sumo-deadlift.88d2bc2d7a.bin","fig/ex/f-tricep-dumbbell-kickback.bin":"a/f-tricep-dumbbell-kickback.a62e5fe023.bin","fig/ex/f-upright-barbell-row.bin":"a/f-upright-barbell-row.03bfe37572.bin","fig/ex/face-pull.bin":"a/face-pull.e65489f068.bin","fig/ex/glute-bridge.bin":"a/glute-bridge.9d57f1e50e.bin","fig/ex/hammer-curl.bin":"a/hammer-curl.e9f4a65a63.bin","fig/ex/hip-thrust.bin":"a/hip-thrust.9048279439.bin","fig/ex/incline-bb.bin":"a/incline-bb.7aae9c21f3.bin","fig/ex/incline-curl.bin":"a/incline-curl.ee48fb09dc.bin","fig/ex/incline-db.bin":"a/incline-db.d4746b43c8.bin","fig/ex/lat-pulldown.bin":"a/lat-pulldown.7328e75dbe.bin","fig/ex/leg-curl.bin":"a/leg-curl.3f5012f316.bin","fig/ex/leg-extension.bin":"a/leg-extension.664f7a4aef.bin","fig/ex/leg-press.bin":"a/leg-press.d4445fafa9.bin","fig/ex/leg-raise.bin":"a/leg-raise.e996ac08f8.bin","fig/ex/machine-press.bin":"a/machine-press.2b0b6446d8.bin","fig/ex/machine-row.bin":"a/machine-row.1a992957a6.bin","fig/ex/machine-shoulder.bin":"a/machine-shoulder.f793f7ea35.bin","fig/ex/overhead-ext.bin":"a/overhead-ext.99d3cc6201.bin","fig/ex/pec-deck.bin":"a/pec-deck.c1d7e13ae8.bin","fig/ex/pike-push-up.bin":"a/pike-push-up.b9482a59fb.bin","fig/ex/plank.bin":"a/plank.ba81b00f9a.bin","fig/ex/pull-up.bin":"a/pull-up.47b64ebdde.bin","fig/ex/push-up.bin":"a/push-up.2f581e9f53.bin","fig/ex/pushdown.bin":"a/pushdown.6481f662a6.bin","fig/ex/rdl.bin":"a/rdl.e9b154d402.bin","fig/ex/rear-fly.bin":"a/rear-fly.f2eb6efc28.bin","fig/ex/rest.bin":"a/rest.37ddb945af.bin","fig/ex/shrug.bin":"a/shrug.b07b7c1b8f.bin","fig/ex/split-squat.bin":"a/split-squat.aebde0e028.bin","fig/ex/squat.bin":"a/squat.67a7f26ba5.bin","fig/ex/step-calf-raise.bin":"a/step-calf-raise.65b757e1e8.bin","fig/ex/superman.bin":"a/superman.b7f92dc50b.bin","lib/zx.js":"a/zx.1af3e82a6b.js","lib/zx.wasm":"a/zx.98354cd653.wasm"};
 /* Exercise library. Own names, cues and ratings; no third-party text or media.
    m: muscle share per set (1 = direct, 0.5 = helps, as counted in the volume research)
@@ -1232,7 +1232,7 @@ function room(name,t=''){const g=$('#ground');if(!g)return;const on=$('.rm.on',g
 // the figure stays where it is and steps back a little while the page slides over it
 function pose(v){const y=Math.max(0,v.scrollTop),c=v._g||(v._g={s:$('.slab',v),top:($('.slab',v)||{offsetTop:0}).offsetTop}),top=c.top,k=c.s&&!still()?Math.min(y,top):0;return{hid:top>60&&y>top-34,gy:-k*.30,go:k&&top?1-.55*k/top:1,wy:-k*.52,edge:top>60&&y>top-46,y,top}}
 function wear(q){const g=$('#gl'),w=$('.word:not(.old):not(.nx)');Main.hid=q.hid;if(g){g.style.transform=q.gy?`translate3d(0,${q.gy.toFixed(1)}px,0)`:'';g.style.opacity=q.go<1?q.go.toFixed(3):''}if(w)w.style.transform=q.wx||q.wy?`translate3d(${(q.wx||0).toFixed(1)}px,${q.wy.toFixed(1)}px,0)`:'';const e=$('#et');if(e)e.classList.toggle('on',!!q.edge)}
-function glide(v){wear(layer()===v?pose(v):{hid:false,gy:0,go:1,wy:0,edge:false});const f=root.Workout&&root.Workout.float;if(f)f(layer()===v&&pose(v).hid);root.Dock.sync(v)}
+function glide(v){wear(layer()===v?pose(v):{hid:false,gy:0,go:1,wy:0,edge:false});const f=root.Workout&&root.Workout.float;if(f)f(layer()===v&&pose(v).hid)}
 const layer=()=>['#onb','#wo','#view'].map(s=>$(s)).find(x=>!x.hidden&&!x.classList.contains('off'));
 let held=null;const hold_=s=>{held=s;if(s)restage()};
 function restage(closing){if(held){if(closing!==true){Main.paused=0;Main.show(held)}return}const S=$$('#sheets>.sheet:not(.out)'),full=S.some(s=>s.classList.contains('full'));let p=null;for(let i=S.length-1;i>=0;i--){p=$$('[data-stage]',S[i]).find(x=>x._s);if(p||S[i].classList.contains('full'))break}
@@ -1431,55 +1431,21 @@ let ln=null;
 function lane(at,up){const row=$('#tabs .bar');if(!row)return;if(at===null){if(!ln)return;const q=ln;ln=null;if(g===q){q.down=false;const i=chosen(q.B);q.at=i<0?q.at:i;q.tx=q.R[q.at].c;run()}return}
   if(!ln||g!==ln){end();ln=g=make(row,$$(':scope>button',row));ln.led=true}const q=ln,i=clamp(Math.floor(at),0,q.R.length-2),f=clamp(at-i,-.2,1.2);q.tx=q.x=mix(q.R[i].c,q.R[i+1].c,f);q.v=0;q.L+=(clamp(up,0,1)-q.L)*.22;q.Lv=0;q.S=0;place(q)}
 // a choice that changes by itself: the plate flows over to it, flat, without lifting off. Call it before the choice is marked
-function flow(row,b){if(still()||!b||root.Dock.flying(row))return;if(g&&(g.row!==row||g.down))return;const B=$$(':scope>button',row),i=B.indexOf(b);if(i<0||B.length<2||row.scrollWidth>row.clientWidth+24)return;if(!g){g=make(row,B);g.calm=1;place(g)}g.at=i;g.tx=g.R[i].c;run()}
+function flow(row,b){if(still()||!b)return;if(g&&(g.row!==row||g.down))return;const B=$$(':scope>button',row),i=B.indexOf(b);if(i<0||B.length<2||row.scrollWidth>row.clientWidth+24)return;if(!g){g=make(row,B);g.calm=1;place(g)}g.at=i;g.tx=g.R[i].c;run()}
 function init(){const a=$('#app');a.addEventListener('pointerdown',down);a.addEventListener('pointermove',move,{passive:true});a.addEventListener('pointerup',up);a.addEventListener('pointercancel',up);a.addEventListener('click',click,true)}
 root.Liquid={init,end,lane,flow,on:row=>!!g&&g.row===row,busy:()=>!!g,make,place,step};
 })(window);
 
-;/* The row of choices of a page stays in reach. When its place scrolls out at the top it lets go: the glass gathers into a drop around the chosen word, flows down,
-   lands on the menu bar, gives a little and spreads out again. When its place comes back into view it flows back up. It can be turned around at any moment.
-   At home the row is a plain part of the page and scrolls with it; only on the way and below it lives in a layer of its own.
-   A row whose place would be down there anyway stays there from the start (data-stay). */
+;/* The row of choices of a page lives above the menu bar, always at the same place, while the page scrolls behind it. A page writes its row into a .slot;
+   here it moves into a layer of its own. Changing pages lets the new one rise out of the menu bar, a swipe takes both along. */
 (function(root){
-const {$,$$,still}=root.UI,clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),mix=(a,b,t)=>a+(b-a)*t;
-const GAP=10,BAR=64,all=new Set();let raf=0,last=0;
-const app=()=>$('#app'),box=()=>$('#dock'),px=(e,k)=>parseFloat(getComputedStyle(e)[k])||12;
-
-// where it lives in the page and where it rests below
-function measure(d){let x=0,y=0;for(let e=d.slot;e&&e!==d.v;e=e.offsetParent){x+=e.offsetLeft;y+=e.offsetTop}const a=app(),W=a.clientWidth;d.top=y;d.x0=x;d.w0=d.slot.offsetWidth;d.h=d.slot.offsetHeight||50;d.w1=Math.min(W-32,404);d.x1=(W-d.w1)/2;d.st=px(box(),'paddingTop');d.y1=a.clientHeight-px($('#tabs'),'paddingBottom')-BAR-GAP-d.h;d.m=true}
-// the chosen word, which the drop holds on the way
-function word(d){const b=$('[aria-selected=true]',d.row)||d.row.firstElementChild;if(!b)return;d.cw=b.offsetWidth+8;d.cc=b.offsetLeft+b.offsetWidth/2-d.row.scrollLeft}
-const put=(d,to)=>{const s=d.row.scrollLeft;to.append(d.el);if(s)d.row.scrollLeft=s};
-
-function leave(d){if(d.out)return;if(root.Liquid.on(d.row))root.Liquid.end();if(!d.m)measure(d);word(d);d.c=d.cc;d.out=true;all.add(d);put(d,box());d.el.classList.add('fly')}
-function home(d){d.out=false;all.delete(d);const e=d.el;e.classList.remove('fly','flo','off','come');e.style.cssText=d.row.style.cssText='';put(d,d.slot)}
-function rest(d){d.go=false;d.p=1;d.pv=d.g=d.gv=0;const e=d.el;e.classList.remove('flo');d.row.style.cssText='';e.style.cssText=`width:${d.w1}px;height:${d.h}px;transform:translate3d(${(d.x1+d.dx).toFixed(1)}px,${d.y1.toFixed(1)}px,0)`}
-
-function draw(d){const p=d.p,q=clamp(p,0,1),g=clamp(d.g,-.04,1),y0=Math.max(d.top-d.v.scrollTop,-d.h-8),W=mix(d.w0,d.w1,q),S=clamp(Math.abs(d.pv)/3.9,0,1)*clamp(d.g,0,1),far=Math.abs(d.y1-y0);
-  const o=p>1?Math.min(9,(p-1)*far):0,cw=Math.min(W,d.cw)*(1-.07*S),l=mix(0,clamp(d.c-cw/2,0,W-cw),g),w=mix(W,cw,g)+o*1.4,h=d.h*(1+.20*S)-o*.8,x=mix(d.x0,d.x1,q)+l-o*.7+d.dx,y=o?d.y1+d.h+o*.35-h:mix(y0,d.y1,p)+(d.h-h)/2;
-  d.el.style.cssText=`width:${w.toFixed(2)}px;height:${h.toFixed(2)}px;transform:translate3d(${x.toFixed(2)}px,${y.toFixed(2)}px,0);--o:${clamp(1-g*1.5,0,1).toFixed(3)};--p:${q.toFixed(3)}`;
-  d.row.style.cssText=`width:${W.toFixed(2)}px;transform:translate3d(${(o*.7-l).toFixed(2)}px,${((h-d.h)/2).toFixed(2)}px,0)`}
-const spring=(d,x,v,to,w,z,t)=>{d[v]+=((to-d[x])*w*w-2*z*w*d[v])*t;d[x]+=d[v]*t};
-function step(d,dt){word(d);const way=Math.abs(d.to-d.p);for(let i=0;i<4;i++){const t=dt/4;spring(d,'p','pv',d.to,9.4,.81,t);spring(d,'g','gv',way>.24?1:0,way>.24?21:13,way>.24?.9:.70,t);d.c+=(d.cc-d.c)*Math.min(1,t*16)}}
-function tick(t){raf=0;const dt=clamp((t-last)/1000,.004,.032);last=t;let on=false;for(const d of[...all]){if(!d.go)continue;const y=d.v.scrollTop,calm=Math.abs(y-(d.ly===undefined?y:d.ly))<1.6;d.ly=y;step(d,dt);
-    if(Math.abs(d.to-d.p)<.0012&&Math.abs(d.pv)<.03&&Math.abs(d.g)<.006&&Math.abs(d.gv)<.12){if(d.to){rest(d);continue}if(calm){d.go=false;home(d);continue}}draw(d);on=true}
-  if(on)raf=requestAnimationFrame(tick)}
-const run=d=>{d.go=true;d.el.classList.add('flo');if(!raf){last=performance.now();raf=requestAnimationFrame(tick)}};
-
-// the menu of things that make room: the running workout and the soft edge below
-function room(){const v=$('#view'),d=v&&v._dk,c=app().classList;c.toggle('dkd',!!(d&&d.to));c.toggle('dke',!!(d&&d.to&&v.scrollTop>24));
-  for(const q of all){const v=q.v,k=q.el.classList,off=!(v.id==='view'||v.classList.contains('near')||v.classList.contains('mov')),was=k.contains('off');if(off===was)continue;k.toggle('off',off);k.toggle('come',!off)}}
-// called with every step of scrolling, and once when a page is shown or written again
-function sync(v,now){const d=v&&v._dk;if(!d)return room();if(!d.m)measure(d);const y=d.top-v.scrollTop,to=d.stay||y<d.st+(d.to?28:6)?1:0,quick=now||d.fresh||d.stay||still();d.fresh=false;
-  if(to!==d.to){d.to=to;if(to)leave(d);d.ly=undefined;if(!quick){run(d);draw(d)}else if(to)rest(d);else{d.p=d.pv=d.g=d.gv=0;d.go=false;if(d.out)home(d)}}room()}
-// a page was written: its new row takes the place of the old one, wherever that is
-function bind(v){const a=v._dk,s=$('.slot',v);v._dk=null;if(a&&a.out){all.delete(a);a.el.remove()}if(!s)return;const el=s.firstElementChild,d=v._dk={v,slot:s,el,stay:s.dataset.stay!==undefined,row:$('.tabs',el),to:0,p:0,pv:0,g:0,gv:0,c:0,dx:0,out:false,go:false,fresh:true};
-  if(a&&a.out&&a.go){measure(d);Object.assign(d,{to:a.to,p:a.p,pv:a.pv,g:a.g,gv:a.gv,fresh:false});leave(d);draw(d);run(d)}}
-// swiping between two pages takes the rows along
-function swipe(A,x,B,z){for(const d of all){const n=d.v===A?x:d.v===B?z:0;if(n!==d.dx){d.dx=n;if(!d.go)rest(d)}}}
-function fit(){for(const d of all){d.m=false;measure(d);if(!d.go)rest(d)}for(const v of $$('.view'))if(v._dk)v._dk.m=false}
-addEventListener('resize',fit);
-root.Dock={sync,bind,swipe,room,down:v=>!!(v._dk&&v._dk.to),flying:row=>[...all].some(d=>d.row===row&&d.go),_:{all,draw,rest,leave,measure,step}};
+const {$}=root.UI,all=new Set();
+// only the row of the open page shows, and while swiping the one that comes in
+function room(){const o=$('#view');$('#app').classList.toggle('dkd',!!(o&&o._dk));for(const q of all){const k=q.el.classList,off=!(q.v.id==='view'||q.v.classList.contains('near')),was=k.contains('off');if(off===was)continue;k.toggle('off',off);k.toggle('come',!off)}}
+// a page was written: its new row takes the place of the old one
+function bind(v){const a=v._dk,s=$('.slot',v);if(a){all.delete(a);a.el.remove();v._dk=null}if(!s)return;const el=s.firstElementChild,row=$('.tabs',el),x=row.scrollLeft;el.classList.add('fly');if(v.id!=='view')el.classList.add('off');$('#dock').append(el);if(x)row.scrollLeft=x;all.add(v._dk={v,el,row})}
+function swipe(A,x,B,z){for(const q of all){const n=q.v===A?x:q.v===B?z:0;q.el.style.transform=n?`translate3d(${n.toFixed(2)}px,0,0)`:''}}
+root.Dock={bind,room,swipe};
 })(window);
 
 ;/* A number you hold and slide. Held, the number itself lifts out of the line, grows and steps aside from the thumb; the one before and the one after show above and below it.
@@ -1691,7 +1657,7 @@ const free=()=>H&&$('#wo').hidden&&$('#onb').hidden&&!root.UI.sheets.length;
 
 function begin(x){const W=app().clientWidth,k=H.at(),A=$('#view');g={W,k,n:H.tabs.length,A,x:0,tx:0,v:0,down:true,x0:x,s:{},side:0,pa:root.UI.pose(A),fa:figure(A),wa:$('.word:not(.old):not(.nx)'),ra:$('.rm.on')};A.classList.add('mov');root.Liquid.end();app().classList.add('swp');lane()}
 // the neighbour on the side the finger opens
-function side(d){if(g.side===d)return;drop();g.side=d;const i=g.k+d;if(i<0||i>=g.n)return;const B=H.ready(i);B.classList.add('near');root.Dock.sync(B,true);const s=g.s={i,B,pb:root.UI.pose(B),fb:figure(B),room:B._room||['today','']};
+function side(d){if(g.side===d)return;drop();g.side=d;const i=g.k+d;if(i<0||i>=g.n)return;const B=H.ready(i);B.classList.add('near');root.Dock.room();const s=g.s={i,B,pb:root.UI.pose(B),fb:figure(B),room:B._room||['today','']};
   const gr=$('#ground');s.rb=$$('.rm',gr).find(x=>x!==g.ra);if(s.rb&&g.ra&&s.room[0]!==g.ra.dataset.room){s.rb.dataset.room=s.room[0];s.rb.classList.add('hand')}else s.rb=null;
   s.same=!!(g.wa&&s.room[1]===g.wa._t);if(s.room[1]&&!s.same){s.wb=root.UI.mkword(s.room[0],s.room[1]);s.wb.classList.remove('gone');s.wb.classList.add('nx');gr.append(s.wb)}
   if(!g.fa&&s.fb&&!still()){Main.sw={slot:null,p:0,x:d,yaw:0};Main.show(s.fb)}}
@@ -1929,8 +1895,8 @@ const FRONT=['chest','frontDelt','abs','quads','biceps'],BACK=['lats','upperBack
 function look(d){const a={};d.items.forEach(i=>{const e=G.byId[i.id];for(const m in e.m)a[m]=(a[m]||0)+e.m[m]*i.sets});const mx=Math.max(1,...Object.values(a)),o={};let f=0,b=0;for(const m in a){const k=a[m]/mx;if(k>.16)o[m]=Math.min(.95,.10+k*.85);if(FRONT.includes(m))f+=k;if(BACK.includes(m))b+=k}return{acts:o,yaw:b>f*1.15?152:-24,fit:[14,-10],zoom:.93}}
 V.plan=v=>{const S=A.S,P=S.plan;if(!P)return V.today(v);const W=A.weekly(P.days),pr=A.proposals(),tot=P.days.reduce((n,d)=>n+d.items.reduce((a,i)=>a+i.sets,0),0);if(st.day===null||st.day>=P.days.length)st.day=Math.min(S.nextDay,P.days.length-1);
   const wn=E.WEEKS[S.week-1];
-  v.innerHTML=`<section class="room"><header class="top">${ver()}<div class="f"><h1 class="h el" style="${UI.head(P.split,162)}">${esc(P.split)}</h1><p class="c m n" data-tot>${P.days.length} days, ${tot} sets</p></div><button class="gb glass" data-a="library" aria-label="All exercises">${ic('search')}</button>${ava()}</header>
-  <div class="hero" data-stage></div><div class="slot" style="margin:0 var(--g)"><div class="glass tw">${tabs('day',P.days.map((d,i)=>[i,P.days.some((o,j)=>j!==i&&o.name.split(' & ')[0]===d.name.split(' & ')[0])?d.name:d.name.split(' & ')[0]]),st.day,'tab')}</div></div><div class="stats glass" style="margin-top:10px;padding:11px 4px" data-ds></div></section>
+  v.innerHTML=`<section class="room pl0"><header class="top">${ver()}<div class="f"><h1 class="h el" style="${UI.head(P.split,162)}">${esc(P.split)}</h1><p class="c m n" data-tot>${P.days.length} days, ${tot} sets</p></div><button class="gb glass" data-a="library" aria-label="All exercises">${ic('search')}</button>${ava()}</header>
+  <div class="hero" data-stage></div><div class="slot"><div class="glass tw">${tabs('day',P.days.map((d,i)=>[i,P.days.some((o,j)=>j!==i&&o.name.split(' & ')[0]===d.name.split(' & ')[0])?d.name:d.name.split(' & ')[0]]),st.day,'tab')}</div></div><div class="stats glass" style="margin-top:10px;padding:11px 4px" data-ds></div></section>
   <section class="slab st dk1"><div data-day></div>
   <div data-pr>${sugg(pr)}</div>
   <div style="padding-top:28px"><div class="hd"><div><h2 class="h2" data-b1>${A.awayNow()?'Waits while you are away':S.deload?'Lighter week':A.comeback()?'Easing back in':`Week ${S.week} of 6`}</h2><p class="c m" data-b2>${wn.t}, stop ${wn.rir} rep${wn.rir===1?'':'s'} short on big lifts</p></div><button class="pl" data-a="block" aria-label="Six week block">${ic('info')}</button></div><div class="pad"><div class="blk" data-blk>${E.WEEKS.map((w,i)=>`<u class="${i+1<S.week?'past':i+1===S.week?'now':''}"><i style="height:${100-w.rir*24}%"></i></u>`).join('')}</div></div></div>
@@ -1957,7 +1923,7 @@ V.progress=v=>{const S=A.S,nd=S.plan?S.plan.days.length:3,mo=A.monday(A.dayKey()
   v.innerHTML=`<section class="room pg"><header class="top">${ver()}<div class="f"><h1 class="h">Progress</h1></div>${ava()}</header><div class="hero" data-stage><button class="turn glass" data-turn aria-label="Turn the figure">${ic('turn')}</button></div>
   <div class="nw"><div class="f"><span class="nm el" data-p1>${name(WK-1)}</span><span class="c m n" data-p2></span></div><span class="kg"><b data-p3>${U.big(w0.v)}</b><span class="c m">${U.unit()} moved</span></span></div>
   <div class="thr wv" data-thr><div class="wvs">${weeks.map(w=>`<u><i style="height:${Math.max(8,w.v/mx*100).toFixed(0)}%"></i></u>`).join('')}</div></div></section>
-  <section class="slab dk1"><div class="slot" data-stay><div class="glass tw sl">${tabs('prog',PARTS,'muscles','tab')}</div></div>${PARTS.map(([k])=>`<section data-p="${k}"></section><div class="s4"></div>`).join('')}${S.sample?'<div class="pad"><button class="t c m" data-a="sample">Sample training. Clear it</button></div>':''}</section>`;
+  <section class="slab dk1"><div class="slot"><div class="glass tw sl">${tabs('prog',PARTS,'muscles','tab')}</div></div>${PARTS.map(([k])=>`<section data-p="${k}"></section><div class="s4"></div>`).join('')}${S.sample?'<div class="pad"><button class="t c m" data-a="sample">Sample training. Clear it</button></div>':''}</section>`;
   const line2=w=>`${w.L.length} of ${nd} workouts, ${w.s} sets${w.best?`, ${w.best} best${w.best>1?'s':''}`:''}`,go=(i,dir)=>{const w=weeks[i];UI.slip($('[data-p1]',v),name(i),dir);UI.slip($('[data-p2]',v),line2(w),dir);UI.num($('[data-p3]',v),U.big(w.v));$$('.wvs u',v).forEach((u,k)=>u.className=k===i?'on':'');UI.setActs(w.acts)};
   const O={acts:w0.acts,spin:0,yaw:-22,fit:[8,-6],zoom:.95};UI.setStage($('[data-stage]',v),O);
   scrub($('[data-thr]',v),{n:WK,at:WK-1,stops:even(WK),bead:false,move:root.Glass.wave($('[data-thr]',v),{sel:'.wvs u',kid:'i',rest:0,top:.2,side:.16,wide:14}),label:'Weeks',say:i=>`${name(i)}, ${line2(weeks[i])}`,read:i=>[name(i),`${line2(weeks[i])}, ${U.big(weeks[i].v)} ${U.unit()}`],pass:go});
@@ -2961,8 +2927,8 @@ const page={},stamp=()=>A.rev+'|'+A.dayKey();
 function place(k){if(page[k])return page[k];const first=!Object.keys(page).length,v=first?$('#view'):document.createElement('main');if(!first){v.className='view back';v.tabIndex=-1;$('#view').after(v)}
   let q=0;v.addEventListener('scroll',()=>{root.UI.Main.busy=performance.now();if(!q)q=requestAnimationFrame(()=>{q=0;if(v.id==='view')root.UI.glide(v)})},{passive:true});return page[k]=v}
 function write(k){const v=place(k);v.onclick=null;v.onscroll=null;v._room=null;root.Screens.build(k,v);v._g=null;root.Dock.bind(v);v._st=stamp();return v}
-function show(k,force){const v=place(k),old=$('#view');if(force||v._st!==stamp())write(k);if(v!==old){old.id='';old.classList.add('back');old.classList.toggle('in',false);v.id='view';v.classList.toggle('back',false);v.classList.toggle('off',old.classList.contains('off'));old.classList.toggle('off',false)}return v}
-function render(an,y){const v=show(tab,true);if(y!==undefined)v.scrollTop=y;v.classList.toggle('in',false);if(an){void v.offsetWidth;v.classList.add('in')}root.Dock.sync(v);root.UI.thumbs();root.UI.restage();ahead()}
+function show(k,force){const v=place(k),old=$('#view');if(force||v._st!==stamp())write(k);if(v!==old){old.id='';old.classList.add('back');old.classList.toggle('in',false);v.id='view';v.classList.toggle('back',false);v.classList.toggle('off',old.classList.contains('off'));old.classList.toggle('off',false)}root.Dock.room();return v}
+function render(an,y){const v=show(tab,true);if(y!==undefined)v.scrollTop=y;v.classList.toggle('in',false);if(an){void v.offsetWidth;v.classList.add('in')}root.UI.thumbs();root.UI.restage();ahead()}
 // the other pages are made ready while nothing else happens
 let wt=0,hand=0;function ahead(ms=700){clearTimeout(wt);wt=setTimeout(()=>{if(document.hidden||!A.S.onb||!A.S.plan)return;if((root.Opening&&root.Opening.run)||hand||root.Pager.busy()||root.Glass.busy()||root.Liquid.busy()||performance.now()-root.UI.Main.busy<400||!$('#wo').hidden||root.UI.sheets.length)return ahead(600);
   const t=TABS.map(x=>x[0]).find(k=>k!==tab&&(!page[k]||page[k]._st!==stamp()));if(!t){setTimeout(()=>{if(!hand&&!root.UI.sheets.length&&$('#wo').hidden&&!document.hidden)root.UI.Pop.warm()},1500);return}write(t);ahead(140)},ms)}

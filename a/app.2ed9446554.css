@@ -469,12 +469,12 @@ html:not(.dk) .ow{transform:translateY(-26px)}
 .dcs{display:flex;gap:10px;overflow:auto hidden;scroll-snap-type:x mandatory;padding:2px var(--g) 14px;scrollbar-width:none;overscroll-behavior-x:contain}.dcs::-webkit-scrollbar{display:none}.dcd{flex:none;width:76%;scroll-snap-align:center;margin:0;padding:16px 18px 15px}.dcd .h2{padding:1px 0 10px}.dth{display:flex;gap:7px;padding-bottom:10px}.dth .th{width:54px;height:54px;border-radius:17px}
 @media(prefers-reduced-motion:reduce){.q.in .qi>div,.hl .hlt>*,.pin{animation:none}}
 #onb .ver{z-index:2;margin:0;padding:0;top:calc(var(--st) + 5px)}#onb .wtop .ver{left:80px;top:calc(var(--st) + 2px)}#onb .grab~.ver,#onb .grab~.wtop .ver{top:calc(var(--st) + 12px)}
-/* the row of choices that flows down above the menu bar: at home a part of the page, on the way a drop, below a bar as wide as the menu */
-.slot{height:50px;position:relative;z-index:9}.slot[data-stay]{height:0}.slot>.tw{margin:0;height:50px}.sl .tabs button{padding:0 6px}
-#dock{position:absolute;left:0;top:0;width:0;height:0;padding-top:var(--st);z-index:9;pointer-events:none;transition:transform .5s var(--e),opacity .25s}#tabs.away~#dock{transform:translateY(200px);opacity:0}
-.fly{position:absolute!important;left:0;top:0;margin:0!important;pointer-events:auto;will-change:transform,width,height;transition:opacity .22s;background:color-mix(in srgb,var(--glass2) calc(var(--p,1)*100%),var(--glass))}.fly.flo{pointer-events:none}.fly.come{animation:come .6s var(--spring)}@keyframes come{from{opacity:0;translate:0 38px;scale:.86 .72}}.fly.off{opacity:0;pointer-events:none;visibility:hidden;transition:opacity .16s,visibility 0s .16s}
-.fly.flo .tabs:not(.fl):not(.fr){-webkit-mask-image:none;mask-image:none}.fly.flo .tabs>button:not([aria-selected=true]){opacity:var(--o,1)}
-.dk1.slab{padding-bottom:calc(182px + var(--sb))}#eb{transform-origin:50% 100%;transition:opacity .25s,transform .5s var(--e)}.dkd #eb{transform:scaleY(1.28)}.dke #eb{transform:scaleY(1.52)}
+/* the row of choices above the menu bar, as wide as the menu; the page fades out behind both */
+.slot{display:none}.room.pl0{height:calc(100cqh - 202px - var(--sb))}.dk1.slab{padding-bottom:calc(182px + var(--sb))}
+#dock{position:absolute;left:0;right:0;bottom:calc(74px + var(--sb));height:50px;z-index:9;pointer-events:none;transition:transform .5s var(--e),opacity .25s}#tabs.away~#dock{transform:translateY(200px);opacity:0}
+.fly{position:absolute!important;left:0;right:0;top:0;height:50px;width:min(100% - 32px,404px);margin:0 auto!important;pointer-events:auto;transition:opacity .22s;--glass:var(--glass2)}.sl .tabs button{padding:0 6px}
+.fly.off{opacity:0;pointer-events:none;visibility:hidden;transition:opacity .16s,visibility 0s .16s}.fly.come{animation:come .6s var(--spring)}@keyframes come{from{opacity:0;translate:0 38px;scale:.86 .72}}
+#eb::after{content:"";position:absolute;left:0;right:0;bottom:0;height:calc(138px + var(--sb));opacity:0;transition:opacity .3s;--s:var(--slab2);background:linear-gradient(transparent,color-mix(in srgb,var(--s) 12%,transparent) 14px,color-mix(in srgb,var(--s) 42%,transparent) 30px,color-mix(in srgb,var(--s) 76%,transparent) 48px,color-mix(in srgb,var(--s) 96%,transparent) 62px,var(--s) 72px)}.dkd #eb::after{opacity:1}
 #mini{transition:transform .55s var(--spring)}.dkd #mini{transform:translateY(-58px)}
 /* a number you hold and slide */
 .nh{position:relative;flex:none;width:62px;height:64px;margin-right:-10px;display:grid;justify-items:center;align-content:center;outline-offset:-6px;border-radius:20px;touch-action:pan-y;cursor:ns-resize;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
@@ -482,7 +482,7 @@ html:not(.dk) .ow{transform:translateY(-26px)}
 .nc{position:absolute;right:7px;top:16px;width:7px;height:17px;opacity:calc((1 - var(--l,0)*2)*.8);color:var(--ink3)}.nc::before,.nc::after{content:"";position:absolute;left:1px;width:4px;height:4px;border:solid currentColor;border-width:1.5px 0 0 1.5px;transform:rotate(45deg);border-radius:1px}.nc::before{top:3px}.nc::after{bottom:3px;transform:rotate(225deg)}
 .nr{position:absolute;inset:0;font-style:normal;pointer-events:none;z-index:4}.nr>span{position:absolute;left:50%;top:50%;font-size:46px;line-height:1;opacity:0;will-change:transform,opacity;text-shadow:0 14px 26px var(--sh)}.nh:has(.nr)>b{color:transparent}.nr>span{color:var(--ink)}
 .nl>*>*{transition:opacity .3s,transform .35s var(--e)}.rol>:not(.hot)>*{opacity:.3}.nl>.hot>.f{opacity:calc(1 - min(var(--l),1)*.5);transition:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - var(--l)*56%),rgba(0,0,0,calc(1 - var(--l))) calc(100% - var(--l)*28%));mask-image:linear-gradient(90deg,#000 calc(100% - var(--l)*56%),rgba(0,0,0,calc(1 - var(--l))) calc(100% - var(--l)*28%))}
-@media(prefers-reduced-motion:reduce){#dock,.fly,#mini,#eb{transition:none;animation:none}}
+@media(prefers-reduced-motion:reduce){#dock,.fly,#mini,#eb::after{transition:none;animation:none}}
 
 /* the app on its own: full screen, no browser around it */
 #bar-tint{position:absolute;width:0;height:0;background-color:var(--k1)}
