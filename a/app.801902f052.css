@@ -26,7 +26,7 @@ button:active{opacity:.62;transition-duration:.05s}button:disabled{opacity:.3;cu
 [hidden]{display:none!important}h1,h2,h3,p,ul,ol{margin:0;padding:0;font:inherit}li{list-style:none}a{color:inherit}
 svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex:none;display:block}
 #app{position:relative;height:100%;overflow:hidden;isolation:isolate;container-type:size}
-#gl{position:absolute;left:0;top:0;width:100%;height:74%;pointer-events:none;display:block;z-index:-1}
+#gl{position:absolute;left:0;top:0;width:100%;height:74%;pointer-events:none;overflow:hidden;z-index:-1}#gl canvas{position:absolute;left:0;top:0;width:100%;height:100%;display:block}/* his finished picture, until he himself is drawn */#gl img{position:absolute;max-width:none;will-change:transform,opacity}#gl.pic canvas{opacity:0}
 
 /* type: four sizes, two weights */
 .d{font-size:52px;line-height:52px;font-weight:600;letter-spacing:-.042em;font-variant-numeric:tabular-nums}
@@ -279,7 +279,7 @@ button.glass{transition:transform .5s var(--spring),opacity .2s}button.glass:act
 .swp #gl{will-change:transform}
 
 /* today */
-.room.td,.room.pg{height:80cqh}
+/* Today: the days of the week stand free above the menu bar on every phone */.room.pg{height:80cqh}.room.td{height:min(80cqh,max(72cqh,calc(100cqh - var(--sb) - 157px)))}
 .turn{position:absolute;right:var(--g);bottom:4px;width:44px;height:44px;border-radius:22px;display:grid;place-items:center;color:var(--tone);touch-action:none;cursor:ew-resize;z-index:2}.turn .i{width:24px;height:24px}
 .grip{position:absolute;width:86px;height:86px;margin:-43px;border-radius:50%;pointer-events:none;z-index:1;box-shadow:inset 0 0 0 1.25px light-dark(rgba(255,255,255,.95),rgba(255,255,255,.5)),inset 0 2px 5px light-dark(#fff,rgba(255,255,255,.5)),inset 8px 0 14px -9px rgba(84,178,204,.8),inset -8px 0 14px -9px rgba(232,128,84,.8),0 14px 26px -12px var(--sh);background:radial-gradient(60% 50% at 30% 6%,light-dark(rgba(255,255,255,.8),rgba(255,255,255,.28)),transparent);animation:gp .34s var(--spring) both}.grip.out{opacity:0;transition:opacity .22s}@keyframes gp{from{opacity:0;scale:.4}}
 .nw{display:flex;align-items:flex-end;gap:14px;padding:0 var(--g);min-height:48px}.nw .f{overflow:hidden}.nm{display:block;font-size:22px;line-height:27px;font-weight:660;font-stretch:108%;letter-spacing:-.018em}.nw .c{display:block}.kg{text-align:right;white-space:nowrap}.kg b{font-size:34px;line-height:36px;font-weight:640;font-stretch:104%;letter-spacing:-.035em;font-variant-numeric:tabular-nums}.kg .c{display:inline;margin-left:4px}
@@ -449,6 +449,12 @@ button.glass{transition:transform .5s var(--spring),opacity .2s}button.glass:act
 .ol0{top:calc(var(--st) + 57.960cqw);height:89.055cqw;transform:translate3d(0,109.453cqw,0) scale3d(1,0.46,1)}.ol1{top:calc(var(--st) + 73.881cqw);height:87.313cqw;transform:translate3d(0,87.065cqw,0) scale3d(1,0.52,1)}.ol2{top:calc(var(--st) + 97.264cqw);height:79.851cqw;transform:translate3d(0,62.189cqw,0) scale3d(1,0.62,1)}.ol3{top:calc(var(--st) + 119.900cqw);height:70.398cqw;transform:translate3d(0,37.313cqw,0) scale3d(1,0.72,1)}.ol4{top:calc(var(--st) + 139.801cqw);height:66.169cqw;transform:translate3d(0,13.433cqw,0) scale3d(1,1,1)}.ol5{top:calc(var(--st) + 161.443cqw);height:87.313cqw;transform:translate3d(0,6.468cqw,0) scale3d(1,1,1)}.ol5::after{content:"";position:absolute;left:0;right:0;top:99%;height:60cqh;background:#071d25}
 .olw,.oli{position:absolute;left:0;top:6.386cqw;width:100%;height:67.662cqw}.olw{overflow:hidden;transform:translate3d(-100%,0,0)}.oli{top:0;transform:translate3d(100%,0,0)}
 .otp{position:absolute;left:0;top:-57.960cqw;width:0;height:0}.otp i{position:absolute;left:-34px;top:-34px;width:68px;height:68px;opacity:0;background:radial-gradient(closest-side,rgba(255,246,236,.95) 4%,rgba(255,190,150,.55) 13%,rgba(250,140,95,.16) 45%,transparent)}
+/* a real wait: the line of the whole peak stands there from the start, it snows, and the snow fills it up to the summit */
+.ofo,.ofg,.osw{position:absolute;opacity:0;visibility:hidden}.fil .ofo,.fil .ofg,.fil .osw{visibility:visible;opacity:1;transition:opacity .7s}.fil.fid .ofo,.fil.fid .osw{opacity:0;transition:opacity .5s}
+.ofo{left:0;top:var(--st);width:100%;height:223.881cqw;fill:none;stroke:url(#ofl);stroke-width:1.3;overflow:visible}
+.ofg{left:calc(57.55% - 30px);top:calc(var(--st) + 58.6cqw - 30px);width:60px;height:60px;background:radial-gradient(circle,#ffd9c4 0 2.2px,#f4835c 2.9px,rgba(244,131,92,.34) 5px,rgba(244,131,92,.12) 13px,transparent 27px)}.fil .ofg{animation:ofg 1.9s ease-in-out infinite alternate}.fil.fid .ofg{opacity:0;transition:opacity .45s .1s}@keyframes ofg{from{transform:scale(.86)}to{transform:scale(1.12)}}
+.osw{left:-14px;width:430px;top:0;height:740px;overflow:hidden}.osw i{display:none;position:absolute;left:0;top:-380px;width:100%;height:1120px;background:url(ops1.57726f311a.webp) 0 0/430px 380px}.osw i+i{background-image:url(ops2.7d07ccfe05.webp)}.fil .osw{animation:osx 5.2s ease-in-out infinite alternate}.fil .osw i{display:block;animation:osw 10.5s linear infinite;will-change:transform}.fil .osw i+i{animation-duration:6.4s}@keyframes osw{to{transform:translate3d(0,380px,0)}}@keyframes osx{from{transform:translate3d(-7px,0,0)}to{transform:translate3d(7px,0,0)}}
+.hls .hl{animation:ovo .3s ease both}@keyframes ovo{to{opacity:0}}
 /* the first page of the setup: the mountain stands a little higher, so the words have quiet snow behind them */
 .oy{position:absolute;inset:0}.ofd{display:none;position:absolute;left:0;right:0;top:44%;bottom:-20%;background:linear-gradient(rgba(8,33,42,0),rgba(8,33,42,.62) 34%,rgba(7,28,36,.86) 70%)}.first .oy{transform:translate3d(0,-42px,0)}.first .ow{margin-top:-42px}.first .ofd{display:block}
 /* with less movement the scene of the first page simply stands there */.calm .ol,.calm .olw,.calm .oli{transform:none}
