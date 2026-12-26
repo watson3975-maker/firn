@@ -5,6 +5,7 @@
 <script>(function(){var q=new URLSearchParams(location.search),slow=+q.get('slow')||1,D=+q.get('d')||1200;
 try{Object.defineProperty(navigator,'standalone',{value:true,configurable:true})}catch(e){}
 try{Object.defineProperty(Navigator.prototype,'serviceWorker',{get:function(){return undefined},configurable:true})}catch(e){}
+if(q.get('dark'))document.documentElement.dataset.theme='dark';
 if(q.get('new')){localStorage.clear();sessionStorage.clear()}sessionStorage.removeItem('firn.dawn');sessionStorage.setItem('firn.here','1');
 // slow motion: every clock of the page runs slower
 var now0=performance.now.bind(performance),raf0=window.requestAnimationFrame.bind(window),st0=window.setTimeout.bind(window),dn=Date.now.bind(Date),d0=dn(),n0=now0();window._real=now0;
@@ -43,7 +44,7 @@ if(q.get('log'))addEventListener('load',function(){var e=document.createElement(
 </script>
 <meta charset="utf-8">
 <title>Firn</title>
-<meta name="version" content="4e2409a1c72b">
+<meta name="version" content="1a9281f59cfe">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
 <meta name="description" content="A gym app that writes your plan from your numbers and from research.">
 <meta name="robots" content="noindex,nofollow">
@@ -64,7 +65,7 @@ if(q.get('log'))addEventListener('load',function(){var e=document.createElement(
 if(q('(prefers-reduced-motion:reduce)')||now-t<20000||(s&&s.active)||(phone&&!app&&sessionStorage.getItem('firn.here')!=='1'))return;
 sessionStorage.setItem('firn.dawn',now);H.className+=s&&s.onb?' dk':' dk first';document.querySelectorAll('meta[name=theme-color]').forEach(function(m){m.content='#0b2631'})}catch(e){}})()</script>
 <link rel="preload" href="a/archivo.e3a28eade2.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="next/app.css?1798265546">
+<link rel="stylesheet" href="next/app.css?1798265872">
 </head>
 <body>
 <div id="app">
@@ -84,6 +85,6 @@ sessionStorage.setItem('firn.dawn',now);H.className+=s&&s.onb?' dk':' dk first';
   <div id="toast" role="status" aria-live="polite"></div>
 </div>
 <noscript>Firn needs JavaScript.</noscript>
-<script src="next/app.js?1798265546"></script>
+<script src="next/app.js?1798265872"></script>
 </body>
 </html>
