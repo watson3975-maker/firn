@@ -260,7 +260,7 @@ button.glass{transition:transform .5s var(--spring),opacity .2s}button.glass:act
 @media (min-width:600px) and (min-height:560px){body{display:grid;place-items:center;background:light-dark(#e1ddd5,#060708)}#app{width:402px;height:min(874px,calc(100% - 32px));border-radius:46px;background:var(--bg);box-shadow:0 0 0 1px var(--line)}}
 
 /* ==================== one face for words and numbers, four pages in one room ==================== */
-@font-face{font-family:Archivo;src:url(../a/archivo.e3a28eade2.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:Archivo;src:url(archivo.e3a28eade2.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
 :root{--d:Archivo,var(--f)}
 .h,.h2,.d,.big,.stats b,.rv,.wtop .c1,.sr .to,.nh,.nm,.kg b,.go,.dy b,.days i,.lg,.mac b,.wk b,.dt b,.word,.tm{font-family:var(--d)}
 .h{font-size:29px;font-weight:680;font-stretch:112%;letter-spacing:-.022em}.h2,.hd .w{font-size:21px;font-weight:660;font-stretch:108%;letter-spacing:-.016em}
