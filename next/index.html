@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<base href="../">
+<script>(function(){var q=new URLSearchParams(location.search),slow=+q.get('slow')||1,D=+q.get('d')||1200;
+try{Object.defineProperty(navigator,'standalone',{value:true,configurable:true})}catch(e){}
+try{Object.defineProperty(Navigator.prototype,'serviceWorker',{get:function(){return undefined},configurable:true})}catch(e){}
+if(q.get('new')){localStorage.clear();sessionStorage.clear()}sessionStorage.removeItem('firn.dawn');sessionStorage.setItem('firn.here','1');
+// slow motion: every clock of the page runs slower
+var now0=performance.now.bind(performance),raf0=window.requestAnimationFrame.bind(window),st0=window.setTimeout.bind(window),dn=Date.now.bind(Date),d0=dn(),n0=now0();window._real=now0;
+if(slow!==1){performance.now=function(){return n0+(now0()-n0)/slow};Date.now=function(){return Math.round(d0+(dn()-d0)/slow)};window.requestAnimationFrame=function(f){return raf0(function(t){f(n0+(t-n0)/slow)})};window.setTimeout=function(f,ms){var a=[].slice.call(arguments,2);return st0(function(){f.apply(null,a)},(ms||0)*slow)};
+ var lp=function(){document.getAnimations().forEach(function(a){if(!a._s){a._s=1;a.playbackRate=a.playbackRate/slow}});raf0(lp)};raf0(lp);
+ var an=Element.prototype.animate;Element.prototype.animate=function(k,o){var a=an.call(this,k,o);a._s=1;a.playbackRate=1/slow;var up=a.updatePlaybackRate.bind(a);a.updatePlaybackRate=function(r){up(r/slow)};return a}}
+// the stand-in server
+var f0=window.fetch.bind(window),state=JSON.parse(localStorage.getItem('mock')||'null'),n=0,log=window._log=[];
+function say(o,s){return new Response(o===null?null:JSON.stringify(o),{status:s||200})}
+window.fetch=function(u,o){var s=String(u&&u.url||u);if(s.indexOf('supabase.co')<0&&s.indexOf('pwnedpasswords')<0)return f0(u,o);var U=new URL(s),p=U.pathname,m=(o&&o.method)||'GET',b=o&&o.body?JSON.parse(o.body):{};log.push([Math.round(performance.now()),m,p]);
+ return new Promise(function(r){window.setTimeout(function(){
+  if(U.host.indexOf('pwned')>=0)return r(new Response('',{status:200}));
+  if(p.indexOf('/passkeys')>=0)return r(say({error_code:'passkey_disabled'},422));
+  if(p==='/functions/v1/account')return r(b.invite==='WRONGWRONG'?say({error:'invite'},400):say({ready:true}));
+  if(p==='/auth/v1/token')return r(say({access_token:'a'+(++n),refresh_token:'r',expires_in:3600,user:{id:'00000000-0000-4000-8000-000000000001',email:'alex@example.com'}}));
+  if(p==='/rest/v1/rpc/my_account')return r(say({owner:false,name:'Alex'}));
+  if(p==='/rest/v1/states'){if(m==='GET')return r(say(state?[state]:[]));state={updated_at:'t'+(++n),body:b.body};localStorage.setItem('mock',JSON.stringify(state));return r(say([{updated_at:state.updated_at}],201))}
+  if(p==='/rest/v1/profiles')return r(say(m==='GET'?[{name:'Alex'}]:null,m==='GET'?200:204));
+  r(say([]))},p==='/functions/v1/account'?D*2:D)})};
+// how evenly the pictures come: kept for the last twelve seconds
+var F=[],last=0;(function t(x){raf0(t);var r=now0();if(last)F.push([Math.round(r),Math.round(r-last)]);last=r;if(F.length>900)F.shift()})();window._F=F;var LT=window._LT=[];try{new PerformanceObserver(function(l){l.getEntries().forEach(function(e){LT.push([Math.round(e.startTime),Math.round(e.duration)])})}).observe({entryTypes:['longtask']})}catch(e){}
+// a note at the lower edge that can be read: long waits and long work, with their times
+if(q.get('log'))addEventListener('load',function(){var e=document.createElement('pre');e.id='mocklog';e.style.cssText='position:fixed;left:0;bottom:0;z-index:999;font:9px/11px monospace;background:#fff;color:#000;margin:0;max-width:100%;white-space:pre-wrap;pointer-events:none;opacity:.8';document.body.appendChild(e);setInterval(function(){var P=[];try{P=[window.Opening.phase,document.documentElement.className]}catch(x){}e.textContent=Math.round(now0())+' '+P.join(' ')+'\nlate '+F.filter(function(x){return x[1]>34}).slice(-26).join(' ')+'\nwork '+LT.slice(-26).join(' ')+'\ncalls '+log.slice(-10).map(function(x){return x[0]+x[2].split('/').pop()}).join(' ')},700)})})();
+</script>
+<meta charset="utf-8">
+<title>Firn</title>
+<meta name="version" content="b715b5d5ff95">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="description" content="A gym app that writes your plan from your numbers and from research.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Firn">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#d4d9d6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1f5463" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<style>html{background:#d4d9d6}@media(prefers-color-scheme:dark){html{background:#1f5463}}html.dk{background:#0b2631}</style>
+<script>/* The opening starts in the dark, from the very first picture. Not when a new version has just reloaded the page, not in the middle of a workout, not on the page that explains how to add the app. */
+(function(){try{var H=document.documentElement,n=navigator,q=function(m){return matchMedia(m).matches},app=n.standalone===true||q('(display-mode: standalone)')||q('(display-mode: fullscreen)'),phone=/iPhone|iPad|iPod|Android/.test(n.userAgent)||(/Macintosh/.test(n.userAgent)&&n.maxTouchPoints>1),s=JSON.parse(localStorage.getItem('firn.v1')||'null'),t=+sessionStorage.getItem('firn.dawn')||0,now=Date.now();
+if(q('(prefers-reduced-motion:reduce)')||now-t<20000||(s&&s.active)||(phone&&!app&&sessionStorage.getItem('firn.here')!=='1'))return;
+sessionStorage.setItem('firn.dawn',now);H.className+=s&&s.onb?' dk':' dk first';document.querySelectorAll('meta[name=theme-color]').forEach(function(m){m.content='#0b2631'})}catch(e){}})()</script>
+<link rel="preload" href="a/archivo.e3a28eade2.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="next/app.css">
+</head>
+<body>
+<div id="app">
+  <div id="ground" aria-hidden="true"><i id="bar-tint"></i><div class="rm"></div><div class="rm"></div></div>
+  <div id="open" aria-hidden="true"><i class="osn"></i><i class="osd"></i><div class="os"><p class="ow"><span>F</span><span>i</span><span>r</span><span>n</span></p><div class="oy"><div class="ol ol0"><img class="oin" src="a/op0n.d5b1ea3a79.webp" alt="" decoding="async"><img class="oid" src="a/op0d.2ee9f4db7b.webp" alt="" decoding="async"><div class="olw"><div class="oli"><img class="oin" src="a/opl.d3d4319a82.webp" alt="" decoding="async"></div></div><div class="otp"><i></i></div></div><div class="ol ol1"><img class="oin" src="a/op1n.fc77999ddf.webp" alt="" decoding="async"><img class="oid" src="a/op1d.cb17f2605d.webp" alt="" decoding="async"></div><div class="ol ol2"><img class="oin" src="a/op2n.a8dfd69c8e.webp" alt="" decoding="async"><img class="oid" src="a/op2d.cbe3907fe4.webp" alt="" decoding="async"></div><div class="ol ol3"><img class="oin" src="a/op3n.91d7aaac19.webp" alt="" decoding="async"><img class="oid" src="a/op3d.0482944b81.webp" alt="" decoding="async"></div><div class="ol ol4"><img class="oin" src="a/op4n.5af1ca7d34.webp" alt="" decoding="async"><img class="oid" src="a/op4d.ef391c6f71.webp" alt="" decoding="async"></div><div class="ol ol5"><img class="oin" src="a/op5n.e3c00c66da.webp" alt="" decoding="async"><img class="oid" src="a/op5d.1f0067720b.webp" alt="" decoding="async"></div><i class="ofd"></i></div></div></div>
+  <div id="crest" aria-hidden="true"><i class="cv"></i><svg viewBox="0 0 402 160" preserveAspectRatio="none"><defs><filter id="cb" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="13"/></filter><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset=".12"/><stop offset=".95"/></linearGradient></defs><path d="M0 118C40 104 74 101 112 99C160 95 186 26 231 26C276 26 300 88 340 108C366 121 384 126 402 129V160H0Z" transform="translate(0 -9)" fill="#0a2730" opacity=".42" filter="url(#cb)"/><path class="cf" d="M0 118C40 104 74 101 112 99C160 95 186 26 231 26C276 26 300 88 340 108C366 121 384 126 402 129V160H0Z"/><path class="cl" d="M0 118C40 104 74 101 112 99C160 95 186 26 231 26C276 26 300 88 340 108C366 121 384 126 402 129V160H0Z" fill="url(#cg)"/><path class="cr" d="M0 118C40 104 74 101 112 99C160 95 186 26 231 26C276 26 300 88 340 108C366 121 384 126 402 129" fill="none"/></svg></div>
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <main id="view" class="view" tabindex="-1"></main>
+  <div id="et" class="edge"></div><div id="eb" class="edge"></div>
+  <div id="mini"></div>
+  <div id="flt"></div>
+  <nav id="tabs" aria-label="Main"></nav>
+  <div id="dock"></div>
+  <section id="wo" class="layer" hidden></section>
+  <section id="onb" class="layer" hidden></section>
+  <div id="sheets"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+</div>
+<noscript>Firn needs JavaScript.</noscript>
+<script src="next/app.js"></script>
+</body>
+</html>
